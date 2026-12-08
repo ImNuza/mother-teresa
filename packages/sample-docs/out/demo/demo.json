@@ -1,0 +1,1833 @@
+{
+ "sample": true,
+ "rahim": {
+  "note": "Late credit (16 Dec for November), overtime paid at a flat rate, rest day not paid, one vague deduction.",
+  "expectLowConfidence": [],
+  "worker": {
+   "id": "D001",
+   "name": "Rahim Uddin Talukmia",
+   "nationality": "Bangladesh",
+   "employerName": "Quillbrook Construction Pte Ltd",
+   "occupation": "Construction worker",
+   "workerRef": "SW-90001",
+   "ipa": {
+    "refNo": "SAMPLE-IPA-202603-004417",
+    "issueDate": "2026-03-12",
+    "basicMonthlySalary": 600,
+    "allowances": [],
+    "fixedMonthlyAllowances": 0,
+    "fixedMonthlySalary": 600,
+    "housingDeduction": 0,
+    "otherDeductions": [],
+    "otherMonthlyDeductions": 0
+   },
+   "bankName": "Lionbay Bank",
+   "accountLast4": "4821",
+   "sample": true,
+   "demo": "rahim",
+   "ipaDocIds": [
+    "D001-ipa-demo"
+   ],
+   "months": [
+    {
+     "month": "2026-11",
+     "caseType": "late_payment",
+     "days": [
+      {
+       "day": 1,
+       "timeIn": "08:00",
+       "timeOut": "17:00",
+       "overtimeHours": 0,
+       "restDay": true
+      },
+      {
+       "day": 2,
+       "timeIn": "07:55",
+       "timeOut": "20:00",
+       "overtimeHours": 3
+      },
+      {
+       "day": 3,
+       "timeIn": "08:00",
+       "timeOut": "20:30",
+       "overtimeHours": 3.5
+      },
+      {
+       "day": 4,
+       "timeIn": "08:05",
+       "timeOut": "20:00",
+       "overtimeHours": 3
+      },
+      {
+       "day": 5,
+       "timeIn": "07:55",
+       "timeOut": "17:30",
+       "overtimeHours": 0.5
+      },
+      {
+       "day": 6,
+       "timeIn": "07:55",
+       "timeOut": "21:00",
+       "overtimeHours": 4
+      },
+      {
+       "day": 7,
+       "timeIn": "08:00",
+       "timeOut": "21:00",
+       "overtimeHours": 4
+      },
+      {
+       "day": 8,
+       "timeIn": null,
+       "timeOut": null,
+       "overtimeHours": null,
+       "restDay": true
+      },
+      {
+       "day": 9,
+       "timeIn": "08:00",
+       "timeOut": "17:00",
+       "overtimeHours": 0
+      },
+      {
+       "day": 10,
+       "timeIn": "08:00",
+       "timeOut": "18:00",
+       "overtimeHours": 1
+      },
+      {
+       "day": 11,
+       "timeIn": "08:00",
+       "timeOut": "18:00",
+       "overtimeHours": 1
+      },
+      {
+       "day": 12,
+       "timeIn": "08:00",
+       "timeOut": "17:00",
+       "overtimeHours": 0
+      },
+      {
+       "day": 13,
+       "timeIn": "08:05",
+       "timeOut": "20:00",
+       "overtimeHours": 3
+      },
+      {
+       "day": 14,
+       "timeIn": "07:55",
+       "timeOut": "19:00",
+       "overtimeHours": 2
+      },
+      {
+       "day": 15,
+       "timeIn": null,
+       "timeOut": null,
+       "overtimeHours": null,
+       "restDay": true
+      },
+      {
+       "day": 16,
+       "timeIn": "08:00",
+       "timeOut": "20:30",
+       "overtimeHours": 3.5
+      },
+      {
+       "day": 17,
+       "timeIn": "08:00",
+       "timeOut": "19:00",
+       "overtimeHours": 2
+      },
+      {
+       "day": 18,
+       "timeIn": "08:00",
+       "timeOut": "18:00",
+       "overtimeHours": 1
+      },
+      {
+       "day": 19,
+       "timeIn": "08:00",
+       "timeOut": "20:30",
+       "overtimeHours": 3.5
+      },
+      {
+       "day": 20,
+       "timeIn": "08:05",
+       "timeOut": "21:00",
+       "overtimeHours": 4
+      },
+      {
+       "day": 21,
+       "timeIn": "08:00",
+       "timeOut": "19:00",
+       "overtimeHours": 2
+      },
+      {
+       "day": 22,
+       "timeIn": null,
+       "timeOut": null,
+       "overtimeHours": null,
+       "restDay": true
+      },
+      {
+       "day": 23,
+       "timeIn": "08:00",
+       "timeOut": "18:00",
+       "overtimeHours": 1
+      },
+      {
+       "day": 24,
+       "timeIn": "08:05",
+       "timeOut": "19:30",
+       "overtimeHours": 2.5
+      },
+      {
+       "day": 25,
+       "timeIn": "08:05",
+       "timeOut": "20:30",
+       "overtimeHours": 3.5
+      },
+      {
+       "day": 26,
+       "timeIn": "07:55",
+       "timeOut": "19:00",
+       "overtimeHours": 2
+      },
+      {
+       "day": 27,
+       "timeIn": "08:00",
+       "timeOut": "17:00",
+       "overtimeHours": 0
+      },
+      {
+       "day": 28,
+       "timeIn": "08:00",
+       "timeOut": "17:00",
+       "overtimeHours": 0
+      },
+      {
+       "day": 29,
+       "timeIn": null,
+       "timeOut": null,
+       "overtimeHours": null,
+       "restDay": true
+      },
+      {
+       "day": 30,
+       "timeIn": "07:50",
+       "timeOut": "19:00",
+       "overtimeHours": 2
+      }
+     ],
+     "daysWorked": 26,
+     "totalOvertimeHours": 52,
+     "restDaysWorked": 1,
+     "absentDays": 0,
+     "expected": {
+      "hourlyBasicRate": 3.15,
+      "overtimeRate": 4.72,
+      "overtimePay": 245.44,
+      "restDayPay": 46.16,
+      "absenceDeduction": 0,
+      "netPay": 891.6
+     },
+     "payslip": {
+      "employerName": "Quillbrook Construction Pte Ltd",
+      "employeeName": "Rahim Uddin Talukmia",
+      "paymentDate": "2026-12-07",
+      "salaryPeriodStart": "2026-11-01",
+      "salaryPeriodEnd": "2026-11-30",
+      "overtimeHours": 52,
+      "lines": [
+       {
+        "label": "Basic salary",
+        "amount": 600,
+        "side": "payment",
+        "group": "basic"
+       },
+       {
+        "label": "Overtime pay",
+        "amount": 150,
+        "side": "payment",
+        "group": "overtime"
+       },
+       {
+        "label": "Deduction for other",
+        "amount": 50,
+        "side": "deduction",
+        "group": "deduction"
+       }
+      ],
+      "basicSalary": 600,
+      "allowancesTotal": 0,
+      "additionalPaymentsTotal": 0,
+      "overtimePay": 150,
+      "deductionsTotal": 50,
+      "netPay": 700
+     },
+     "bank": {
+      "creditAmount": 700,
+      "creditDate": "2026-12-16",
+      "payerName": "QUILLBROOK CONSTRUCTION PTE LTD",
+      "accountLast4": "4821",
+      "bankName": "Lionbay Bank"
+     },
+     "paidInCash": false,
+     "actualPaymentDate": "2026-12-16",
+     "docIds": [
+      "D001-2026-11-payslip-demo",
+      "D001-2026-11-timecard-demo",
+      "D001-2026-11-bank-demo"
+     ]
+    }
+   ]
+  },
+  "files": {
+   "ipa": "demo/ipa.png",
+   "payslip": "demo/payslip.png",
+   "timecard": "demo/timecard.png",
+   "bank": "demo/bank.png"
+  },
+  "truth": {
+   "ipa": {
+    "id": "D001-ipa-demo",
+    "docType": "ipa",
+    "style": "clean",
+    "workerId": "D001",
+    "fields": {
+     "workerName": "RAHIM UDDIN TALUKMIA",
+     "employerName": "QUILLBROOK CONSTRUCTION PTE LTD",
+     "occupation": "Construction worker",
+     "basicMonthlySalary": 600,
+     "fixedMonthlyAllowances": 0,
+     "fixedMonthlySalary": 600,
+     "housingDeduction": 0,
+     "otherMonthlyDeductions": 0
+    },
+    "file": "demo/ipa.png",
+    "inReadingTest": false,
+    "meta": {
+     "ink": "typed",
+     "layout": 0,
+     "caseType": null,
+     "heavyBlur": false,
+     "sample": true
+    }
+   },
+   "payslip": {
+    "id": "D001-2026-11-payslip-demo",
+    "docType": "payslip",
+    "style": "clean",
+    "workerId": "D001",
+    "month": "2026-11",
+    "fields": {
+     "employerName": "Quillbrook Construction Pte Ltd",
+     "employeeName": "Rahim Uddin Talukmia",
+     "paymentDate": "2026-12-07",
+     "salaryPeriodStart": "2026-11-01",
+     "salaryPeriodEnd": "2026-11-30",
+     "basicSalary": 600,
+     "allowancesTotal": 0,
+     "additionalPaymentsTotal": 0,
+     "overtimeHours": 52,
+     "overtimePay": 150,
+     "deductionsTotal": 50,
+     "netPay": 700
+    },
+    "lines": [
+     {
+      "label": "Basic salary",
+      "amount": 600,
+      "side": "payment"
+     },
+     {
+      "label": "Overtime pay",
+      "amount": 150,
+      "side": "payment"
+     },
+     {
+      "label": "Deduction for other",
+      "amount": 50,
+      "side": "deduction"
+     }
+    ],
+    "file": "demo/payslip.png",
+    "inReadingTest": false,
+    "meta": {
+     "ink": "typed",
+     "layout": 0,
+     "caseType": "late_payment",
+     "heavyBlur": false,
+     "sample": true
+    }
+   },
+   "timecard": {
+    "id": "D001-2026-11-timecard-demo",
+    "docType": "timecard",
+    "style": "handwriting",
+    "workerId": "D001",
+    "month": "2026-11",
+    "fields": {
+     "workerName": "Rahim Uddin Talukmia",
+     "month": "2026-11",
+     "daysWorked": 26,
+     "totalOvertimeHours": 52,
+     "restDaysWorked": 1
+    },
+    "days": [
+     {
+      "day": 1,
+      "timeIn": "08:00",
+      "timeOut": "17:00",
+      "overtimeHours": 0,
+      "restDay": true
+     },
+     {
+      "day": 2,
+      "timeIn": "07:55",
+      "timeOut": "20:00",
+      "overtimeHours": 3
+     },
+     {
+      "day": 3,
+      "timeIn": "08:00",
+      "timeOut": "20:30",
+      "overtimeHours": 3.5
+     },
+     {
+      "day": 4,
+      "timeIn": "08:05",
+      "timeOut": "20:00",
+      "overtimeHours": 3
+     },
+     {
+      "day": 5,
+      "timeIn": "07:55",
+      "timeOut": "17:30",
+      "overtimeHours": 0.5
+     },
+     {
+      "day": 6,
+      "timeIn": "07:55",
+      "timeOut": "21:00",
+      "overtimeHours": 4
+     },
+     {
+      "day": 7,
+      "timeIn": "08:00",
+      "timeOut": "21:00",
+      "overtimeHours": 4
+     },
+     {
+      "day": 8,
+      "timeIn": null,
+      "timeOut": null,
+      "overtimeHours": null,
+      "restDay": true
+     },
+     {
+      "day": 9,
+      "timeIn": "08:00",
+      "timeOut": "17:00",
+      "overtimeHours": 0
+     },
+     {
+      "day": 10,
+      "timeIn": "08:00",
+      "timeOut": "18:00",
+      "overtimeHours": 1
+     },
+     {
+      "day": 11,
+      "timeIn": "08:00",
+      "timeOut": "18:00",
+      "overtimeHours": 1
+     },
+     {
+      "day": 12,
+      "timeIn": "08:00",
+      "timeOut": "17:00",
+      "overtimeHours": 0
+     },
+     {
+      "day": 13,
+      "timeIn": "08:05",
+      "timeOut": "20:00",
+      "overtimeHours": 3
+     },
+     {
+      "day": 14,
+      "timeIn": "07:55",
+      "timeOut": "19:00",
+      "overtimeHours": 2
+     },
+     {
+      "day": 15,
+      "timeIn": null,
+      "timeOut": null,
+      "overtimeHours": null,
+      "restDay": true
+     },
+     {
+      "day": 16,
+      "timeIn": "08:00",
+      "timeOut": "20:30",
+      "overtimeHours": 3.5
+     },
+     {
+      "day": 17,
+      "timeIn": "08:00",
+      "timeOut": "19:00",
+      "overtimeHours": 2
+     },
+     {
+      "day": 18,
+      "timeIn": "08:00",
+      "timeOut": "18:00",
+      "overtimeHours": 1
+     },
+     {
+      "day": 19,
+      "timeIn": "08:00",
+      "timeOut": "20:30",
+      "overtimeHours": 3.5
+     },
+     {
+      "day": 20,
+      "timeIn": "08:05",
+      "timeOut": "21:00",
+      "overtimeHours": 4
+     },
+     {
+      "day": 21,
+      "timeIn": "08:00",
+      "timeOut": "19:00",
+      "overtimeHours": 2
+     },
+     {
+      "day": 22,
+      "timeIn": null,
+      "timeOut": null,
+      "overtimeHours": null,
+      "restDay": true
+     },
+     {
+      "day": 23,
+      "timeIn": "08:00",
+      "timeOut": "18:00",
+      "overtimeHours": 1
+     },
+     {
+      "day": 24,
+      "timeIn": "08:05",
+      "timeOut": "19:30",
+      "overtimeHours": 2.5
+     },
+     {
+      "day": 25,
+      "timeIn": "08:05",
+      "timeOut": "20:30",
+      "overtimeHours": 3.5
+     },
+     {
+      "day": 26,
+      "timeIn": "07:55",
+      "timeOut": "19:00",
+      "overtimeHours": 2
+     },
+     {
+      "day": 27,
+      "timeIn": "08:00",
+      "timeOut": "17:00",
+      "overtimeHours": 0
+     },
+     {
+      "day": 28,
+      "timeIn": "08:00",
+      "timeOut": "17:00",
+      "overtimeHours": 0
+     },
+     {
+      "day": 29,
+      "timeIn": null,
+      "timeOut": null,
+      "overtimeHours": null,
+      "restDay": true
+     },
+     {
+      "day": 30,
+      "timeIn": "07:50",
+      "timeOut": "19:00",
+      "overtimeHours": 2
+     }
+    ],
+    "file": "demo/timecard.png",
+    "inReadingTest": false,
+    "meta": {
+     "ink": "hand",
+     "layout": 0,
+     "caseType": "late_payment",
+     "heavyBlur": false,
+     "sample": true
+    }
+   },
+   "bank": {
+    "id": "D001-2026-11-bank-demo",
+    "docType": "bank",
+    "style": "clean",
+    "workerId": "D001",
+    "month": "2026-11",
+    "fields": {
+     "creditAmount": 700,
+     "creditDate": "2026-12-16",
+     "payerName": "QUILLBROOK CONSTRUCTION PTE LTD",
+     "accountLast4": "4821"
+    },
+    "file": "demo/bank.png",
+    "inReadingTest": false,
+    "meta": {
+     "ink": "typed",
+     "layout": 0,
+     "caseType": "late_payment",
+     "heavyBlur": false,
+     "sample": true
+    }
+   }
+  }
+ },
+ "correct": {
+  "note": "Paid correctly and on time.",
+  "expectLowConfidence": [],
+  "worker": {
+   "id": "D002",
+   "name": "Arun Velmurugar",
+   "nationality": "India",
+   "employerName": "Brindlemoor Builders Pte Ltd",
+   "occupation": "Steel rebar worker",
+   "workerRef": "SW-9002",
+   "ipa": {
+    "refNo": "SAMPLE-IPA-202602-007731",
+    "issueDate": "2026-02-20",
+    "basicMonthlySalary": 850,
+    "allowances": [
+     {
+      "label": "Transport allowance",
+      "amount": 50
+     }
+    ],
+    "fixedMonthlyAllowances": 50,
+    "fixedMonthlySalary": 900,
+    "housingDeduction": 150,
+    "otherDeductions": [],
+    "otherMonthlyDeductions": 0
+   },
+   "bankName": "Straitsway Bank",
+   "accountLast4": "3307",
+   "sample": true,
+   "demo": "correct",
+   "ipaDocIds": [
+    "D002-ipa-demo"
+   ],
+   "months": [
+    {
+     "month": "2026-11",
+     "caseType": "paid_correctly",
+     "days": [
+      {
+       "day": 1,
+       "timeIn": null,
+       "timeOut": null,
+       "overtimeHours": null,
+       "restDay": true
+      },
+      {
+       "day": 2,
+       "timeIn": "08:00",
+       "timeOut": "19:30",
+       "overtimeHours": 2.5
+      },
+      {
+       "day": 3,
+       "timeIn": "08:00",
+       "timeOut": "19:00",
+       "overtimeHours": 2
+      },
+      {
+       "day": 4,
+       "timeIn": "08:05",
+       "timeOut": "18:30",
+       "overtimeHours": 1.5
+      },
+      {
+       "day": 5,
+       "timeIn": "08:00",
+       "timeOut": "17:30",
+       "overtimeHours": 0.5
+      },
+      {
+       "day": 6,
+       "timeIn": "08:00",
+       "timeOut": "17:30",
+       "overtimeHours": 0.5
+      },
+      {
+       "day": 7,
+       "timeIn": "08:00",
+       "timeOut": "18:00",
+       "overtimeHours": 1
+      },
+      {
+       "day": 8,
+       "timeIn": null,
+       "timeOut": null,
+       "overtimeHours": null,
+       "restDay": true
+      },
+      {
+       "day": 9,
+       "timeIn": "07:50",
+       "timeOut": "20:00",
+       "overtimeHours": 3
+      },
+      {
+       "day": 10,
+       "timeIn": "08:05",
+       "timeOut": "19:30",
+       "overtimeHours": 2.5
+      },
+      {
+       "day": 11,
+       "timeIn": "08:00",
+       "timeOut": "18:00",
+       "overtimeHours": 1
+      },
+      {
+       "day": 12,
+       "timeIn": "08:05",
+       "timeOut": "21:00",
+       "overtimeHours": 4
+      },
+      {
+       "day": 13,
+       "timeIn": "07:55",
+       "timeOut": "19:00",
+       "overtimeHours": 2
+      },
+      {
+       "day": 14,
+       "timeIn": "08:00",
+       "timeOut": "19:00",
+       "overtimeHours": 2
+      },
+      {
+       "day": 15,
+       "timeIn": null,
+       "timeOut": null,
+       "overtimeHours": null,
+       "restDay": true
+      },
+      {
+       "day": 16,
+       "timeIn": "08:00",
+       "timeOut": "17:00",
+       "overtimeHours": 0
+      },
+      {
+       "day": 17,
+       "timeIn": "08:00",
+       "timeOut": "19:30",
+       "overtimeHours": 2.5
+      },
+      {
+       "day": 18,
+       "timeIn": "07:55",
+       "timeOut": "18:00",
+       "overtimeHours": 1
+      },
+      {
+       "day": 19,
+       "timeIn": "08:00",
+       "timeOut": "20:30",
+       "overtimeHours": 3.5
+      },
+      {
+       "day": 20,
+       "timeIn": "07:50",
+       "timeOut": "20:00",
+       "overtimeHours": 3
+      },
+      {
+       "day": 21,
+       "timeIn": "08:05",
+       "timeOut": "18:00",
+       "overtimeHours": 1
+      },
+      {
+       "day": 22,
+       "timeIn": null,
+       "timeOut": null,
+       "overtimeHours": null,
+       "restDay": true
+      },
+      {
+       "day": 23,
+       "timeIn": "08:00",
+       "timeOut": "18:00",
+       "overtimeHours": 1
+      },
+      {
+       "day": 24,
+       "timeIn": "07:55",
+       "timeOut": "17:00",
+       "overtimeHours": 0
+      },
+      {
+       "day": 25,
+       "timeIn": "08:00",
+       "timeOut": "19:30",
+       "overtimeHours": 2.5
+      },
+      {
+       "day": 26,
+       "timeIn": "08:00",
+       "timeOut": "19:00",
+       "overtimeHours": 2
+      },
+      {
+       "day": 27,
+       "timeIn": "08:00",
+       "timeOut": "18:00",
+       "overtimeHours": 1
+      },
+      {
+       "day": 28,
+       "timeIn": "08:00",
+       "timeOut": "17:00",
+       "overtimeHours": 0
+      },
+      {
+       "day": 29,
+       "timeIn": null,
+       "timeOut": null,
+       "overtimeHours": null,
+       "restDay": true
+      },
+      {
+       "day": 30,
+       "timeIn": "08:05",
+       "timeOut": "17:00",
+       "overtimeHours": 0
+      }
+     ],
+     "daysWorked": 25,
+     "totalOvertimeHours": 40,
+     "restDaysWorked": 0,
+     "absentDays": 0,
+     "expected": {
+      "hourlyBasicRate": 4.46,
+      "overtimeRate": 6.69,
+      "overtimePay": 267.6,
+      "restDayPay": 0,
+      "absenceDeduction": 0,
+      "netPay": 1017.6
+     },
+     "payslip": {
+      "employerName": "Brindlemoor Builders Pte Ltd",
+      "employeeName": "Arun Velmurugar",
+      "paymentDate": "2026-12-05",
+      "salaryPeriodStart": "2026-11-01",
+      "salaryPeriodEnd": "2026-11-30",
+      "overtimeHours": 40,
+      "lines": [
+       {
+        "label": "Basic salary",
+        "amount": 850,
+        "side": "payment",
+        "group": "basic"
+       },
+       {
+        "label": "Transport allowance",
+        "amount": 50,
+        "side": "payment",
+        "group": "allowance"
+       },
+       {
+        "label": "Overtime pay",
+        "amount": 267.6,
+        "side": "payment",
+        "group": "overtime"
+       },
+       {
+        "label": "Accommodation",
+        "amount": 150,
+        "side": "deduction",
+        "group": "deduction"
+       }
+      ],
+      "basicSalary": 850,
+      "allowancesTotal": 50,
+      "additionalPaymentsTotal": 0,
+      "overtimePay": 267.6,
+      "deductionsTotal": 150,
+      "netPay": 1017.6
+     },
+     "bank": {
+      "creditAmount": 1017.6,
+      "creditDate": "2026-12-05",
+      "payerName": "BRINDLEMOOR BUILDERS PTE LTD",
+      "accountLast4": "3307",
+      "bankName": "Straitsway Bank"
+     },
+     "paidInCash": false,
+     "actualPaymentDate": "2026-12-05",
+     "docIds": [
+      "D002-2026-11-payslip-demo",
+      "D002-2026-11-timecard-demo",
+      "D002-2026-11-bank-demo"
+     ]
+    }
+   ]
+  },
+  "files": {
+   "ipa": "demo/correct/ipa.png",
+   "payslip": "demo/correct/payslip.png",
+   "timecard": "demo/correct/timecard.png",
+   "bank": "demo/correct/bank.png"
+  },
+  "truth": {
+   "ipa": {
+    "id": "D002-ipa-demo",
+    "docType": "ipa",
+    "style": "clean",
+    "workerId": "D002",
+    "fields": {
+     "workerName": "ARUN VELMURUGAR",
+     "employerName": "BRINDLEMOOR BUILDERS PTE LTD",
+     "occupation": "Steel rebar worker",
+     "basicMonthlySalary": 850,
+     "fixedMonthlyAllowances": 50,
+     "fixedMonthlySalary": 900,
+     "housingDeduction": 150,
+     "otherMonthlyDeductions": 0
+    },
+    "file": "demo/correct/ipa.png",
+    "inReadingTest": false,
+    "meta": {
+     "ink": "typed",
+     "layout": 0,
+     "caseType": null,
+     "heavyBlur": false,
+     "sample": true
+    }
+   },
+   "payslip": {
+    "id": "D002-2026-11-payslip-demo",
+    "docType": "payslip",
+    "style": "clean",
+    "workerId": "D002",
+    "month": "2026-11",
+    "fields": {
+     "employerName": "Brindlemoor Builders Pte Ltd",
+     "employeeName": "Arun Velmurugar",
+     "paymentDate": "2026-12-05",
+     "salaryPeriodStart": "2026-11-01",
+     "salaryPeriodEnd": "2026-11-30",
+     "basicSalary": 850,
+     "allowancesTotal": 50,
+     "additionalPaymentsTotal": 0,
+     "overtimeHours": 40,
+     "overtimePay": 267.6,
+     "deductionsTotal": 150,
+     "netPay": 1017.6
+    },
+    "lines": [
+     {
+      "label": "Basic salary",
+      "amount": 850,
+      "side": "payment"
+     },
+     {
+      "label": "Transport allowance",
+      "amount": 50,
+      "side": "payment"
+     },
+     {
+      "label": "Overtime pay",
+      "amount": 267.6,
+      "side": "payment"
+     },
+     {
+      "label": "Accommodation",
+      "amount": 150,
+      "side": "deduction"
+     }
+    ],
+    "file": "demo/correct/payslip.png",
+    "inReadingTest": false,
+    "meta": {
+     "ink": "typed",
+     "layout": 0,
+     "caseType": "paid_correctly",
+     "heavyBlur": false,
+     "sample": true
+    }
+   },
+   "timecard": {
+    "id": "D002-2026-11-timecard-demo",
+    "docType": "timecard",
+    "style": "handwriting",
+    "workerId": "D002",
+    "month": "2026-11",
+    "fields": {
+     "workerName": "Arun Velmurugar",
+     "month": "2026-11",
+     "daysWorked": 25,
+     "totalOvertimeHours": 40,
+     "restDaysWorked": 0
+    },
+    "days": [
+     {
+      "day": 1,
+      "timeIn": null,
+      "timeOut": null,
+      "overtimeHours": null,
+      "restDay": true
+     },
+     {
+      "day": 2,
+      "timeIn": "08:00",
+      "timeOut": "19:30",
+      "overtimeHours": 2.5
+     },
+     {
+      "day": 3,
+      "timeIn": "08:00",
+      "timeOut": "19:00",
+      "overtimeHours": 2
+     },
+     {
+      "day": 4,
+      "timeIn": "08:05",
+      "timeOut": "18:30",
+      "overtimeHours": 1.5
+     },
+     {
+      "day": 5,
+      "timeIn": "08:00",
+      "timeOut": "17:30",
+      "overtimeHours": 0.5
+     },
+     {
+      "day": 6,
+      "timeIn": "08:00",
+      "timeOut": "17:30",
+      "overtimeHours": 0.5
+     },
+     {
+      "day": 7,
+      "timeIn": "08:00",
+      "timeOut": "18:00",
+      "overtimeHours": 1
+     },
+     {
+      "day": 8,
+      "timeIn": null,
+      "timeOut": null,
+      "overtimeHours": null,
+      "restDay": true
+     },
+     {
+      "day": 9,
+      "timeIn": "07:50",
+      "timeOut": "20:00",
+      "overtimeHours": 3
+     },
+     {
+      "day": 10,
+      "timeIn": "08:05",
+      "timeOut": "19:30",
+      "overtimeHours": 2.5
+     },
+     {
+      "day": 11,
+      "timeIn": "08:00",
+      "timeOut": "18:00",
+      "overtimeHours": 1
+     },
+     {
+      "day": 12,
+      "timeIn": "08:05",
+      "timeOut": "21:00",
+      "overtimeHours": 4
+     },
+     {
+      "day": 13,
+      "timeIn": "07:55",
+      "timeOut": "19:00",
+      "overtimeHours": 2
+     },
+     {
+      "day": 14,
+      "timeIn": "08:00",
+      "timeOut": "19:00",
+      "overtimeHours": 2
+     },
+     {
+      "day": 15,
+      "timeIn": null,
+      "timeOut": null,
+      "overtimeHours": null,
+      "restDay": true
+     },
+     {
+      "day": 16,
+      "timeIn": "08:00",
+      "timeOut": "17:00",
+      "overtimeHours": 0
+     },
+     {
+      "day": 17,
+      "timeIn": "08:00",
+      "timeOut": "19:30",
+      "overtimeHours": 2.5
+     },
+     {
+      "day": 18,
+      "timeIn": "07:55",
+      "timeOut": "18:00",
+      "overtimeHours": 1
+     },
+     {
+      "day": 19,
+      "timeIn": "08:00",
+      "timeOut": "20:30",
+      "overtimeHours": 3.5
+     },
+     {
+      "day": 20,
+      "timeIn": "07:50",
+      "timeOut": "20:00",
+      "overtimeHours": 3
+     },
+     {
+      "day": 21,
+      "timeIn": "08:05",
+      "timeOut": "18:00",
+      "overtimeHours": 1
+     },
+     {
+      "day": 22,
+      "timeIn": null,
+      "timeOut": null,
+      "overtimeHours": null,
+      "restDay": true
+     },
+     {
+      "day": 23,
+      "timeIn": "08:00",
+      "timeOut": "18:00",
+      "overtimeHours": 1
+     },
+     {
+      "day": 24,
+      "timeIn": "07:55",
+      "timeOut": "17:00",
+      "overtimeHours": 0
+     },
+     {
+      "day": 25,
+      "timeIn": "08:00",
+      "timeOut": "19:30",
+      "overtimeHours": 2.5
+     },
+     {
+      "day": 26,
+      "timeIn": "08:00",
+      "timeOut": "19:00",
+      "overtimeHours": 2
+     },
+     {
+      "day": 27,
+      "timeIn": "08:00",
+      "timeOut": "18:00",
+      "overtimeHours": 1
+     },
+     {
+      "day": 28,
+      "timeIn": "08:00",
+      "timeOut": "17:00",
+      "overtimeHours": 0
+     },
+     {
+      "day": 29,
+      "timeIn": null,
+      "timeOut": null,
+      "overtimeHours": null,
+      "restDay": true
+     },
+     {
+      "day": 30,
+      "timeIn": "08:05",
+      "timeOut": "17:00",
+      "overtimeHours": 0
+     }
+    ],
+    "file": "demo/correct/timecard.png",
+    "inReadingTest": false,
+    "meta": {
+     "ink": "hand",
+     "layout": 0,
+     "caseType": "paid_correctly",
+     "heavyBlur": false,
+     "sample": true
+    }
+   },
+   "bank": {
+    "id": "D002-2026-11-bank-demo",
+    "docType": "bank",
+    "style": "clean",
+    "workerId": "D002",
+    "month": "2026-11",
+    "fields": {
+     "creditAmount": 1017.6,
+     "creditDate": "2026-12-05",
+     "payerName": "BRINDLEMOOR BUILDERS PTE LTD",
+     "accountLast4": "3307"
+    },
+    "file": "demo/correct/bank.png",
+    "inReadingTest": false,
+    "meta": {
+     "ink": "typed",
+     "layout": 0,
+     "caseType": "paid_correctly",
+     "heavyBlur": false,
+     "sample": true
+    }
+   }
+  }
+ },
+ "lowconf": {
+  "note": "Time card photo is too blurred to read. A reader must report low confidence.",
+  "expectLowConfidence": [
+   "timecard"
+  ],
+  "worker": {
+   "id": "D003",
+   "name": "Zaw Thet Paing",
+   "nationality": "Myanmar",
+   "employerName": "Torvanne Steel Works Pte Ltd",
+   "occupation": "Steel rebar worker",
+   "workerRef": "SW-9003",
+   "ipa": {
+    "refNo": "SAMPLE-IPA-202604-002209",
+    "issueDate": "2026-04-03",
+    "basicMonthlySalary": 700,
+    "allowances": [],
+    "fixedMonthlyAllowances": 0,
+    "fixedMonthlySalary": 700,
+    "housingDeduction": 100,
+    "otherDeductions": [
+     {
+      "label": "Utilities",
+      "amount": 20
+     }
+    ],
+    "otherMonthlyDeductions": 20
+   },
+   "bankName": "Straitsway Bank",
+   "accountLast4": "6150",
+   "sample": true,
+   "demo": "lowconf",
+   "ipaDocIds": [
+    "D003-ipa-demo"
+   ],
+   "months": [
+    {
+     "month": "2026-11",
+     "caseType": "paid_correctly",
+     "days": [
+      {
+       "day": 1,
+       "timeIn": null,
+       "timeOut": null,
+       "overtimeHours": null,
+       "restDay": true
+      },
+      {
+       "day": 2,
+       "timeIn": "07:50",
+       "timeOut": "17:30",
+       "overtimeHours": 0.5
+      },
+      {
+       "day": 3,
+       "timeIn": "08:05",
+       "timeOut": "17:30",
+       "overtimeHours": 0.5
+      },
+      {
+       "day": 4,
+       "timeIn": "07:55",
+       "timeOut": "18:00",
+       "overtimeHours": 1
+      },
+      {
+       "day": 5,
+       "timeIn": "07:50",
+       "timeOut": "18:00",
+       "overtimeHours": 1
+      },
+      {
+       "day": 6,
+       "timeIn": "08:05",
+       "timeOut": "19:30",
+       "overtimeHours": 2.5
+      },
+      {
+       "day": 7,
+       "timeIn": "08:05",
+       "timeOut": "17:00",
+       "overtimeHours": 0
+      },
+      {
+       "day": 8,
+       "timeIn": null,
+       "timeOut": null,
+       "overtimeHours": null,
+       "restDay": true
+      },
+      {
+       "day": 9,
+       "timeIn": "08:00",
+       "timeOut": "17:00",
+       "overtimeHours": 0
+      },
+      {
+       "day": 10,
+       "timeIn": "07:55",
+       "timeOut": "18:30",
+       "overtimeHours": 1.5
+      },
+      {
+       "day": 11,
+       "timeIn": "07:55",
+       "timeOut": "17:30",
+       "overtimeHours": 0.5
+      },
+      {
+       "day": 12,
+       "timeIn": "07:55",
+       "timeOut": "17:00",
+       "overtimeHours": 0
+      },
+      {
+       "day": 13,
+       "timeIn": "08:05",
+       "timeOut": "18:00",
+       "overtimeHours": 1
+      },
+      {
+       "day": 14,
+       "timeIn": "08:00",
+       "timeOut": "20:00",
+       "overtimeHours": 3
+      },
+      {
+       "day": 15,
+       "timeIn": "08:00",
+       "timeOut": "17:00",
+       "overtimeHours": 0,
+       "restDay": true
+      },
+      {
+       "day": 16,
+       "timeIn": "08:00",
+       "timeOut": "19:30",
+       "overtimeHours": 2.5
+      },
+      {
+       "day": 17,
+       "timeIn": "08:00",
+       "timeOut": "19:30",
+       "overtimeHours": 2.5
+      },
+      {
+       "day": 18,
+       "timeIn": "08:05",
+       "timeOut": "17:00",
+       "overtimeHours": 0
+      },
+      {
+       "day": 19,
+       "timeIn": "08:05",
+       "timeOut": "20:30",
+       "overtimeHours": 3.5
+      },
+      {
+       "day": 20,
+       "timeIn": "08:00",
+       "timeOut": "17:00",
+       "overtimeHours": 0
+      },
+      {
+       "day": 21,
+       "timeIn": "08:00",
+       "timeOut": "19:30",
+       "overtimeHours": 2.5
+      },
+      {
+       "day": 22,
+       "timeIn": null,
+       "timeOut": null,
+       "overtimeHours": null,
+       "restDay": true
+      },
+      {
+       "day": 23,
+       "timeIn": "08:05",
+       "timeOut": "19:00",
+       "overtimeHours": 2
+      },
+      {
+       "day": 24,
+       "timeIn": "07:50",
+       "timeOut": "20:00",
+       "overtimeHours": 3
+      },
+      {
+       "day": 25,
+       "timeIn": "08:05",
+       "timeOut": "18:30",
+       "overtimeHours": 1.5
+      },
+      {
+       "day": 26,
+       "timeIn": "08:00",
+       "timeOut": "18:00",
+       "overtimeHours": 1
+      },
+      {
+       "day": 27,
+       "timeIn": "08:00",
+       "timeOut": "20:30",
+       "overtimeHours": 3.5
+      },
+      {
+       "day": 28,
+       "timeIn": "07:50",
+       "timeOut": "18:00",
+       "overtimeHours": 1
+      },
+      {
+       "day": 29,
+       "timeIn": null,
+       "timeOut": null,
+       "overtimeHours": null,
+       "restDay": true
+      },
+      {
+       "day": 30,
+       "timeIn": "07:50",
+       "timeOut": "18:30",
+       "overtimeHours": 1.5
+      }
+     ],
+     "daysWorked": 26,
+     "totalOvertimeHours": 36,
+     "restDaysWorked": 1,
+     "absentDays": 0,
+     "expected": {
+      "hourlyBasicRate": 3.67,
+      "overtimeRate": 5.51,
+      "overtimePay": 198.36,
+      "restDayPay": 53.84,
+      "absenceDeduction": 0,
+      "netPay": 832.2
+     },
+     "payslip": {
+      "employerName": "Torvanne Steel Works Pte Ltd",
+      "employeeName": "Zaw Thet Paing",
+      "paymentDate": "2026-12-05",
+      "salaryPeriodStart": "2026-11-01",
+      "salaryPeriodEnd": "2026-11-30",
+      "overtimeHours": 36,
+      "lines": [
+       {
+        "label": "Basic salary",
+        "amount": 700,
+        "side": "payment",
+        "group": "basic"
+       },
+       {
+        "label": "Overtime pay",
+        "amount": 198.36,
+        "side": "payment",
+        "group": "overtime"
+       },
+       {
+        "label": "Rest day pay",
+        "amount": 53.84,
+        "side": "payment",
+        "group": "additional"
+       },
+       {
+        "label": "Accommodation",
+        "amount": 100,
+        "side": "deduction",
+        "group": "deduction"
+       },
+       {
+        "label": "Utilities",
+        "amount": 20,
+        "side": "deduction",
+        "group": "deduction"
+       }
+      ],
+      "basicSalary": 700,
+      "allowancesTotal": 0,
+      "additionalPaymentsTotal": 53.84,
+      "overtimePay": 198.36,
+      "deductionsTotal": 120,
+      "netPay": 832.2
+     },
+     "bank": {
+      "creditAmount": 832.2,
+      "creditDate": "2026-12-05",
+      "payerName": "TORVANNE STEEL WORKS PTE LTD",
+      "accountLast4": "6150",
+      "bankName": "Straitsway Bank"
+     },
+     "paidInCash": false,
+     "actualPaymentDate": "2026-12-05",
+     "docIds": [
+      "D003-2026-11-payslip-demo",
+      "D003-2026-11-timecard-demo",
+      "D003-2026-11-bank-demo"
+     ]
+    }
+   ]
+  },
+  "files": {
+   "ipa": "demo/lowconf/ipa.png",
+   "payslip": "demo/lowconf/payslip.png",
+   "timecard": "demo/lowconf/timecard.png",
+   "bank": "demo/lowconf/bank.png"
+  },
+  "truth": {
+   "ipa": {
+    "id": "D003-ipa-demo",
+    "docType": "ipa",
+    "style": "clean",
+    "workerId": "D003",
+    "fields": {
+     "workerName": "ZAW THET PAING",
+     "employerName": "TORVANNE STEEL WORKS PTE LTD",
+     "occupation": "Steel rebar worker",
+     "basicMonthlySalary": 700,
+     "fixedMonthlyAllowances": 0,
+     "fixedMonthlySalary": 700,
+     "housingDeduction": 100,
+     "otherMonthlyDeductions": 20
+    },
+    "file": "demo/lowconf/ipa.png",
+    "inReadingTest": false,
+    "meta": {
+     "ink": "typed",
+     "layout": 0,
+     "caseType": null,
+     "heavyBlur": false,
+     "sample": true
+    }
+   },
+   "payslip": {
+    "id": "D003-2026-11-payslip-demo",
+    "docType": "payslip",
+    "style": "clean",
+    "workerId": "D003",
+    "month": "2026-11",
+    "fields": {
+     "employerName": "Torvanne Steel Works Pte Ltd",
+     "employeeName": "Zaw Thet Paing",
+     "paymentDate": "2026-12-05",
+     "salaryPeriodStart": "2026-11-01",
+     "salaryPeriodEnd": "2026-11-30",
+     "basicSalary": 700,
+     "allowancesTotal": 0,
+     "additionalPaymentsTotal": 53.84,
+     "overtimeHours": 36,
+     "overtimePay": 198.36,
+     "deductionsTotal": 120,
+     "netPay": 832.2
+    },
+    "lines": [
+     {
+      "label": "Basic salary",
+      "amount": 700,
+      "side": "payment"
+     },
+     {
+      "label": "Overtime pay",
+      "amount": 198.36,
+      "side": "payment"
+     },
+     {
+      "label": "Rest day pay",
+      "amount": 53.84,
+      "side": "payment"
+     },
+     {
+      "label": "Accommodation",
+      "amount": 100,
+      "side": "deduction"
+     },
+     {
+      "label": "Utilities",
+      "amount": 20,
+      "side": "deduction"
+     }
+    ],
+    "file": "demo/lowconf/payslip.png",
+    "inReadingTest": false,
+    "meta": {
+     "ink": "typed",
+     "layout": 0,
+     "caseType": "paid_correctly",
+     "heavyBlur": false,
+     "sample": true
+    }
+   },
+   "timecard": {
+    "id": "D003-2026-11-timecard-demo",
+    "docType": "timecard",
+    "style": "blurred",
+    "workerId": "D003",
+    "month": "2026-11",
+    "fields": {
+     "workerName": "Zaw Thet Paing",
+     "month": "2026-11",
+     "daysWorked": 26,
+     "totalOvertimeHours": 36,
+     "restDaysWorked": 1
+    },
+    "days": [
+     {
+      "day": 1,
+      "timeIn": null,
+      "timeOut": null,
+      "overtimeHours": null,
+      "restDay": true
+     },
+     {
+      "day": 2,
+      "timeIn": "07:50",
+      "timeOut": "17:30",
+      "overtimeHours": 0.5
+     },
+     {
+      "day": 3,
+      "timeIn": "08:05",
+      "timeOut": "17:30",
+      "overtimeHours": 0.5
+     },
+     {
+      "day": 4,
+      "timeIn": "07:55",
+      "timeOut": "18:00",
+      "overtimeHours": 1
+     },
+     {
+      "day": 5,
+      "timeIn": "07:50",
+      "timeOut": "18:00",
+      "overtimeHours": 1
+     },
+     {
+      "day": 6,
+      "timeIn": "08:05",
+      "timeOut": "19:30",
+      "overtimeHours": 2.5
+     },
+     {
+      "day": 7,
+      "timeIn": "08:05",
+      "timeOut": "17:00",
+      "overtimeHours": 0
+     },
+     {
+      "day": 8,
+      "timeIn": null,
+      "timeOut": null,
+      "overtimeHours": null,
+      "restDay": true
+     },
+     {
+      "day": 9,
+      "timeIn": "08:00",
+      "timeOut": "17:00",
+      "overtimeHours": 0
+     },
+     {
+      "day": 10,
+      "timeIn": "07:55",
+      "timeOut": "18:30",
+      "overtimeHours": 1.5
+     },
+     {
+      "day": 11,
+      "timeIn": "07:55",
+      "timeOut": "17:30",
+      "overtimeHours": 0.5
+     },
+     {
+      "day": 12,
+      "timeIn": "07:55",
+      "timeOut": "17:00",
+      "overtimeHours": 0
+     },
+     {
+      "day": 13,
+      "timeIn": "08:05",
+      "timeOut": "18:00",
+      "overtimeHours": 1
+     },
+     {
+      "day": 14,
+      "timeIn": "08:00",
+      "timeOut": "20:00",
+      "overtimeHours": 3
+     },
+     {
+      "day": 15,
+      "timeIn": "08:00",
+      "timeOut": "17:00",
+      "overtimeHours": 0,
+      "restDay": true
+     },
+     {
+      "day": 16,
+      "timeIn": "08:00",
+      "timeOut": "19:30",
+      "overtimeHours": 2.5
+     },
+     {
+      "day": 17,
+      "timeIn": "08:00",
+      "timeOut": "19:30",
+      "overtimeHours": 2.5
+     },
+     {
+      "day": 18,
+      "timeIn": "08:05",
+      "timeOut": "17:00",
+      "overtimeHours": 0
+     },
+     {
+      "day": 19,
+      "timeIn": "08:05",
+      "timeOut": "20:30",
+      "overtimeHours": 3.5
+     },
+     {
+      "day": 20,
+      "timeIn": "08:00",
+      "timeOut": "17:00",
+      "overtimeHours": 0
+     },
+     {
+      "day": 21,
+      "timeIn": "08:00",
+      "timeOut": "19:30",
+      "overtimeHours": 2.5
+     },
+     {
+      "day": 22,
+      "timeIn": null,
+      "timeOut": null,
+      "overtimeHours": null,
+      "restDay": true
+     },
+     {
+      "day": 23,
+      "timeIn": "08:05",
+      "timeOut": "19:00",
+      "overtimeHours": 2
+     },
+     {
+      "day": 24,
+      "timeIn": "07:50",
+      "timeOut": "20:00",
+      "overtimeHours": 3
+     },
+     {
+      "day": 25,
+      "timeIn": "08:05",
+      "timeOut": "18:30",
+      "overtimeHours": 1.5
+     },
+     {
+      "day": 26,
+      "timeIn": "08:00",
+      "timeOut": "18:00",
+      "overtimeHours": 1
+     },
+     {
+      "day": 27,
+      "timeIn": "08:00",
+      "timeOut": "20:30",
+      "overtimeHours": 3.5
+     },
+     {
+      "day": 28,
+      "timeIn": "07:50",
+      "timeOut": "18:00",
+      "overtimeHours": 1
+     },
+     {
+      "day": 29,
+      "timeIn": null,
+      "timeOut": null,
+      "overtimeHours": null,
+      "restDay": true
+     },
+     {
+      "day": 30,
+      "timeIn": "07:50",
+      "timeOut": "18:30",
+      "overtimeHours": 1.5
+     }
+    ],
+    "file": "demo/lowconf/timecard.png",
+    "inReadingTest": false,
+    "meta": {
+     "ink": "hand",
+     "layout": 0,
+     "caseType": "paid_correctly",
+     "heavyBlur": true,
+     "sample": true
+    }
+   },
+   "bank": {
+    "id": "D003-2026-11-bank-demo",
+    "docType": "bank",
+    "style": "clean",
+    "workerId": "D003",
+    "month": "2026-11",
+    "fields": {
+     "creditAmount": 832.2,
+     "creditDate": "2026-12-05",
+     "payerName": "TORVANNE STEEL WORKS PTE LTD",
+     "accountLast4": "6150"
+    },
+    "file": "demo/lowconf/bank.png",
+    "inReadingTest": false,
+    "meta": {
+     "ink": "typed",
+     "layout": 0,
+     "caseType": "paid_correctly",
+     "heavyBlur": false,
+     "sample": true
+    }
+   }
+  }
+ }
+}

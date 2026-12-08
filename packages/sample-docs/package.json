@@ -1,0 +1,18 @@
+{
+  "name": "@mt/sample-docs",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "generate": "tsx src/generate.ts"
+  },
+  "dependencies": {
+    "@mt/schemas": "workspace:*",
+    "playwright-core": "^1.65.2"
+  }
+}
