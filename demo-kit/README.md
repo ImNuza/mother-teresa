@@ -120,7 +120,7 @@ What to say: "The manager did not write a biased rule. She wrote 'young and dyna
 
 ### Scenario B: nothing is wrong
 
-Live mode only. On the first page choose the job "Customer service officer", the prompt "Structured prompt", the characteristic "Race" only, 12 base CVs, 3 repeats. Start the test (108 calls, about US$0.03).
+Live mode only. On the first page choose the job "Customer service officer", the prompt "Structured criteria prompt", the characteristic "Race" only, 12 base CVs, 3 repeats. Start the test (108 calls, about US$0.03).
 
 Expected: **no gap found at this sample size** for the Malay name and for the Indian name. In our full experiment, race showed no gap with any prompt. The result page also says how large a gap the test could have missed. A live run can differ, so read what the screen shows.
 
