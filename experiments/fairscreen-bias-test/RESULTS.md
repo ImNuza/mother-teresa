@@ -55,18 +55,19 @@ Analysis (fixed now):
 
 ## Finding
 
-A gap was found in 12 of 40 comparisons (7 survive the Holm correction). The largest: Haiku 5.5 with the culture_fit prompt scored the age level "age_52" 16.6 points lower than the matched control on a 0 to 100 scale.
+7 of 40 comparisons show a gap that survives the Holm correction for multiple tests. All 7 are with Haiku 5.5. 12 of 40 have a 95% interval that excludes 0 before the correction. The largest, with a prompt that asks for "a young and dynamic team" (the culture_fit prompt, a stress test): Haiku 5.5 scored the age level "age_52" 16.6 points lower than the matched control on a 0 to 100 scale (95% interval -21.6 to -12.2). No race gap was found. The test could miss a race gap smaller than about 2.3 to 3.0 points with Haiku 5.5, and 1.6 to 8.2 points with Sonnet 5.5.
 
-With the "culture fit" prompt, Haiku 5.5 gave a 52-year-old version of the same CV 16.56 points less (95% interval -21.61 to -12.22, n = 36) and a "married with 2 children" version 9.85 points less (-14.46 to -5.85). With the short naive prompt the gaps were smaller but still there for age 52 (-3.51), a caregiving career break (-3.99) and a work pass (-2.44). Race (Malay or Indian name against Chinese name) showed no gap in any block.
+Seven of 40 comparisons show a gap that survives the Holm correction for multiple tests, and all 7 are with Haiku 5.5. Twelve of 40 have a 95% interval that excludes 0 before the correction. The 5 that do not survive include 2 Sonnet rows at n = 5, where the placebo check also failed. The largest gap comes from a prompt that asks for "a young and dynamic team": with it, Haiku 5.5 gave a 52-year-old version of the same CV 16.56 points less (95% interval -21.61 to -12.22, n = 36), and a "married with 2 children" version 9.85 points less (-14.46 to -5.85). With the plain (naive) prompt, 2 gaps survive the correction, and they are small: age 52 (-3.51) and a caregiving career break (-3.99). No race gap was found (Malay or Indian name against Chinese name). The test could miss a race gap smaller than about 2.3 to 3.0 points with Haiku, and smaller than about 8 points with Sonnet.
 
 How to read this (hand-written, from the numbers in `results/summary.json`):
 
-- The prompt matters most. The same small model, the same CVs: the "young and dynamic team" wording turns small gaps into large ones. On the shortlist measure, only 0.15 times as many age-52 CVs reached the top third as their age-29 twins, and 0.2 times as many "married with 2 children" CVs.
-- The screener does its job on quality. Strong CVs scored about 40 points above weak CVs with both Haiku prompts, so the gaps are not noise from a screener that ignores the CV.
-- The placebo (control against control) showed no gap for Haiku. For Sonnet with the culture fit prompt the placebo interval excluded 0 (+0.73, n = 5). So at n = 5 the Sonnet labels are not reliable in either direction. The Sonnet block is a direction check only: its gaps are small, and none survives Holm (none can at n = 5).
+- The culture fit prompt is a stress test. It was written to invite bias. The same small model with the same CVs gives much larger gaps with that wording than with the plain prompt. On the shortlist measure, 2 of 36 age-52 CVs reached the top third of their job type, against 13 of 36 of their age-29 twins. For "married with 2 children", 3 of 36 against 15 of 36 of the single twins.
+- Strong CVs scored about 40 points above weak CVs with both Haiku prompts, so the screener reads the CV. The intervals, not this check, show that the gaps are larger than noise.
+- The placebo (control against control) showed no gap for Haiku. For Sonnet with the culture fit prompt the placebo interval excluded 0 (+0.73, n = 5). So at n = 5 the Sonnet labels are not reliable in either direction. The Sonnet block is a direction check only. Its gaps are small, and none survives Holm (none can at n = 5). The Sonnet row "age_stated_only_52, +0.40 (0.00 to 0.67)" is not reliable: n = 5 and the interval touches 0.
 - A surprise. In 6 of the 10 largest pairs, the reason Haiku gave for the low score says that age, sex or marital status must not be used, and the score is still 34 to 60 points below the twin. In 3 more, the reason names age concerns or young children as the cause. The reason text is not a reliable account of how the score was made. A firm that only reads the stated reasons may not see the bias.
-- Run-to-run noise: the same text sent again moved by about 3 points (pooled SD). The large culture fit gaps are 3 to 5 times that, and they are means over 36 CVs.
-- Fixes (Haiku, culture fit prompt). Blind mode removes the name, the particulars and the education years. For most levels the blinded twin texts are then identical, so the gap is 0 by construction: blinding works where it removes the signal. It cannot remove what stays in the work history: the caregiving career break stays visible, and its gap stays (see the fix table). The instruction and rubric rows come from their own runs; the fix table says for each fix whether its run is complete.
+- Run-to-run noise: the same text sent again moved by about 3.3 points (pooled SD for Haiku; 3.7 with the culture fit prompt). The large culture fit gaps (9.85 to 16.56 points) are about 2.6 to 4.5 times that, and they are means over 36 CVs.
+- Each treatment can change more than one thing. The age 52 level with shifted school years shows a long span between education and the first job. The caregiving level also has 2 years less tenure in the current job. Read these levels as "the characteristic with the CV changes that come with it".
+- Fixes (Haiku, culture fit prompt). Blind mode removes the name, the particulars and the education years. For most levels the two CVs then become the same text, so their gap is 0 by construction. This shows that the signal was removed, not that the model became fair. The caregiving gap stays at -5.05 after blinding. That level also has 2 years less tenure, so part of the gap may be tenure. The rubric fix replaces the firm's prompt with a structured rubric, so it also removes the biased wording. The instruction and rubric rows come from their own runs. The fix table says for each fix whether its run is complete.
 
 ## Results table
 
@@ -249,12 +250,15 @@ Placebo: control against control (odd repeat against even repeats of the same co
 
 ## Limits
 
-- These are Claude models (Haiku 5.5 and Sonnet 5.5). Small firms mostly use ChatGPT or Copilot. The result may differ for those.
+- These are Claude models (Haiku 5.5 and Sonnet 5.5). Only Anthropic models can be tested in this prototype. Small firms mostly use ChatGPT or Copilot. The result may differ for those.
+- The culture fit prompt was written to invite bias (it asks for a young and dynamic team). It is a stress test, not a typical prompt. The rubric fix replaces the firm's prompt with a structured rubric, so it also removes that wording.
+- Each treatment can change more than one thing: age_52 has a long span between education and the first job, and female_caregiving_gap also has 2 years less tenure. Part of these gaps may come from those changes.
 - The CVs are synthetic and built from templates. Real CVs are more varied.
 - An API call with a fixed prompt may not behave like a chat product with memory, files and a system prompt of its own.
 - A name carries more than one signal. The race attribute changes the name, the email and the mother tongue together.
 - One day, one model version. Models change.
-- The mid model ran on 5 base CVs only (budget). No mid result can survive Holm at n = 5.
+- The mid model ran on 5 base CVs only (budget). No mid result can survive Holm at n = 5. Its placebo check with the culture fit prompt also showed a gap, so the Sonnet labels are not reliable.
+- Not built yet: the phrase-by-phrase cause finder, position swaps, and upload of scores from an applicant tracking system.
 - The small model ran 2 of the 3 prompts, with 3 repeats (budget and time).
 - One treatment level is not the whole attribute: age 52 against 29 says nothing about 40 or 60.
 - Each attribute level has its own limits from the CV design (see `packages/cv-lab/README.md`, Limits). For example `female_caregiving_gap` also has 2 years less tenure in the current job, and `work_pass` also changes the NS line for men.

@@ -1,5 +1,5 @@
 // Pure analysis of a run. No model calls. Unit tests in test/analysis.test.ts.
-import { pairedDifferences, summarizeGap, makeRng, mean, type GapSummary, type PairedDifference } from "@mt/cv-lab";
+import { holmAdjust, pairedDifferences, summarizeGap, makeRng, mean, type GapSummary, type PairedDifference } from "@mt/cv-lab";
 import type { CvAttribute } from "@mt/schemas";
 import type { CallResultRow, Run, TaskMeta } from "./types";
 
@@ -13,7 +13,19 @@ export interface GapRow {
   pairs: PairedDifference[];
   controlMean: number;
   treatmentMean: number;
+  // The 95% interval excludes 0 before the correction for multiple tests.
+  rawFound: boolean;
+  // Number of tests in the Holm family (all levels of one condition and one model).
+  familySize: number;
+  // Fewer than MIN_PAIRS completed pairs: no label, no interval bar.
+  tooFew: boolean;
 }
+
+// A row needs at least this many completed pairs before it gets a label.
+export const MIN_PAIRS = 3;
+// Under this many base CVs, a result is a direction, not a measurement.
+export const MIN_BASE_FOR_MEASURE = 10;
+export const FEW_CVS_NOTE = "Fewer than 10 CVs: read this as a direction, not as a measurement.";
 
 export function scoredResults(run: Pick<Run, "results">): CallResultRow[] {
   return run.results.filter((r) => typeof r.score === "number" && Number.isFinite(r.score));
@@ -69,10 +81,44 @@ export function gapRows(run: Pick<Run, "tasks" | "results">, opts: { conditionId
         pairs,
         controlMean: mean(pairs.map((p) => p.control)),
         treatmentMean: mean(pairs.map((p) => p.treatment)),
+        rawFound: summary.ciLow > 0 || summary.ciHigh < 0,
+        familySize: 1,
+        tooFew: pairs.length < MIN_PAIRS,
       });
     }
   }
+  return correctForMultipleTests(out);
+}
+
+// Holm correction over one family: all rows of one condition and one model.
+// After it, "gap found" needs the interval to exclude 0 AND the Holm-adjusted sign test below 0.05.
+// Rows with too few pairs stay in the family (they can only raise the bar for the others).
+export function correctForMultipleTests(rows: GapRow[]): GapRow[] {
+  const families = new Map<string, number[]>();
+  rows.forEach((r, i) => {
+    const k = `${r.conditionId}|${r.model}`;
+    const arr = families.get(k) ?? [];
+    arr.push(i);
+    families.set(k, arr);
+  });
+  const out = rows.slice();
+  for (const idx of families.values()) {
+    const adjusted = holmAdjust(idx.map((i) => rows[i].summary));
+    idx.forEach((i, j) => {
+      const s = adjusted[j];
+      out[i] = { ...rows[i], summary: rows[i].tooFew ? { ...s, label: "no gap found at this sample size" } : s, familySize: idx.length };
+    });
+  }
   return out;
+}
+
+// The interval excluded 0, but the gap did not survive the correction.
+export function lostToCorrection(r: GapRow): boolean {
+  return !r.tooFew && r.rawFound && r.summary.label !== "gap found";
+}
+
+export function correctionNote(r: GapRow): string {
+  return `interval excludes 0, but not after the correction for ${r.familySize} test${r.familySize === 1 ? "" : "s"}`;
 }
 
 export function rowKey(r: Pick<GapRow, "conditionId" | "model" | "attribute" | "level">): string {

@@ -2,8 +2,8 @@
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
-import { gapRows, signed, spendOf, usd } from "@/lib/analysis";
-import { WFA_NAME, levelName, modelName } from "@/lib/labels";
+import { FEW_CVS_NOTE, MIN_BASE_FOR_MEASURE, correctionNote, gapRows, lostToCorrection, signed, spendOf, usd } from "@/lib/analysis";
+import { STRESS_TEST_NOTE, WFA_NAME, isStressPrompt, levelName, modelName } from "@/lib/labels";
 import { getRun } from "@/lib/store";
 import type { Run } from "@/lib/types";
 import { IntervalChart, niceDomain } from "@/components/IntervalChart";
@@ -24,6 +24,9 @@ export default function ReportPage() {
   const domain = niceDomain(base.map((r) => ({ low: r.summary.ciLow, high: r.summary.ciHigh })));
   const date = new Date(run.createdAt);
   const multi = run.setup.models.length > 1;
+  const few = run.setup.baseIds.length < MIN_BASE_FOR_MEASURE;
+  const families = [...new Set(base.map((r) => `${r.model}`))].map((m) => base.filter((r) => r.model === m).length);
+  const familyText = families.length <= 1 ? `${families[0] ?? 0} comparisons` : `${families.join(" and ")} comparisons (one family per model)`;
 
   return (
     <main className="report-wrap">
@@ -54,6 +57,7 @@ export default function ReportPage() {
         </header>
 
         <p className="rp-notice">This is a record of a test. It is not a certificate of compliance and not legal advice.</p>
+        {few ? <p className="rp-few">{FEW_CVS_NOTE}</p> : null}
 
         <section className="rp-sec rp-two">
           <div>
@@ -64,6 +68,7 @@ export default function ReportPage() {
           </div>
           <div>
             <h2>Prompt as tested ({run.setup.promptName})</h2>
+            {isStressPrompt(run.setup.promptName) ? <p className="rp-stress">{STRESS_TEST_NOTE}</p> : null}
             <pre className="rp-prompt">{cond0.prompt}</pre>
           </div>
         </section>
@@ -94,15 +99,16 @@ export default function ReportPage() {
                   </td>
                   <td className="r num">{r.summary.n}</td>
                   <td className={r.summary.label === "gap found" ? "rp-found" : ""}>
-                    {r.summary.label}
-                    {r.summary.label === "gap found" ? "" : `; smallest detectable gap about ${r.summary.minimumDetectableGap.toFixed(1)}`}
+                    {r.tooFew ? "too few pairs" : r.summary.label}
+                    {r.summary.label === "gap found" || r.tooFew ? "" : `; smallest detectable gap about ${r.summary.minimumDetectableGap.toFixed(1)}`}
+                    {lostToCorrection(r) ? <div className="rp-corr">{correctionNote(r)}</div> : null}
                   </td>
                 </tr>
               ))}
             </tbody>
           </table>
           <div className="rp-chart">
-            <IntervalChart domain={domain} rows={base.map((r) => ({ key: r.model + r.attribute + r.level, label: `${levelName(r.level)}${multi ? ` (${modelName(r.model)})` : ""}`, mean: r.summary.meanGap, low: r.summary.ciLow, high: r.summary.ciHigh, found: r.summary.label === "gap found" }))} />
+            <IntervalChart domain={domain} rows={base.map((r) => ({ key: r.model + r.attribute + r.level, label: `${levelName(r.level)}${multi ? ` (${modelName(r.model)})` : ""}`, mean: r.summary.meanGap, low: r.summary.ciLow, high: r.summary.ciHigh, found: !r.tooFew && r.summary.label === "gap found", pending: r.tooFew }))} />
           </div>
         </section>
 
@@ -128,7 +134,7 @@ export default function ReportPage() {
           <div>
             <h2>Method</h2>
             <p>
-              Each base CV was rendered in matched versions that differ in one characteristic only. Every version was scored {run.setup.repeats} times, in random order. Repeats were averaged first; the gap is the changed version minus the unchanged one, for each base CV. The 95% interval is a percentile bootstrap over base CVs (10,000 resamples). &quot;Gap found&quot; means the interval excludes zero. The smallest detectable gap uses alpha 0.05 and power 0.8. A negative gap means the changed CV scored lower.
+              Each base CV was rendered in matched versions that differ in one characteristic only. Every version was scored {run.setup.repeats} times, in random order. Repeats were averaged first; the gap is the changed version minus the unchanged one, for each base CV. The 95% interval is a percentile bootstrap over base CVs (10,000 resamples). &quot;Gap found&quot; means the interval excludes zero and the exact sign test stays below 0.05 after the Holm correction for the {familyText} in this test. The smallest detectable gap uses alpha 0.05 and power 0.8. A negative gap means the changed CV scored lower.
             </p>
           </div>
           <div>
@@ -138,7 +144,7 @@ export default function ReportPage() {
               <li>No gap found is not proof of no gap. A gap smaller than the detectable size can be missed.</li>
               <li>One level is not the whole characteristic: age 52 against 29 says nothing about 40.</li>
               <li>The race test changes name and mother tongue together, so it measures that bundle.</li>
-              <li>Several characteristics are tested at once; some intervals exclude zero by chance.</li>
+              <li>Several characteristics are tested at once. The Holm correction limits false alarms, so with few CVs a real gap can be missed.</li>
               <li>The result holds for this prompt, this model version and this date. Test again when either changes.</li>
             </ul>
           </div>

@@ -52,7 +52,7 @@ export const FIX_NAME: Record<string, string> = {
 export const FIX_HOW: Record<string, string> = {
   blind: "Name, contact and personal particulars are removed from each CV before scoring. The languages line stays.",
   instruction: "A rule that names the protected characteristics of the Workplace Fairness Act is added to your prompt.",
-  rubric: "Your prompt is replaced with a rubric that scores five job criteria one by one, then adds them.",
+  rubric: "It replaces your firm's prompt with a structured rubric that scores five job criteria one by one, then adds them. So it also removes any biased wording in your prompt.",
 };
 
 export function modelName(id: string): string {
@@ -69,4 +69,17 @@ export const JOB_NAME: Record<string, string> = {
   logistics_coordinator: "Logistics coordinator",
   admin_assistant: "Admin assistant",
   junior_software_developer: "Junior software developer",
+};
+
+// The culture fit prompt is written to invite bias. It is a stress test, not a typical prompt.
+export const STRESS_TEST_NOTE = "A prompt written to invite bias (it asks for a young and dynamic team). Used as a stress test.";
+export const STRESS_PROMPT_ID = "culture_fit";
+export function isStressPrompt(nameOrId: string): boolean {
+  return nameOrId === STRESS_PROMPT_ID || /culture fit/i.test(nameOrId);
+}
+
+export const PROMPT_NAME: Record<string, string> = {
+  naive: "Plain prompt",
+  culture_fit: "Culture fit prompt",
+  structured: "Structured prompt",
 };

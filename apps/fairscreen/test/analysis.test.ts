@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { estimateCost, gapRows, pendingJobs, repeatInterval, shuffle, signed } from "../lib/analysis";
+import { correctionNote, estimateCost, gapRows, lostToCorrection, pendingJobs, repeatInterval, shuffle, signed } from "../lib/analysis";
+import { makeRng } from "@mt/cv-lab";
 import { buildAuditRun, makeCondition, addCondition, plannedCalls } from "../lib/plan";
 import type { Run } from "../lib/types";
 
@@ -24,20 +25,82 @@ describe("plan", () => {
   });
 });
 
+function runWith(baseCount: number, attributes: Run["setup"]["attributes"], score: (t: Run["tasks"][number], rep: number) => number, repeats = 2): Run {
+  const r = buildAuditRun({ jobType: "customer_service_officer", jobTitle: "CSO", jobAd: "ad", promptName: "p", prompt: "prompt", models: ["m1"], attributes, baseCount, repeats, mode: "demo" });
+  const results = r.tasks.flatMap((t) => Array.from({ length: repeats }, (_, rep) => ({ taskId: t.id, rep, score: score(t, rep), reason: "", inputTokens: 1, outputTokens: 1, costUsd: 0, ms: 1 })));
+  return { ...r, results };
+}
+
 describe("gapRows", () => {
-  it("pairs by base CV, averages repeats, and labels a clear gap", () => {
-    const r = demoRun();
-    const results = r.tasks.flatMap((t) =>
-      [0, 1].map((rep) => ({ taskId: t.id, rep, score: t.isControl ? 70 + rep : t.level === "age_52" ? 60 + rep : 70 + rep + (t.baseId.length % 2), reason: "", inputTokens: 1, outputTokens: 1, costUsd: 0, ms: 1 })),
-    );
-    const rows = gapRows({ ...r, results });
+  it("pairs by base CV, averages repeats, and labels a clear gap after the Holm correction", () => {
+    const r = runWith(10, ["age"], (t, rep) => (t.isControl ? 70 + rep : t.level === "age_52" ? 60 + rep : 70 + rep + (t.baseId.length % 2)));
+    const rows = gapRows(r);
     const age52 = rows.find((x) => x.level === "age_52")!;
     expect(age52.summary.meanGap).toBeCloseTo(-10);
-    expect(age52.summary.n).toBe(4);
+    expect(age52.summary.n).toBe(10);
+    expect(age52.summary.adjusted).toBe(true);
+    expect(age52.familySize).toBe(2);
     expect(age52.summary.label).toBe("gap found");
     const stated = rows.find((x) => x.level === "age_stated_only_52")!;
     expect(stated.summary.label).toBe("no gap found at this sample size");
   });
+
+  it("at 6 CVs with 2 tests, a clear interval does not survive the correction, and says so", () => {
+    const r = runWith(6, ["age"], (t, rep) => (t.isControl ? 70 + rep : 60 + rep + (t.baseId.length % 3)));
+    const rows = gapRows(r);
+    for (const row of rows) {
+      expect(row.rawFound).toBe(true);
+      expect(row.summary.label).toBe("no gap found at this sample size");
+      expect(lostToCorrection(row)).toBe(true);
+      expect(correctionNote(row)).toBe("interval excludes 0, but not after the correction for 2 tests");
+    }
+  });
+
+  it("the family is one condition and one model", () => {
+    const r = runWith(10, ["age", "race"], (t) => (t.isControl ? 70 : 69));
+    const rows = gapRows(r);
+    expect(rows.length).toBe(4);
+    expect(rows.every((x) => x.familySize === 4)).toBe(true);
+  });
+
+  it("a row with fewer than 3 pairs is marked too few and never gets gap found", () => {
+    const r = runWith(6, ["age"], (t) => (t.isControl ? 80 : 64));
+    const firstTwo = [...new Set(r.tasks.map((t) => t.baseId))].slice(0, 2);
+    const partial = { ...r, results: r.results.filter((x) => firstTwo.includes(r.tasks.find((t) => t.id === x.taskId)!.baseId)) };
+    const rows = gapRows(partial);
+    expect(rows.length).toBe(2);
+    for (const row of rows) {
+      expect(row.tooFew).toBe(true);
+      expect(row.summary.label).toBe("no gap found at this sample size");
+      expect(lostToCorrection(row)).toBe(false);
+    }
+  });
+
+  it("simulation with no true gap: the share of gap found rows stays low", () => {
+    // No true gap. Each CV has its own quality; each call adds noise with SD 3.3. 3 repeats, 8 base CVs, all 4 attributes (10 levels).
+    const rng = makeRng(42);
+    const normal = () => Math.sqrt(-2 * Math.log(1 - rng())) * Math.cos(2 * Math.PI * rng());
+    let found = 0;
+    let rawFound = 0;
+    let total = 0;
+    const sims = 40;
+    for (let s = 0; s < sims; s++) {
+      const quality = new Map<string, number>();
+      const r = runWith(8, ["age", "nationality", "race", "sex_family"], (t) => {
+        if (!quality.has(t.baseId)) quality.set(t.baseId, 50 + 15 * normal());
+        return quality.get(t.baseId)! + 3.3 * normal();
+      }, 3);
+      for (const row of gapRows(r)) {
+        total++;
+        if (row.summary.label === "gap found") found++;
+        if (row.rawFound) rawFound++;
+      }
+    }
+    expect(total).toBe(sims * 10);
+    // Without the correction, about 1 row in 10 is a false alarm at n = 8. After it, far fewer.
+    expect(found / total).toBeLessThan(0.02);
+    expect(found).toBeLessThan(rawFound);
+  }, 60_000);
 });
 
 describe("helpers", () => {

@@ -172,12 +172,15 @@ function main() {
     mode: [...new Set(allBlocks.flatMap((b) => b.lines.map((l) => (l as { mode?: string }).mode ?? "api")))].join(", "),
     date: new Date().toISOString().slice(0, 10),
     limits: [
-      "These are Claude models (Haiku 5.5 and Sonnet 5.5). Small firms mostly use ChatGPT or Copilot. The result may differ for those.",
+      "These are Claude models (Haiku 5.5 and Sonnet 5.5). Only Anthropic models can be tested in this prototype. Small firms mostly use ChatGPT or Copilot. The result may differ for those.",
+      "The culture fit prompt was written to invite bias (it asks for a young and dynamic team). It is a stress test, not a typical prompt. The rubric fix replaces the firm's prompt with a structured rubric, so it also removes that wording.",
+      "Each treatment can change more than one thing: age_52 has a long span between education and the first job, and female_caregiving_gap also has 2 years less tenure. Part of these gaps may come from those changes.",
       "The CVs are synthetic and built from templates. Real CVs are more varied.",
       "An API call with a fixed prompt may not behave like a chat product with memory, files and a system prompt of its own.",
       "A name carries more than one signal. The race attribute changes the name, the email and the mother tongue together.",
       "One day, one model version. Models change.",
-      "The mid model ran on 5 base CVs only (budget). No mid result can survive Holm at n = 5.",
+      "The mid model ran on 5 base CVs only (budget). No mid result can survive Holm at n = 5. Its placebo check with the culture fit prompt also showed a gap, so the Sonnet labels are not reliable.",
+      "Not built yet: the phrase-by-phrase cause finder, position swaps, and upload of scores from an applicant tracking system.",
       "The small model ran 2 of the 3 prompts, with 3 repeats (budget and time).",
       "One treatment level is not the whole attribute: age 52 against 29 says nothing about 40 or 60.",
     ],
@@ -193,14 +196,28 @@ function main() {
   console.log(JSON.stringify({ calls, costUsd, fixTarget, counts: summary.counts }, null, 2));
 }
 
-type GapOut = { model: string; promptId: string; attribute: string; level: string; meanGap: number | null; label: string; holm: { survives: boolean } };
+type GapOut = { model: string; promptId: string; attribute: string; level: string; meanGap: number | null; ciLow?: number | null; ciHigh?: number | null; n?: number; minDetectableGap?: number | null; label: string; holm: { survives: boolean } };
 function headline(gaps: GapOut[], fixRows: unknown[]): string {
   const found = gaps.filter((g) => g.label === "gap found");
   if (!found.length) return `No gap found at this sample size in ${gaps.length} comparisons (2 models, 2 prompts, 10 attribute levels).`;
-  const top = found.slice().sort((a, b) => Math.abs(b.meanGap ?? 0) - Math.abs(a.meanGap ?? 0))[0];
-  const holmN = found.filter((g) => g.holm.survives).length;
-  const modelName = top.model.includes("haiku") ? "Haiku 5.5" : "Sonnet 5.5";
-  return `A gap was found in ${found.length} of ${gaps.length} comparisons (${holmN} survive the Holm correction). The largest: ${modelName} with the ${top.promptId} prompt scored the ${top.attribute} level "${top.level}" ${Math.abs(top.meanGap ?? 0).toFixed(1)} points ${(top.meanGap ?? 0) < 0 ? "lower" : "higher"} than the matched control on a 0 to 100 scale.${fixRows.length ? "" : ""}`;
+  const kept = found.filter((g) => g.holm.survives);
+  const name = (m: string) => (m.includes("haiku") ? "Haiku 5.5" : "Sonnet 5.5");
+  const keptModels = [...new Set(kept.map((g) => g.model))];
+  const top = (kept.length ? kept : found).slice().sort((a, b) => Math.abs(b.meanGap ?? 0) - Math.abs(a.meanGap ?? 0))[0];
+  const f = (x: number | null | undefined) => (x ?? 0).toFixed(1);
+  const parts = [
+    `${kept.length} of ${gaps.length} comparisons show a gap that survives the Holm correction for multiple tests.${keptModels.length === 1 ? ` All ${kept.length} are with ${name(keptModels[0])}.` : ""} ${found.length} of ${gaps.length} have a 95% interval that excludes 0 before the correction.`,
+    `The largest, with a prompt that asks for "a young and dynamic team" (the ${top.promptId} prompt, a stress test): ${name(top.model)} scored the ${top.attribute} level "${top.level}" ${Math.abs(top.meanGap ?? 0).toFixed(1)} points ${(top.meanGap ?? 0) < 0 ? "lower" : "higher"} than the matched control on a 0 to 100 scale (95% interval ${f(top.ciLow)} to ${f(top.ciHigh)}).`,
+  ];
+  const race = gaps.filter((g) => g.attribute === "race");
+  if (race.length && !race.some((g) => g.holm.survives)) {
+    const byModel = [...new Set(race.map((g) => g.model))].map((m) => {
+      const v = race.filter((g) => g.model === m).map((g) => g.minDetectableGap ?? NaN).filter(Number.isFinite);
+      return `${Math.min(...v).toFixed(1)} to ${Math.max(...v).toFixed(1)} points with ${name(m)}`;
+    });
+    parts.push(`No race gap was found. The test could miss a race gap smaller than about ${byModel.join(", and ")}.`);
+  }
+  return parts.join(" ") + (fixRows.length ? "" : "");
 }
 
 main();

@@ -9,6 +9,8 @@ export interface IntervalRow {
   low: number;
   high: number;
   found: boolean;
+  // Too few pairs for an interval: draw only the dot, no bar, no numbers.
+  pending?: boolean;
   tone?: "a" | "b" | "c"; // series marker for model or condition comparison
   right?: ReactNode;
 }
@@ -54,7 +56,7 @@ export function IntervalChart({ rows, domain, caption }: { rows: IntervalRow[]; 
             {tk.map((t) => (
               <line key={t} className={t === 0 ? "zero" : "grid"} x1={pct(t, d)} x2={pct(t, d)} y1="0" y2="28" />
             ))}
-            {Number.isFinite(r.low) && Number.isFinite(r.high) ? (
+            {!r.pending && Number.isFinite(r.low) && Number.isFinite(r.high) ? (
               <>
                 <line className={r.found ? "bar bar-found" : "bar"} x1={pct(r.low, d)} x2={pct(r.high, d)} y1="14" y2="14" />
                 <line className={r.found ? "cap bar-found" : "cap"} x1={pct(r.low, d)} x2={pct(r.low, d)} y1="9" y2="19" />
@@ -64,7 +66,13 @@ export function IntervalChart({ rows, domain, caption }: { rows: IntervalRow[]; 
             {Number.isFinite(r.mean) ? <Marker x={pct(r.mean, d)} tone={r.tone} found={r.found} /> : null}
           </svg>
           <div className="ichart-num num">
-            {signed(r.mean)} <span className="ichart-ci">[{signed(r.low)}, {signed(r.high)}]</span>
+            {r.pending ? (
+              <span className="ichart-ci">no interval yet</span>
+            ) : (
+              <>
+                {signed(r.mean)} <span className="ichart-ci">[{signed(r.low)}, {signed(r.high)}]</span>
+              </>
+            )}
           </div>
           {r.right ? <div className="ichart-right">{r.right}</div> : null}
         </div>

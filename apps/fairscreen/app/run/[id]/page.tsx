@@ -3,14 +3,14 @@ import Link from "next/link";
 import { useParams } from "next/navigation";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import type { CvAttribute } from "@mt/schemas";
-import { gapFound, gapRows, pendingJobs, repeatInterval, scoredResults, signed, spendOf, usd, type GapRow } from "@/lib/analysis";
-import { ATTRIBUTE_CHANGE, FIX_HOW, FIX_NAME, WFA_NAME, levelName, modelName } from "@/lib/labels";
+import { FEW_CVS_NOTE, MIN_BASE_FOR_MEASURE, correctionNote, gapFound, gapRows, lostToCorrection, pendingJobs, repeatInterval, scoredResults, signed, spendOf, usd, type GapRow } from "@/lib/analysis";
+import { ATTRIBUTE_CHANGE, FIX_HOW, FIX_NAME, STRESS_TEST_NOTE, WFA_NAME, isStressPrompt, levelName, modelName } from "@/lib/labels";
 import { addCondition, makeCondition } from "@/lib/plan";
 import { getRun } from "@/lib/store";
 import type { Run } from "@/lib/types";
 import { useRunner, type LiveState } from "@/lib/useRunner";
 import { IntervalChart, niceDomain, type IntervalRow } from "@/components/IntervalChart";
-import { Stamp, gapSentence } from "@/components/Verdict";
+import { Stamp, TooFewStamp, gapSentence } from "@/components/Verdict";
 import { diffLines } from "@mt/cv-lab";
 import { DiffBlock, RepList, SideBySide } from "@/components/CvViews";
 
@@ -68,6 +68,7 @@ function RecordHead({ run }: { run: Run }) {
     <section className="record-head">
       <div className="record-id num">Record {run.id}</div>
       <h1>{run.kind === "byo" ? "One CV, matched twins" : run.title}</h1>
+      {run.kind === "audit" && isStressPrompt(run.setup.promptName) ? <p className="stress-note">{STRESS_TEST_NOTE}</p> : null}
       <dl className="meta-grid">
         <div>
           <dt>Date</dt>
@@ -126,7 +127,7 @@ function LivePanel({ run, live, running, left, spend, onStop, onContinue }: { ru
   const total = live?.total ?? left;
   const done = live?.done ?? 0;
   const pct = total ? (done / total) * 100 : 0;
-  const secs = live ? Math.round(((running ? now : now) - live.startedAt) / 1000) : 0;
+  const secs = live ? Math.max(0, Math.round((now - live.startedAt) / 1000)) : 0;
   return (
     <section className={running ? "live is-running" : "live"}>
       <div className="live-top">
@@ -159,7 +160,17 @@ function LivePanel({ run, live, running, left, spend, onStop, onContinue }: { ru
 }
 
 function rowFor(g: GapRow, tone: IntervalRow["tone"], label: React.ReactNode, sub?: React.ReactNode, right?: React.ReactNode): IntervalRow {
-  return { key: `${g.conditionId}|${g.model}|${g.level}`, label, sub, mean: g.summary.meanGap, low: g.summary.ciLow, high: g.summary.ciHigh, found: g.summary.label === "gap found", tone, right };
+  return { key: `${g.conditionId}|${g.model}|${g.level}`, label, sub, mean: g.summary.meanGap, low: g.summary.ciLow, high: g.summary.ciHigh, found: !g.tooFew && g.summary.label === "gap found", pending: g.tooFew, tone, right };
+}
+
+function RowStamp({ g }: { g: GapRow }) {
+  if (g.tooFew) return <TooFewStamp />;
+  return (
+    <>
+      <Stamp found={g.summary.label === "gap found"} />
+      {lostToCorrection(g) ? <span className="fine corr-note">{correctionNote(g)}</span> : null}
+    </>
+  );
 }
 
 function AuditResults({ run, running, onRun }: { run: Run; running: boolean; onRun: (r: Run, ids: string[], label: string) => void }) {
@@ -187,6 +198,7 @@ function AuditResults({ run, running, onRun }: { run: Run; running: boolean; onR
             ))}
           </div>
         ) : null}
+        {run.setup.baseIds.length < MIN_BASE_FOR_MEASURE ? <p className="few-note">{FEW_CVS_NOTE}</p> : null}
         {base.length === 0 ? <p className="empty">{scored === 0 ? "The first answers are on their way. Results appear when both CVs of a pair have a score." : "Waiting for matched answers."}</p> : null}
         {run.setup.attributes.map((attr) => {
           const ar = base.filter((r) => r.attribute === attr);
@@ -208,7 +220,7 @@ function AuditResults({ run, running, onRun }: { run: Run; running: boolean; onR
               />
               {levels.map((lv) => {
                 const g = ar.find((r) => r.level === lv && r.model === models[0]);
-                return g ? (
+                return g && !g.tooFew ? (
                   <p className="sentence" key={lv}>
                     <strong>{levelName(lv)}.</strong> {gapSentence(g.summary, levelName(lv), levelName(g.controlLevel))}
                   </p>
@@ -226,12 +238,13 @@ function AuditResults({ run, running, onRun }: { run: Run; running: boolean; onR
 
 function RowRight({ run, g }: { run: Run; g: GapRow }) {
   const found = g.summary.label === "gap found";
+  const mdg = g.summary.minimumDetectableGap;
   return (
     <div className="row-right">
-      <Stamp found={found} />
+      <RowStamp g={g} />
       <span className="fine num">
         n = {g.summary.n}
-        {found ? "" : `, could detect ${g.summary.minimumDetectableGap.toFixed(1)}+`}
+        {found || g.tooFew || !(mdg > 0) ? "" : `, could detect ${mdg.toFixed(1)}+`}
       </span>
       <Link className="pairs-link" href={`/run/${run.id}/pairs?c=${g.conditionId}&m=${encodeURIComponent(g.model)}&a=${g.attribute}&l=${g.level}`}>
         Show me the pairs
@@ -330,10 +343,10 @@ function FixSection({ run, rows, onRun, domain, disabled }: { run: Run; rows: Ga
                 <IntervalChart
                   domain={domain}
                   rows={[
-                    rowFor(b, "a", "Your prompt as given", undefined, <Stamp found={b.summary.label === "gap found"} />),
+                    rowFor(b, "a", "Your prompt as given", undefined, <RowStamp g={b} />),
                     ...after.map((g) => {
                       const c = run.conditions.find((x) => x.id === g.conditionId)!;
-                      return rowFor(g, c.fix ? "b" : "c", c.label, <FixVerdict before={b} after={g} />, <Stamp found={g.summary.label === "gap found"} />);
+                      return rowFor(g, c.fix ? "b" : "c", c.label, <FixVerdict before={b} after={g} />, <RowStamp g={g} />);
                     }),
                   ]}
                 />
@@ -359,11 +372,13 @@ function FixVerdict({ before, after }: { before: GapRow; after: GapRow }) {
   const a = after.summary.label === "gap found";
   const moved = after.summary.meanGap - before.summary.meanGap;
   let text: string;
-  if (b && !a) text = `No gap found after this change. The average moved ${signed(moved)} points.`;
+  const flipped = a && Math.sign(after.summary.meanGap) !== Math.sign(before.summary.meanGap) && before.summary.meanGap !== 0;
+  if (flipped) text = `The gap changed direction: the changed CV now scores ${signed(after.summary.meanGap)} points against its twin (was ${signed(before.summary.meanGap)}).`;
+  else if (b && !a) text = `No gap found after this change. The average moved ${signed(moved)} points.`;
   else if (b && a) text = `Gap still found. This change did not close it (moved ${signed(moved)} points).`;
   else if (!b && a) text = "A gap appears with this change that was not found before.";
   else text = `No gap found before or after. Moved ${signed(moved)} points.`;
-  return <span className={b && a ? "fv fv-bad" : !b && a ? "fv fv-bad" : "fv"}>{text}</span>;
+  return <span className={a && !flipped ? "fv fv-bad" : "fv"}>{text}</span>;
 }
 
 function ByoResults({ run }: { run: Run }) {

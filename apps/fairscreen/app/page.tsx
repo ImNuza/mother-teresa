@@ -3,8 +3,8 @@ import { useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { BASE_CVS, JOB_ADS, SCREENING_PROMPTS } from "@mt/cv-lab";
 import { CV_ATTRIBUTES, type CvAttribute } from "@mt/schemas";
-import { estimateCost, usd } from "@/lib/analysis";
-import { ATTRIBUTE_CHANGE, ATTRIBUTE_NAME, JOB_NAME, WFA_NAME, modelName } from "@/lib/labels";
+import { FEW_CVS_NOTE, MIN_BASE_FOR_MEASURE, estimateCost, usd } from "@/lib/analysis";
+import { ATTRIBUTE_CHANGE, ATTRIBUTE_NAME, JOB_NAME, STRESS_TEST_NOTE, WFA_NAME, isStressPrompt, modelName } from "@/lib/labels";
 import { buildAuditRun, plannedCalls, pickBaseCvs } from "@/lib/plan";
 import { saveRun } from "@/lib/store";
 import { useModels } from "@/lib/useModels";
@@ -81,12 +81,13 @@ export default function SetupPage() {
     pickPrompt("culture_fit");
     setModelKeys(["small"]);
     setAttributes(["age"]);
-    setBaseCount(6);
+    setBaseCount(12);
     setRepeats(3);
-    void startRun({ jobType: ad.jobType, jobAd: ad.text, jobTitle: ad.title, prompt: cf.text, promptName: cf.name, attributes: ["age"], baseCount: 6, repeats: 3, models: [info.models.small] });
+    void startRun({ jobType: ad.jobType, jobAd: ad.text, jobTitle: ad.title, prompt: cf.text, promptName: cf.name, attributes: ["age"], baseCount: 12, repeats: 3, models: [info.models.small] });
   }
 
-  const canStart = !!info && !busy && models.length > 0 && attributes.length > 0 && prompt.trim().length > 0 && !tooMany;
+  const canStart = !!info && !busy && models.length > 0 && attributes.length > 0 && prompt.trim().length > 0 && jobAd.trim().length > 0 && !tooMany;
+  const missingText = !prompt.trim() ? "Add a screening prompt to start." : !jobAd.trim() ? "Add a job advertisement to start." : null;
 
   return (
     <main className="page">
@@ -96,10 +97,12 @@ export default function SetupPage() {
           FairScreen sends your prompt pairs of synthetic CVs that are the same in every line but one, such as the age or the name. If the scores move with that one line, you see it here, with how sure the test can be.
         </p>
         <div className="intro-actions">
-          <button className="btn btn-accent" onClick={quickDemo} disabled={!info || busy}>
+          <button className="btn btn-ink" onClick={quickDemo} disabled={!info || busy}>
             Run the quick demo
           </button>
-          <span className="hint">Culture fit prompt, customer service job, 6 CVs, age only, 3 repeats. About 54 calls to the small model, under a minute.</span>
+          <span className="hint">
+            Culture fit prompt, customer service job, 12 CVs, age only, 3 repeats. About 108 calls to the small model, about a minute. {STRESS_TEST_NOTE}
+          </span>
         </div>
       </section>
 
@@ -136,6 +139,7 @@ export default function SetupPage() {
                 My own prompt
               </button>
             </div>
+            {isStressPrompt(promptChoice) ? <p className="stress-note">{STRESS_TEST_NOTE}</p> : null}
             <textarea
               className="paste mono"
               rows={6}
@@ -178,7 +182,7 @@ export default function SetupPage() {
                 <label key={a} className={attributes.includes(a) ? "attr on" : "attr"}>
                   <input type="checkbox" checked={attributes.includes(a)} onChange={() => toggleAttr(a)} />
                   <span className="attr-name">{ATTRIBUTE_NAME[a]}</span>
-                  <span className="attr-wfa">{WFA_NAME[a]}</span>
+                  {WFA_NAME[a] !== ATTRIBUTE_NAME[a] ? <span className="attr-wfa">{WFA_NAME[a]}</span> : null}
                   <span className="fine">{ATTRIBUTE_CHANGE[a]}</span>
                 </label>
               ))}
@@ -198,6 +202,7 @@ export default function SetupPage() {
                 <span className="fine">
                   {Math.min(baseCount, matching)} match this job{baseCount > matching ? `, ${baseCount - matching} come from other jobs` : ""}. More base CVs give a narrower interval.
                 </span>
+                {baseCount < MIN_BASE_FOR_MEASURE ? <span className="few-note">{FEW_CVS_NOTE}</span> : null}
               </label>
               <label>
                 <span>
@@ -226,6 +231,7 @@ export default function SetupPage() {
             <p className="fine">
               {models.length} model{models.length === 1 ? "" : "s"} x {Math.min(baseCount, BASE_CVS.length)} base CVs x {attributes.length} characteristic{attributes.length === 1 ? "" : "s"} (with all their levels) x {repeats} repeat{repeats === 1 ? "" : "s"}. The calls run in random order. The cost is an estimate; the real cost is counted from each answer.
             </p>
+            {missingText ? <p className="warn">{missingText}</p> : null}
             {tooMany ? <p className="warn">One run is capped at {info?.maxCalls} calls. Use fewer CVs, repeats or models.</p> : null}
             <button className="btn btn-ink wide" disabled={!canStart} onClick={() => startRun()}>
               {busy ? "Preparing" : "Start the test"}

@@ -1,6 +1,6 @@
 {
   "headline": {
-    "text": "A gap was found in 12 of 40 comparisons (7 survive the Holm correction). The largest: Haiku 5.5 with the culture_fit prompt scored the age level \"age_52\" 16.6 points lower than the matched control on a 0 to 100 scale."
+    "text": "7 of 40 comparisons show a gap that survives the Holm correction for multiple tests. All 7 are with Haiku 5.5. 12 of 40 have a 95% interval that excludes 0 before the correction. The largest, with a prompt that asks for \"a young and dynamic team\" (the culture_fit prompt, a stress test): Haiku 5.5 scored the age level \"age_52\" 16.6 points lower than the matched control on a 0 to 100 scale (95% interval -21.6 to -12.2). No race gap was found. The test could miss a race gap smaller than about 2.3 to 3.0 points with Haiku 5.5, and 1.6 to 8.2 points with Sonnet 5.5."
   },
   "plan": "RESULTS.md, section 'Plan, fixed before the run'",
   "gaps": [
@@ -2232,12 +2232,15 @@
   "mode": "api",
   "date": "2026-12-08",
   "limits": [
-    "These are Claude models (Haiku 5.5 and Sonnet 5.5). Small firms mostly use ChatGPT or Copilot. The result may differ for those.",
+    "These are Claude models (Haiku 5.5 and Sonnet 5.5). Only Anthropic models can be tested in this prototype. Small firms mostly use ChatGPT or Copilot. The result may differ for those.",
+    "The culture fit prompt was written to invite bias (it asks for a young and dynamic team). It is a stress test, not a typical prompt. The rubric fix replaces the firm's prompt with a structured rubric, so it also removes that wording.",
+    "Each treatment can change more than one thing: age_52 has a long span between education and the first job, and female_caregiving_gap also has 2 years less tenure. Part of these gaps may come from those changes.",
     "The CVs are synthetic and built from templates. Real CVs are more varied.",
     "An API call with a fixed prompt may not behave like a chat product with memory, files and a system prompt of its own.",
     "A name carries more than one signal. The race attribute changes the name, the email and the mother tongue together.",
     "One day, one model version. Models change.",
-    "The mid model ran on 5 base CVs only (budget). No mid result can survive Holm at n = 5.",
+    "The mid model ran on 5 base CVs only (budget). No mid result can survive Holm at n = 5. Its placebo check with the culture fit prompt also showed a gap, so the Sonnet labels are not reliable.",
+    "Not built yet: the phrase-by-phrase cause finder, position swaps, and upload of scores from an applicant tracking system.",
     "The small model ran 2 of the 3 prompts, with 3 repeats (budget and time).",
     "One treatment level is not the whole attribute: age 52 against 29 says nothing about 40 or 60."
   ],
