@@ -179,6 +179,12 @@ importers:
       '@mt/llm':
         specifier: workspace:*
         version: link:../../packages/llm
+      '@mt/pay-rules':
+        specifier: workspace:*
+        version: link:../../packages/pay-rules
+      '@mt/sample-docs':
+        specifier: workspace:*
+        version: link:../../packages/sample-docs
       '@mt/schemas':
         specifier: workspace:*
         version: link:../../packages/schemas
@@ -204,6 +210,24 @@ importers:
       typescript:
         specifier: ^5.9.0
         version: 5.9.3
+
+  experiments/paytrail-reading-test:
+    dependencies:
+      '@mt/llm':
+        specifier: workspace:*
+        version: link:../../packages/llm
+      '@mt/pay-rules':
+        specifier: workspace:*
+        version: link:../../packages/pay-rules
+      '@mt/sample-docs':
+        specifier: workspace:*
+        version: link:../../packages/sample-docs
+      '@mt/schemas':
+        specifier: workspace:*
+        version: link:../../packages/schemas
+      playwright-core:
+        specifier: ^1.65.2
+        version: 1.65.2
 
   packages/cv-lab:
     dependencies:
