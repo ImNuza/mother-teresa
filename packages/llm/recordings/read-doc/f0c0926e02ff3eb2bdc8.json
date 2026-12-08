@@ -1,0 +1,31 @@
+{
+  "task": "read-doc",
+  "model": "claude-sonnet-5-5",
+  "text": "{\"fields\":{\"creditAmount\":{\"value\":1384.60,\"confidence\":0.98},\"creditDate\":{\"value\":\"2026-03-07\",\"confidence\":0.97},\"payerName\":{\"value\":\"HARBOURLINE MARINE PTE LTD\",\"confidence\":0.98},\"accountLast4\":{\"value\":\"4821\",\"confidence\":0.98}}}",
+  "json": {
+    "fields": {
+      "creditAmount": {
+        "value": 1384.6,
+        "confidence": 0.98
+      },
+      "creditDate": {
+        "value": "2026-03-07",
+        "confidence": 0.97
+      },
+      "payerName": {
+        "value": "HARBOURLINE MARINE PTE LTD",
+        "confidence": 0.98
+      },
+      "accountLast4": {
+        "value": "4821",
+        "confidence": 0.98
+      }
+    }
+  },
+  "usage": {
+    "inputTokens": 1464,
+    "outputTokens": 120
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T04:32:50.608Z"
+}

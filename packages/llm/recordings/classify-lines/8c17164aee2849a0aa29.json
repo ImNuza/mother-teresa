@@ -1,0 +1,51 @@
+{
+  "task": "classify-lines",
+  "model": "claude-haiku-5-5",
+  "text": "{\"lines\":[{\"index\":0,\"category\":\"basic_salary\",\"confidence\":1,\"reason\":\"Labelled Basic Salary, a payment for normal work.\"},{\"index\":1,\"category\":\"overtime_pay\",\"confidence\":1,\"reason\":\"OT 1.5x hours is overtime payment.\"},{\"index\":2,\"category\":\"fixed_allowance\",\"confidence\":0.95,\"reason\":\"Fixed allowance is a recurring fixed payment.\"},{\"index\":3,\"category\":\"deduction_banned\",\"confidence\":1,\"reason\":\"Foreign worker levy may not be deducted from worker salary.\"},{\"index\":4,\"category\":\"deduction_accommodation\",\"confidence\":1,\"reason\":\"Dormitory charge is accommodation deduction.\"},{\"index\":5,\"category\":\"unclear\",\"confidence\":0.95,\"reason\":\"Vague label 'Deduction for other' hides what it is.\"}]}",
+  "json": {
+    "lines": [
+      {
+        "index": 0,
+        "category": "basic_salary",
+        "confidence": 1,
+        "reason": "Labelled Basic Salary, a payment for normal work."
+      },
+      {
+        "index": 1,
+        "category": "overtime_pay",
+        "confidence": 1,
+        "reason": "OT 1.5x hours is overtime payment."
+      },
+      {
+        "index": 2,
+        "category": "fixed_allowance",
+        "confidence": 0.95,
+        "reason": "Fixed allowance is a recurring fixed payment."
+      },
+      {
+        "index": 3,
+        "category": "deduction_banned",
+        "confidence": 1,
+        "reason": "Foreign worker levy may not be deducted from worker salary."
+      },
+      {
+        "index": 4,
+        "category": "deduction_accommodation",
+        "confidence": 1,
+        "reason": "Dormitory charge is accommodation deduction."
+      },
+      {
+        "index": 5,
+        "category": "unclear",
+        "confidence": 0.95,
+        "reason": "Vague label 'Deduction for other' hides what it is."
+      }
+    ]
+  },
+  "usage": {
+    "inputTokens": 1507,
+    "outputTokens": 294
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T04:32:55.519Z"
+}

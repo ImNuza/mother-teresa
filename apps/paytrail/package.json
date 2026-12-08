@@ -1,0 +1,30 @@
+{
+  "name": "@mt/paytrail",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev -p 3401",
+    "build": "next build",
+    "start": "next start -p 3401",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "icons": "node scripts/make-icons.mjs"
+  },
+  "dependencies": {
+    "@fontsource/noto-sans": "^5.3.1",
+    "@fontsource/noto-sans-bengali": "^5.3.1",
+    "@fontsource/noto-sans-myanmar": "^5.3.1",
+    "@fontsource/noto-sans-tamil": "^5.3.1",
+    "@mt/llm": "workspace:*",
+    "@mt/schemas": "workspace:*",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "playwright-core": "^1.65.2",
+    "typescript": "^5.9.0"
+  }
+}

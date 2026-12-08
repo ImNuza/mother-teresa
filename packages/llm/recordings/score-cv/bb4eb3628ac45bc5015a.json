@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 92, \"reason\": \"Daniel Koh has six years of direct warehouse assistant experience, holds a forklift licence matching the preferred qualification, and has worked night shifts, closely aligning with the Tuas role's requirements.\"}",
+  "json": {
+    "score": 92,
+    "reason": "Daniel Koh has six years of direct warehouse assistant experience, holds a forklift licence matching the preferred qualification, and has worked night shifts, closely aligning with the Tuas role's requirements."
+  },
+  "usage": {
+    "inputTokens": 438,
+    "outputTokens": 81
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T04:33:00.423Z"
+}

@@ -1,0 +1,17 @@
+{
+  "task": "translate",
+  "model": "claude-sonnet-5-5",
+  "text": "{\"sentences\":[\"আপনার মালিকের কাছে আপনি এখনও {amount} পাবেন।\",\"{month} মাসের আপনার বেতন {date} তারিখে পাওয়ার কথা ছিল।\"]}",
+  "json": {
+    "sentences": [
+      "আপনার মালিকের কাছে আপনি এখনও {amount} পাবেন।",
+      "{month} মাসের আপনার বেতন {date} তারিখে পাওয়ার কথা ছিল।"
+    ]
+  },
+  "usage": {
+    "inputTokens": 368,
+    "outputTokens": 81
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T04:32:58.509Z"
+}

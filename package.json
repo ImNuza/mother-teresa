@@ -1,0 +1,18 @@
+{
+  "name": "mother-teresa",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.3.4",
+  "scripts": {
+    "test": "vitest run",
+    "dev:paytrail": "pnpm --filter @mt/paytrail dev",
+    "dev:fairscreen": "pnpm --filter @mt/fairscreen dev",
+    "typecheck": "pnpm -r --if-present typecheck"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0",
+    "tsx": "^4.20.0",
+    "@types/node": "^24.0.0"
+  }
+}
