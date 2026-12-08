@@ -52,6 +52,7 @@ export interface State {
   hoursSource: "card" | "log";
   stillEmployed: boolean;
   messages: Msg[];
+  calMonth?: string; // "YYYY-MM": the month the Hours calendar shows. Not used for the payday calculation.
 }
 
 const KEY = "paytrail.record.v1";

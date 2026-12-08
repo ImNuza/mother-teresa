@@ -49,6 +49,8 @@
 .desk .d-btn:disabled { opacity: 0.45; cursor: default; }
 .desk .d-btn-ghost { background: transparent; color: var(--dk-ink); }
 .desk .d-btn-stop { background: var(--dk-red); border-color: var(--dk-red); color: #fff; }
+.d-stop-wrap { display: inline-flex; flex-direction: column; gap: 4px; }
+.d-stop-note { font-size: 0.75rem; opacity: 0.75; max-width: 22em; }
 .desk .d-link { background: none; border: 0; padding: 0; color: var(--dk-mute); text-decoration: underline; cursor: pointer; }
 
 .d-upload input[type="file"] { font-size: 0.85rem; max-width: 100%; }

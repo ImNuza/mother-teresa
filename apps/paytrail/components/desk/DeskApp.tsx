@@ -163,9 +163,12 @@ export function DeskApp({ gate }: { gate: Gate }) {
               <input type="number" min={1} max={10} value={workers} onChange={(e) => setWorkers(Math.max(1, Math.min(10, Number(e.target.value) || 1)))} />
             </label>
             {live?.running ? (
-              <button className="d-btn d-btn-stop" onClick={() => abort.current?.abort()}>
-                Stop
-              </button>
+              <span className="d-stop-wrap">
+                <button className="d-btn d-btn-stop" onClick={() => abort.current?.abort()}>
+                  Stop
+                </button>
+                <small className="d-stop-note">Calls that are already on the way are still paid.</small>
+              </span>
             ) : (
               <button className="d-btn d-btn-ghost" onClick={() => startLive({ source: "sample", workers })}>
                 Load sample case and read

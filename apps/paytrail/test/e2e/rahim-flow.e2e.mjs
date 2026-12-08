@@ -14,7 +14,8 @@ const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, de
 const page = await ctx.newPage();
 const problems = [];
 page.on("console", (m) => {
-  if (m.type() === "error" || m.type() === "warning") problems.push(`${m.type()}: ${m.text()}`);
+  // The test blocks the service worker on purpose, so its warning is not a fault.
+  if ((m.type() === "error" || m.type() === "warning") && !m.text().includes("Service Worker registration blocked")) problems.push(`${m.type()}: ${m.text()}`);
 });
 page.on("pageerror", (e) => problems.push(`pageerror: ${e.message}`));
 
@@ -47,8 +48,20 @@ if (STATE && existsSync(STATE)) {
 }
 const numbers = await page.evaluate(() => {
   const trio = [...document.querySelectorAll(".result-msg .trio .money")].map((e) => e.textContent);
-  return { verdict: document.querySelector(".verdict-title")?.textContent, big: document.querySelector(".result-msg .money-xl")?.textContent, trio };
+  const q = (sel) => document.querySelector(`.result-msg ${sel}`)?.textContent ?? null;
+  return { verdict: q(".verdict-title"), atLeast: q(".verdict-atleast"), big: q(".money-xl"), range: q(".verdict-range"), trio };
 });
+
+// The hero: the safe low end is the big number ("At least"); the high end only if the flagged deduction is not allowed.
+const failures = [];
+const check = (ok, what) => {
+  if (!ok) failures.push(what);
+};
+check(/You are owed money/.test(numbers.verdict ?? ""), `verdict: ${numbers.verdict}`);
+check(numbers.atLeast === "At least", `"At least" label: ${numbers.atLeast}`);
+check(/^S\$\d[\d,]*\.\d{2}$/.test(numbers.big ?? ""), `big number: ${numbers.big}`);
+check(/^Up to S\$\d[\d,]*\.\d{2} if the deduction '.+' is not allowed$/.test(numbers.range ?? ""), `range line: ${numbers.range}`);
+check(numbers.trio.length === 3 && numbers.trio[2] === numbers.big, `trio: ${numbers.trio.join(", ")}`);
 
 await page.goto(BASE + "/pay-card");
 await page.waitForSelector(".panel-body .paycard");
@@ -91,7 +104,10 @@ await page.goto(BASE + "/payday");
 await page.waitForSelector(".panel-body .calc");
 await shot("11-desktop");
 
-const report = { ms: Date.now() - t0, numbers, countdown, bengali, audio, problems };
+check(problems.length === 0, `console problems: ${problems.length}`);
+const report = { ms: Date.now() - t0, numbers, countdown, bengali, audio, problems, failures };
 writeFileSync(join(OUT, "report.json"), JSON.stringify(report, null, 2));
 console.log(JSON.stringify(report, null, 2));
 await browser.close();
+console.log(failures.length ? `FAIL: ${failures.length} check(s)` : "PASS");
+process.exit(failures.length ? 1 : 0);

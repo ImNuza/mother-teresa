@@ -43,6 +43,15 @@ export function levelName(level: string): string {
   return LEVEL_NAME[level] ?? level.replace(/_/g, " ");
 }
 
+// Twins made from pasted text ("Test one CV") change the stated age only. The school years stay as pasted.
+export function twinLevelName(level: string): string {
+  return level === "age_52" ? LEVEL_NAME.age_stated_only_52! : levelName(level);
+}
+
+/** True when every score was the same, so the interval has zero width. */
+export const zeroWidth = (low: number, high: number) => Number.isFinite(low) && Number.isFinite(high) && low === high;
+export const allEqualText = (n: number) => `All answers were equal. No difference seen in ${n} repeats.`;
+
 export const FIX_NAME: Record<string, string> = {
   blind: "Hide personal lines",
   instruction: "Add a fairness instruction",

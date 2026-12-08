@@ -9,7 +9,8 @@ const SHORT: Record<LlmMode, string> = { api: "Live reading", cli: "Live reading
 export function ModeBadge() {
   const [mode, setMode] = useState<LlmMode | "offline" | null>(null);
   useEffect(() => {
-    fetch("/api/llm/status", { cache: "no-store" })
+    // A failed or slow check never blocks the page: it only shows a quiet "Offline" label.
+    fetch("/api/llm/status", { cache: "no-store", signal: AbortSignal.timeout(5000) })
       .then((r) => r.json())
       .then((s: { mode: LlmMode }) => setMode(s.mode))
       .catch(() => setMode("offline"));

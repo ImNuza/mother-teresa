@@ -87,6 +87,7 @@ export const UI: Partial<Record<UiKey, string>> = {
   "hours.fromCard": "သင့်အချိန်ကတ်မှ",
   "hours.myLog": "ကျွန်ုပ်၏နာရီ",
   "hours.restWorked": "အနားယူရက်တွင် လုပ်ခဲ့သော အလုပ်",
+  "hours.saved": "သိမ်းပြီး",
 
   "payday.required": "ရသင့်သည်",
   "payday.paid": "ဘဏ်တွင် ပြသည်",

@@ -73,6 +73,8 @@ code { font-size: 0.85em; background: var(--paper-2); padding: 1px 5px; border-r
 .btn-accent { background: var(--accent); border-color: var(--accent); color: #fff; }
 .btn-accent:hover:not(:disabled) { background: #b23b24; }
 .btn-stop { border-color: var(--accent); color: var(--accent); background: var(--paper-3); }
+.stop-wrap { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+.stop-wrap .fine { margin: 0; }
 .btn-stop:hover { background: var(--accent); color: #fff; }
 .btn.wide { width: 100%; padding: 13px; font-size: 1rem; }
 .link-btn { background: none; border: 0; padding: 0; font: inherit; font-size: 0.85rem; color: var(--ink-soft); text-decoration: underline; text-decoration-color: var(--rule-strong); text-underline-offset: 3px; cursor: pointer; align-self: flex-start; }
@@ -302,7 +304,11 @@ input[type="range"] { accent-color: var(--ink); width: 100%; }
   .sliders, .rep-cols, .rp-two { grid-template-columns: 1fr; }
   .sbs { font-size: 0.7rem; }
   .sbs-cell { padding: 1px 6px; }
-  .hist { font-size: 0.78rem; display: block; overflow-x: auto; }
+  .hist { font-size: 0.78rem; table-layout: fixed; }
+  .hist .h-sec { display: none; }
+  .hist th:first-child, .hist td:first-child { width: 28px; padding-left: 0; padding-right: 0; }
+  .hist td, .hist th { padding: 8px 6px; overflow-wrap: anywhere; }
+  .legend .lg { overflow-wrap: anywhere; }
   .report { padding: 18px 16px; }
   .rp-head { flex-direction: column; }
   .pdots-row { grid-template-columns: 56px 1fr 56px; }

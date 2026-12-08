@@ -147,8 +147,14 @@ export function shuffle<T>(items: T[], seed: number | string = Date.now()): T[] 
   return a;
 }
 
-// Rough cost estimate before a run: about 3.6 characters per token, plus a fixed answer length.
-export const EST_OUTPUT_TOKENS = 70;
+// Rough cost estimate before a run: about 3.6 characters per token, plus a fixed overhead and answer length per call.
+// Checked on 8 Dec 2026 against .calls/calls.jsonl (score-cv, api mode): Haiku 6718 calls, mean 1699 input and
+// 164 output tokens; Sonnet 406 calls, mean 1534 input and 156 output tokens. The text estimate alone came to about
+// 990 input tokens, so each call has about 560 tokens of fixed overhead (the answer format and instructions).
+export const EST_INPUT_OVERHEAD = 560;
+export const EST_OUTPUT_TOKENS = 165;
+const EST_OUTPUT_BY_MODEL: Record<string, number> = { "claude-haiku-5-5": 165, "claude-sonnet-5-5": 160, "claude-opus-5-5": 200 };
+export const estOutputTokens = (model: string) => EST_OUTPUT_BY_MODEL[model] ?? EST_OUTPUT_TOKENS;
 export function estimateTokens(text: string): number {
   return Math.ceil(text.length / 3.6) + 12;
 }
@@ -157,14 +163,17 @@ export function estimateCost(
   prices: Record<string, { input: number; output: number }>,
 ): { calls: number; inputTokens: number; outputTokens: number; costUsd: number } {
   let inputTokens = 0;
+  let outputTokens = 0;
   let costUsd = 0;
   for (const j of jobs) {
-    const inTok = estimateTokens(j.prompt) + estimateTokens(j.jobAd) + estimateTokens(j.cvText) + 20;
+    const inTok = estimateTokens(j.prompt) + estimateTokens(j.jobAd) + estimateTokens(j.cvText) + EST_INPUT_OVERHEAD;
+    const outTok = estOutputTokens(j.model);
     inputTokens += inTok;
+    outputTokens += outTok;
     const p = prices[j.model];
-    if (p) costUsd += (inTok * p.input + EST_OUTPUT_TOKENS * p.output) / 1_000_000;
+    if (p) costUsd += (inTok * p.input + outTok * p.output) / 1_000_000;
   }
-  return { calls: jobs.length, inputTokens, outputTokens: jobs.length * EST_OUTPUT_TOKENS, costUsd };
+  return { calls: jobs.length, inputTokens, outputTokens, costUsd };
 }
 
 export function spendOf(results: CallResultRow[]): { calls: number; inputTokens: number; outputTokens: number; costUsd: number } {

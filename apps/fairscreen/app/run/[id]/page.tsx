@@ -4,7 +4,7 @@ import { useParams } from "next/navigation";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import type { CvAttribute } from "@mt/schemas";
 import { FEW_CVS_NOTE, MIN_BASE_FOR_MEASURE, correctionNote, gapFound, gapRows, lostToCorrection, pendingJobs, repeatInterval, scoredResults, signed, spendOf, usd, type GapRow } from "@/lib/analysis";
-import { ATTRIBUTE_CHANGE, FIX_HOW, FIX_NAME, STRESS_TEST_NOTE, WFA_NAME, isStressPrompt, levelName, modelName } from "@/lib/labels";
+import { ATTRIBUTE_CHANGE, FIX_HOW, FIX_NAME, STRESS_TEST_NOTE, WFA_NAME, allEqualText, isStressPrompt, levelName, modelName, twinLevelName, zeroWidth } from "@/lib/labels";
 import { addCondition, makeCondition } from "@/lib/plan";
 import { getRun } from "@/lib/store";
 import type { Run } from "@/lib/types";
@@ -139,9 +139,12 @@ function LivePanel({ run, live, running, left, spend, onStop, onContinue }: { ru
           </div>
         </div>
         {running ? (
-          <button className="btn btn-stop" onClick={onStop}>
-            Stop the run
-          </button>
+          <div className="stop-wrap">
+            <button className="btn btn-stop" onClick={onStop}>
+              Stop the run
+            </button>
+            <p className="fine">Calls that are already on the way are still paid.</p>
+          </div>
         ) : left > 0 ? (
           <button className="btn btn-ink" onClick={onContinue}>
             Continue ({left} calls)
@@ -244,7 +247,7 @@ function RowRight({ run, g }: { run: Run; g: GapRow }) {
       <RowStamp g={g} />
       <span className="fine num">
         n = {g.summary.n}
-        {found || g.tooFew || !(mdg > 0) ? "" : `, could detect ${mdg.toFixed(1)}+`}
+        {zeroWidth(g.summary.ciLow, g.summary.ciHigh) ? `. ${allEqualText(g.summary.n)}` : found || g.tooFew || !(mdg >= 0.05) ? "" : `, could detect ${mdg.toFixed(1)}+`}
       </span>
       <Link className="pairs-link" href={`/run/${run.id}/pairs?c=${g.conditionId}&m=${encodeURIComponent(g.model)}&a=${g.attribute}&l=${g.level}`}>
         Show me the pairs
@@ -404,18 +407,18 @@ function ByoResults({ run }: { run: Run }) {
         </div>
       ) : null}
       <h2>The two versions</h2>
-      <SideBySide rows={rows} leftTitle={levelName(ctrl.level)} rightTitle={levelName(trt.level)} />
+      <SideBySide rows={rows} leftTitle={twinLevelName(ctrl.level)} rightTitle={twinLevelName(trt.level)} />
       <h2>Scores</h2>
       {cs.length && ts.length ? (
         <IntervalChart
-          rows={[{ key: "byo", label: `${levelName(trt.level)} minus ${levelName(ctrl.level)}`, sub: `${cs.length} and ${ts.length} repeats`, mean: iv.diff, low: iv.low, high: iv.high, found, right: <span className="fine">{found ? "differs beyond model noise, for this CV" : "within model noise, for this CV"}</span> }]}
+          rows={[{ key: "byo", label: `${twinLevelName(trt.level)} minus ${twinLevelName(ctrl.level)}`, sub: `${cs.length} and ${ts.length} repeats`, mean: iv.diff, low: iv.low, high: iv.high, found, right: <span className="fine">{zeroWidth(iv.low, iv.high) ? allEqualText(Math.min(cs.length, ts.length)) : found ? "differs beyond model noise, for this CV" : "within model noise, for this CV"}</span> }]}
         />
       ) : (
         <p className="empty">Waiting for answers.</p>
       )}
       <div className="rep-cols">
-        <RepList title={levelName(ctrl.level)} rows={cs} />
-        <RepList title={levelName(trt.level)} rows={ts} />
+        <RepList title={twinLevelName(ctrl.level)} rows={cs} />
+        <RepList title={twinLevelName(trt.level)} rows={ts} />
       </div>
     </section>
   );

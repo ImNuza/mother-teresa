@@ -2,6 +2,7 @@
 import { MAX_MONTH_OVERTIME, money } from "@mt/pay-rules";
 import { useState } from "react";
 import { getPayCard, isRead, lastDay, todayIso, workMonth } from "@/lib/compute";
+import { calendarMonth, shiftMonth, withQuickLog } from "@/lib/calendar";
 import { logDay, setState, useStore, type DayKind, type DayLog } from "@/lib/store";
 import { Sheet, useT } from "./bits";
 import { ReadingCard } from "./ReadingCard";
@@ -33,10 +34,13 @@ interface Cell {
 export function HoursView() {
   const s = useStore();
   const { lang, t } = useT();
-  const month = workMonth(s);
+  // The calendar month can differ from the month of the documents (workMonth), which the payday calculation uses.
+  const month = calendarMonth(s);
+  const docMonth = workMonth(s);
   const [editing, setEditing] = useState<string | null>(null);
   const card = s.docs.timecard;
-  const cardDays = isRead(card) ? (card!.days ?? []) : [];
+  const cardMonth = card?.fields?.month?.value ? String(card.fields.month.value) : docMonth;
+  const cardDays = isRead(card) && cardMonth === month ? (card!.days ?? []) : [];
   const n = lastDay(month);
   const cells: Cell[] = [];
   for (let d = 1; d <= n; d++) {
@@ -56,7 +60,7 @@ export function HoursView() {
   }
   const ot = cells.reduce((a, c) => a + c.ot, 0);
   const worked = cells.filter((c) => c.type === "work" || c.type === "rest_day").length;
-  const cardRest = isRead(card) && s.hoursSource === "card" ? card!.fields?.restDaysWorked?.value : null;
+  const cardRest = isRead(card) && s.hoursSource === "card" && cardMonth === month ? card!.fields?.restDaysWorked?.value : null;
   const restWorked = Math.max(cells.filter((c) => c.type === "rest_day").length, typeof cardRest === "number" ? cardRest : 0);
   const pc = getPayCard(s);
   const firstDow = new Date(`${month}-01T00:00:00Z`).getUTCDay(); // 0 Sunday
@@ -65,7 +69,7 @@ export function HoursView() {
 
   return (
     <section className="view hours">
-      <QuickLog date={today.startsWith(month) || !Object.keys(s.log).length ? today : `${month}-${String(n).padStart(2, "0")}`} />
+      <QuickLog date={today} />
 
       <div className="hours-stats">
         <div>
@@ -91,7 +95,15 @@ export function HoursView() {
       {ot > MAX_MONTH_OVERTIME ? <p className="warn-line">{t("hours.over72")}</p> : ot >= 60 ? <p className="warn-line soft">{t("hours.near72")}</p> : null}
 
       <div className="cal-head">
-        <span className="cal-month">{fmtMonth(lang, month)}</span>
+        <span className="cal-nav">
+          <button className="cal-step" onClick={() => setState((x) => ({ ...x, calMonth: shiftMonth(month, -1) }))}>
+            {"<"}
+          </button>
+          <span className="cal-month">{fmtMonth(lang, month)}</span>
+          <button className="cal-step" onClick={() => setState((x) => ({ ...x, calMonth: shiftMonth(month, 1) }))}>
+            {">"}
+          </button>
+        </span>
         {isRead(card) ? (
           <span className="cal-src">
             <button className={`chip ${s.hoursSource === "card" ? "is-on" : ""}`} onClick={() => setState((x) => ({ ...x, hoursSource: "card" }))}>
@@ -141,9 +153,13 @@ function DayEditor({ date, onDone, inline = false }: { date: string; onDone?: ()
   const cur = s.log[date];
   const [start, setStart] = useState(cur?.start ?? "08:00");
   const [end, setEnd] = useState(cur?.end ?? "17:00");
+  const [justSaved, setJustSaved] = useState(false);
   const set = (type: DayKind) => {
     const entry: DayLog = type === "off" ? { type } : { type, start, end };
-    logDay(date, entry);
+    // The quick log moves the calendar to the month of the logged day, so the entry is visible.
+    if (inline) setState((x) => withQuickLog(x, date, entry));
+    else logDay(date, entry);
+    setJustSaved(true);
     onDone?.();
   };
   const h = dayHours(start, end);
@@ -153,6 +169,7 @@ function DayEditor({ date, onDone, inline = false }: { date: string; onDone?: ()
         {inline ? `${t("hours.today")}, ` : ""}
         {new Date(`${date}T00:00:00Z`).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" })}
         {cur ? <span className={`day-saved t-${cur.type}`}>{cur.type === "work" ? t("hours.work") : cur.type === "rest_day" ? t("hours.rest") : t("hours.off")}</span> : null}
+        {cur && (inline || justSaved) ? <span className="day-saved is-saved">{t("hours.saved")}</span> : null}
       </div>
       <div className="times">
         <label>

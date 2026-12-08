@@ -297,7 +297,10 @@ img { display: block; max-width: 100%; }
 .warn-line { margin: 0; color: #ff8f73; font-weight: 800; }
 .warn-line.soft { color: var(--amber); }
 .cal-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
-.cal-month { font-weight: 800; }
+.cal-month { font-weight: 800; min-width: 8.5em; text-align: center; }
+.cal-nav { display: flex; align-items: center; gap: 6px; }
+.cal-step { min-width: 36px; min-height: 36px; border-radius: 8px; border: 1px solid var(--line, #ccc); background: transparent; color: inherit; font: inherit; font-weight: 800; cursor: pointer; }
+.day-saved.is-saved { margin-left: 6px; }
 .cal-src { display: flex; gap: 6px; }
 .cal { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
 .cal-dow { text-align: center; font-size: 0.75rem; color: var(--mute); font-weight: 700; }

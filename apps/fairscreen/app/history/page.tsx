@@ -7,6 +7,9 @@ import { listRuns } from "@/lib/store";
 import type { Run } from "@/lib/types";
 import { IntervalChart, niceDomain, type IntervalRow } from "@/components/IntervalChart";
 
+// Two records can have the same name, so each legend entry also gets the time of day and the end of the record id.
+const runStamp = (r: Run) => `${new Date(r.createdAt).toLocaleString("en-SG", { dateStyle: "medium", timeStyle: "short" })}, ${r.id.slice(-4)}`;
+
 export default function HistoryPage() {
   const [runs, setRuns] = useState<Run[] | null>(null);
   const [pick, setPick] = useState<string[]>([]);
@@ -25,7 +28,7 @@ export default function HistoryPage() {
       for (const { r, i, g } of all) {
         const row = g.find((x) => `${x.attribute}|${x.level}` === k);
         if (row)
-          cmpRows.push({ key: `${r.id}|${k}`, label: i === 0 ? `${WFA_NAME[row.attribute]}: ${levelName(row.level)}` : "", sub: `${r.setup.promptName}, ${modelName(row.model)}`, mean: row.summary.meanGap, low: row.summary.ciLow, high: row.summary.ciHigh, found: row.summary.label === "gap found", tone: tones[i] });
+          cmpRows.push({ key: `${r.id}|${k}`, label: i === 0 ? `${WFA_NAME[row.attribute]}: ${levelName(row.level)}` : "", sub: `${modelName(row.model)}, ${runStamp(r)}`, mean: row.summary.meanGap, low: row.summary.ciLow, high: row.summary.ciHigh, found: row.summary.label === "gap found", tone: tones[i] });
       }
   }
 
@@ -46,11 +49,11 @@ export default function HistoryPage() {
               <th />
               <th>Date</th>
               <th>Test</th>
-              <th>Model</th>
-              <th className="r">Answers</th>
-              <th className="r">Spend</th>
+              <th className="h-sec">Model</th>
+              <th className="r h-sec">Answers</th>
+              <th className="r h-sec">Spend</th>
               <th>Gaps found</th>
-              <th>Status</th>
+              <th className="h-sec">Status</th>
             </tr>
           </thead>
           <tbody>
@@ -66,11 +69,11 @@ export default function HistoryPage() {
                     <Link href={`/run/${r.id}`}>{r.title}</Link>
                     {r.conditions.length > 1 ? <span className="fine"> with {r.conditions.length - 1} change{r.conditions.length > 2 ? "s" : ""} tested</span> : null}
                   </td>
-                  <td>{r.setup.models.map(modelName).join(", ")}</td>
-                  <td className="r num">{s.calls}</td>
-                  <td className="r num">{usd(s.costUsd)}</td>
+                  <td className="h-sec">{r.setup.models.map(modelName).join(", ")}</td>
+                  <td className="r num h-sec">{s.calls}</td>
+                  <td className="r num h-sec">{usd(s.costUsd)}</td>
                   <td className="num">{r.kind === "audit" ? `${found} of ${g.length}` : "one CV"}</td>
-                  <td>{r.status}</td>
+                  <td className="h-sec">{r.status}</td>
                 </tr>
               );
             })}
@@ -83,7 +86,7 @@ export default function HistoryPage() {
           <div className="legend">
             {picked.map((r, i) => (
               <span key={r.id} className={`lg lg-${tones[i]}`}>
-                <i /> {r.title} ({new Date(r.createdAt).toLocaleDateString("en-SG")})
+                <i /> {r.title} ({runStamp(r)})
               </span>
             ))}
           </div>

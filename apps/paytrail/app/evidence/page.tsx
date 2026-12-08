@@ -5,6 +5,7 @@ import { loadGate } from "@/lib/gate";
 import { repoRoot } from "@/lib/repoRoot";
 import { recordedHonest } from "@/lib/desk/recorded-panel";
 import Link from "next/link";
+import { fmtDate } from "@/lib/i18n";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "PayTrail: Evidence" };
@@ -109,7 +110,7 @@ function Evidence() {
     <div className="evidence">
       <h1 className="ev-title">How well PayTrail reads</h1>
       <p className="hint">
-        A real test, run on {d.date}. {d.calls} model calls. Sample data: every document is synthetic.
+        A real test, run on {fmtDate("en", d.date?.slice(0, 10))}. {d.calls} model calls. Sample data: every document is synthetic.
       </p>
 
       <div className="ev-head">

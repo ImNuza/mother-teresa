@@ -97,6 +97,7 @@ export const EN_UI = {
   "hours.fromCard": "From your time card",
   "hours.myLog": "My hours",
   "hours.restWorked": "Rest days worked",
+  "hours.saved": "Saved",
 
   "payday.required": "Should get",
   "payday.paid": "Bank shows",

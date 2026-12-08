@@ -53,5 +53,9 @@ self.addEventListener("fetch", (event) => {
         })
         .catch(() => caches.match(req).then((hit) => hit || Response.error())),
     );
+    return;
   }
+
+  // Everything else of this site (for example /manifest.webmanifest, which is precached): network, then the cache.
+  event.respondWith(fetch(req).catch(() => caches.match(req).then((hit) => hit || Response.error())));
 });

@@ -121,6 +121,14 @@ describe("helpers", () => {
     expect(e.calls).toBe(1);
     expect(e.costUsd).toBeGreaterThan(0);
   });
+  it("estimateCost is near the real cost of the QA model comparison (US$0.046 for 9 Haiku and 9 Sonnet calls)", () => {
+    // A CV and a job ad of typical length; the real calls averaged about 1540 input and 167 output tokens.
+    const job = (model: string) => ({ prompt: "p".repeat(470), jobAd: "a".repeat(1200), cvText: "c".repeat(1800), model });
+    const jobs = [...Array.from({ length: 9 }, () => job("claude-haiku-5-5")), ...Array.from({ length: 9 }, () => job("claude-sonnet-5-5"))];
+    const e = estimateCost(jobs, { "claude-haiku-5-5": { input: 0.1, output: 0.5 }, "claude-sonnet-5-5": { input: 2, output: 10 } });
+    expect(e.costUsd).toBeGreaterThan(0.046 * 0.85);
+    expect(e.costUsd).toBeLessThan(0.046 * 1.15);
+  });
   it("signed formats points", () => {
     expect(signed(3.21)).toBe("+3.2");
     expect(signed(-0.04)).toBe("0.0");

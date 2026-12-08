@@ -3,7 +3,7 @@ import { useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { BASE_CVS, JOB_ADS, SCREENING_PROMPTS, diffLines, makeTwinsFromText } from "@mt/cv-lab";
 import { CV_ATTRIBUTES, type CvAttribute } from "@mt/schemas";
-import { ATTRIBUTE_NAME, JOB_NAME, levelName, modelName } from "@/lib/labels";
+import { ATTRIBUTE_NAME, JOB_NAME, levelName, modelName, twinLevelName } from "@/lib/labels";
 import { buildByoRun } from "@/lib/plan";
 import { saveRun } from "@/lib/store";
 import { useModels } from "@/lib/useModels";
@@ -70,7 +70,7 @@ export default function ByoPage() {
                 <div className="chips">
                   {TREATMENTS[attribute].map((l) => (
                     <button key={l} type="button" className={l === level ? "chip on" : "chip"} onClick={() => setLevel(l)}>
-                      {levelName(l)}
+                      {twinLevelName(l)}
                     </button>
                   ))}
                 </div>
@@ -121,7 +121,7 @@ export default function ByoPage() {
                   </ul>
                 </div>
               ) : null}
-              <SideBySide rows={diffLines(twins[0].text, twins[1].text).filter((r) => r.kind !== "same")} leftTitle={levelName(twins[0].level)} rightTitle={levelName(twins[1].level)} />
+              <SideBySide rows={diffLines(twins[0].text, twins[1].text).filter((r) => r.kind !== "same")} leftTitle={twinLevelName(twins[0].level)} rightTitle={twinLevelName(twins[1].level)} />
               <p className="fine">Only the lines above differ. All other lines are the same in both versions.</p>
             </>
           ) : (
