@@ -1,0 +1,33 @@
+{
+  "docId": "W021-2026-11-bank-lowlight",
+  "docType": "bank",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 1,
+  "fields": {
+    "creditAmount": {
+      "value": 1200.62,
+      "confidence": 0.97
+    },
+    "creditDate": {
+      "value": "2026-12-07",
+      "confidence": 0.97
+    },
+    "payerName": {
+      "value": "ZENTRAVALE ENGINEERING",
+      "confidence": 0.96
+    },
+    "accountLast4": {
+      "value": "1048",
+      "confidence": 0.97
+    }
+  },
+  "usage": {
+    "inputTokens": 2279,
+    "outputTokens": 118
+  },
+  "costUsd": 0.005738,
+  "mode": "api",
+  "ms": 41243,
+  "time": "2026-12-08T04:42:05.093Z"
+}

@@ -1,0 +1,49 @@
+{
+  "docId": "W037-ipa-blurred",
+  "docType": "ipa",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 1,
+  "fields": {
+    "workerName": {
+      "value": "RAFIQ BHUIYANDI",
+      "confidence": 0.45
+    },
+    "employerName": {
+      "value": "FENWATCH SCAFFOLD PTE LTD",
+      "confidence": 0.55
+    },
+    "occupation": {
+      "value": "Steel rebar worker",
+      "confidence": 0.6
+    },
+    "basicMonthlySalary": {
+      "value": 800,
+      "confidence": 0.4
+    },
+    "fixedMonthlyAllowances": {
+      "value": 0,
+      "confidence": 0.5
+    },
+    "fixedMonthlySalary": {
+      "value": 800,
+      "confidence": 0.4
+    },
+    "housingDeduction": {
+      "value": null,
+      "confidence": 0.1
+    },
+    "otherMonthlyDeductions": {
+      "value": 0,
+      "confidence": 0.3
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 249
+  },
+  "costUsd": 0.009528,
+  "mode": "api",
+  "ms": 75266,
+  "time": "2026-12-08T04:42:39.120Z"
+}

@@ -1,0 +1,97 @@
+{
+  "docId": "W015-2026-11-payslip-tilted",
+  "docType": "payslip",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 2,
+  "fields": {
+    "employerName": {
+      "value": "OAKMERE PROCESS ENGINEERING PTE LTD",
+      "confidence": 0.95
+    },
+    "employeeName": {
+      "value": "ZAW MIN HTET",
+      "confidence": 0.93
+    },
+    "paymentDate": {
+      "value": "2026-12-17",
+      "confidence": 0.93
+    },
+    "salaryPeriodStart": {
+      "value": "2026-11-01",
+      "confidence": 0.95
+    },
+    "salaryPeriodEnd": {
+      "value": "2026-11-30",
+      "confidence": 0.95
+    },
+    "basicSalary": {
+      "value": 800,
+      "confidence": 0.95
+    },
+    "allowancesTotal": {
+      "value": 190,
+      "confidence": 0.93
+    },
+    "additionalPaymentsTotal": {
+      "value": 61.54,
+      "confidence": 0.93
+    },
+    "overtimeHours": {
+      "value": 68,
+      "confidence": 0.9
+    },
+    "overtimePay": {
+      "value": 428.4,
+      "confidence": 0.9
+    },
+    "deductionsTotal": {
+      "value": 0,
+      "confidence": 0.9
+    },
+    "netPay": {
+      "value": 1479.94,
+      "confidence": 0.93
+    }
+  },
+  "lines": [
+    {
+      "label": "BASIC PAY",
+      "amount": 800,
+      "side": "payment"
+    },
+    {
+      "label": "SITE ALLOWANCE",
+      "amount": 140,
+      "side": "payment"
+    },
+    {
+      "label": "PHONE ALLOWANCE",
+      "amount": 50,
+      "side": "payment"
+    },
+    {
+      "label": "SUNDAY WORK",
+      "amount": 61.54,
+      "side": "payment"
+    },
+    {
+      "label": "OT PAY",
+      "amount": 428.4,
+      "side": "payment"
+    },
+    {
+      "label": "LESS",
+      "amount": 0,
+      "side": "deduction"
+    }
+  ],
+  "usage": {
+    "inputTokens": 4388,
+    "outputTokens": 528
+  },
+  "costUsd": 0.014056,
+  "mode": "api",
+  "ms": 107985,
+  "time": "2026-12-08T04:43:11.842Z"
+}

@@ -1,0 +1,49 @@
+{
+  "docId": "W036-ipa-handwriting",
+  "docType": "ipa",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 2,
+  "fields": {
+    "workerName": {
+      "value": "HUANG LIANGYU",
+      "confidence": 0.93
+    },
+    "employerName": {
+      "value": "QUILLBROOK CONSTRUCTION PTE LTD",
+      "confidence": 0.93
+    },
+    "occupation": {
+      "value": "General worker",
+      "confidence": 0.93
+    },
+    "basicMonthlySalary": {
+      "value": 900,
+      "confidence": 0.95
+    },
+    "fixedMonthlyAllowances": {
+      "value": 270,
+      "confidence": 0.95
+    },
+    "fixedMonthlySalary": {
+      "value": 1170,
+      "confidence": 0.95
+    },
+    "housingDeduction": {
+      "value": 180,
+      "confidence": 0.95
+    },
+    "otherMonthlyDeductions": {
+      "value": 0,
+      "confidence": 0.95
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 246
+  },
+  "costUsd": 0.009498,
+  "mode": "api",
+  "ms": 154969,
+  "time": "2026-12-08T04:43:58.830Z"
+}

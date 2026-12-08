@@ -1,0 +1,49 @@
+{
+  "docId": "W027-ipa-clean",
+  "docType": "ipa",
+  "modelKey": "small",
+  "model": "claude-haiku-5-5",
+  "reading": 2,
+  "fields": {
+    "workerName": {
+      "value": "HTET MYO SOE",
+      "confidence": 0.95
+    },
+    "employerName": {
+      "value": "TORVANNE STEEL WORKS PTE LTD",
+      "confidence": 0.95
+    },
+    "occupation": {
+      "value": "Scaffolder",
+      "confidence": 0.95
+    },
+    "basicMonthlySalary": {
+      "value": 720,
+      "confidence": 0.95
+    },
+    "fixedMonthlyAllowances": {
+      "value": 130,
+      "confidence": 0.95
+    },
+    "fixedMonthlySalary": {
+      "value": 850,
+      "confidence": 0.95
+    },
+    "housingDeduction": {
+      "value": 0,
+      "confidence": 0.95
+    },
+    "otherMonthlyDeductions": {
+      "value": 240,
+      "confidence": 0.95
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 244
+  },
+  "costUsd": 0.0004739,
+  "mode": "api",
+  "ms": 266604,
+  "time": "2026-12-08T04:45:50.478Z"
+}

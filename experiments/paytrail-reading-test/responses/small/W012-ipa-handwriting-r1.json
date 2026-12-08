@@ -1,0 +1,49 @@
+{
+  "docId": "W012-ipa-handwriting",
+  "docType": "ipa",
+  "modelKey": "small",
+  "model": "claude-haiku-5-5",
+  "reading": 1,
+  "fields": {
+    "workerName": {
+      "value": "HUANG SHAOLIN",
+      "confidence": 0.95
+    },
+    "employerName": {
+      "value": "TORVANNE STEEL WORKS PTE LTD",
+      "confidence": 0.95
+    },
+    "occupation": {
+      "value": "Pipe fitter",
+      "confidence": 0.95
+    },
+    "basicMonthlySalary": {
+      "value": 750,
+      "confidence": 0.95
+    },
+    "fixedMonthlyAllowances": {
+      "value": 160,
+      "confidence": 0.9
+    },
+    "fixedMonthlySalary": {
+      "value": 910,
+      "confidence": 0.9
+    },
+    "housingDeduction": {
+      "value": 110,
+      "confidence": 0.95
+    },
+    "otherMonthlyDeductions": {
+      "value": 160,
+      "confidence": 0.9
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 247
+  },
+  "costUsd": 0.0004754,
+  "mode": "api",
+  "ms": 180001,
+  "time": "2026-12-08T04:44:23.864Z"
+}

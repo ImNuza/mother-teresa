@@ -1,0 +1,49 @@
+{
+  "docId": "W006-ipa-tilted",
+  "docType": "ipa",
+  "modelKey": "small",
+  "model": "claude-haiku-5-5",
+  "reading": 2,
+  "fields": {
+    "workerName": {
+      "value": "BALAJI MARUTHAMANI",
+      "confidence": 0.95
+    },
+    "employerName": {
+      "value": "TORVANNE STEEL WORKS PTE LTD",
+      "confidence": 0.95
+    },
+    "occupation": {
+      "value": "Steel rebar worker",
+      "confidence": 0.95
+    },
+    "basicMonthlySalary": {
+      "value": 600,
+      "confidence": 0.9
+    },
+    "fixedMonthlyAllowances": {
+      "value": 0,
+      "confidence": 0.85
+    },
+    "fixedMonthlySalary": {
+      "value": 600,
+      "confidence": 0.85
+    },
+    "housingDeduction": {
+      "value": 0,
+      "confidence": 0.85
+    },
+    "otherMonthlyDeductions": {
+      "value": 0,
+      "confidence": 0.85
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 251
+  },
+  "costUsd": 0.00047740000000000006,
+  "mode": "api",
+  "ms": 232575,
+  "time": "2026-12-08T04:45:16.444Z"
+}

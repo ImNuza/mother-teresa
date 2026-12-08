@@ -1,0 +1,49 @@
+{
+  "docId": "W029-ipa-lowlight",
+  "docType": "ipa",
+  "modelKey": "small",
+  "model": "claude-haiku-5-5",
+  "reading": 2,
+  "fields": {
+    "workerName": {
+      "value": "HABIB PATWARIM",
+      "confidence": 0.95
+    },
+    "employerName": {
+      "value": "ZENTRAVALE ENGINEERING PTE LTD",
+      "confidence": 0.95
+    },
+    "occupation": {
+      "value": "Marine fitter",
+      "confidence": 0.95
+    },
+    "basicMonthlySalary": {
+      "value": 800,
+      "confidence": 0.95
+    },
+    "fixedMonthlyAllowances": {
+      "value": 0,
+      "confidence": 0.9
+    },
+    "fixedMonthlySalary": {
+      "value": 800,
+      "confidence": 0.95
+    },
+    "housingDeduction": {
+      "value": null,
+      "confidence": 0
+    },
+    "otherMonthlyDeductions": {
+      "value": 0,
+      "confidence": 0.85
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 243
+  },
+  "costUsd": 0.0004734,
+  "mode": "api",
+  "ms": 270712,
+  "time": "2026-12-08T04:45:54.587Z"
+}

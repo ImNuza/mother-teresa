@@ -1,0 +1,87 @@
+{
+  "docId": "W016-2026-09-payslip-clean",
+  "docType": "payslip",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 2,
+  "fields": {
+    "employerName": {
+      "value": "ZENTRAVALE ENGINEERING PTE LTD",
+      "confidence": 0.95
+    },
+    "employeeName": {
+      "value": "ZHOU LIANGYU",
+      "confidence": 0.93
+    },
+    "paymentDate": {
+      "value": "2026-10-04",
+      "confidence": 0.95
+    },
+    "salaryPeriodStart": {
+      "value": "2026-09-01",
+      "confidence": 0.95
+    },
+    "salaryPeriodEnd": {
+      "value": "2026-09-30",
+      "confidence": 0.95
+    },
+    "basicSalary": {
+      "value": 670,
+      "confidence": 0.95
+    },
+    "allowancesTotal": {
+      "value": 0,
+      "confidence": 0.95
+    },
+    "additionalPaymentsTotal": {
+      "value": 103.08,
+      "confidence": 0.95
+    },
+    "overtimeHours": {
+      "value": 61,
+      "confidence": 0.95
+    },
+    "overtimePay": {
+      "value": 321.47,
+      "confidence": 0.95
+    },
+    "deductionsTotal": {
+      "value": 130,
+      "confidence": 0.95
+    },
+    "netPay": {
+      "value": 964.55,
+      "confidence": 0.95
+    }
+  },
+  "lines": [
+    {
+      "label": "BASIC PAY",
+      "amount": 670,
+      "side": "payment"
+    },
+    {
+      "label": "SUNDAY WORK",
+      "amount": 103.08,
+      "side": "payment"
+    },
+    {
+      "label": "OT PAY",
+      "amount": 321.47,
+      "side": "payment"
+    },
+    {
+      "label": "LESS ACCOMMODATION",
+      "amount": 130,
+      "side": "deduction"
+    }
+  ],
+  "usage": {
+    "inputTokens": 4388,
+    "outputTokens": 470
+  },
+  "costUsd": 0.013476,
+  "mode": "api",
+  "ms": 109444,
+  "time": "2026-12-08T04:43:13.301Z"
+}

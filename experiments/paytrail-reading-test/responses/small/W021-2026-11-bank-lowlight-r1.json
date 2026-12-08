@@ -1,0 +1,33 @@
+{
+  "docId": "W021-2026-11-bank-lowlight",
+  "docType": "bank",
+  "modelKey": "small",
+  "model": "claude-haiku-5-5",
+  "reading": 1,
+  "fields": {
+    "creditAmount": {
+      "value": 1200.62,
+      "confidence": 0.95
+    },
+    "creditDate": {
+      "value": "2026-12-07",
+      "confidence": 0.95
+    },
+    "payerName": {
+      "value": "ZENTRAVALE ENGINEERING",
+      "confidence": 0.95
+    },
+    "accountLast4": {
+      "value": "1048",
+      "confidence": 0.95
+    }
+  },
+  "usage": {
+    "inputTokens": 2279,
+    "outputTokens": 118
+  },
+  "costUsd": 0.0002869,
+  "mode": "api",
+  "ms": 195907,
+  "time": "2026-12-08T04:44:39.772Z"
+}

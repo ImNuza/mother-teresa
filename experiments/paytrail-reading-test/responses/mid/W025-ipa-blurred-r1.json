@@ -1,0 +1,49 @@
+{
+  "docId": "W025-ipa-blurred",
+  "docType": "ipa",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 1,
+  "fields": {
+    "workerName": {
+      "value": "MONIR MOLLAKHAN",
+      "confidence": 0.6
+    },
+    "employerName": {
+      "value": "BRINDLEMOOR BUILDERS PTE LTD",
+      "confidence": 0.65
+    },
+    "occupation": {
+      "value": "Steel rebar worker",
+      "confidence": 0.55
+    },
+    "basicMonthlySalary": {
+      "value": 900,
+      "confidence": 0.7
+    },
+    "fixedMonthlyAllowances": {
+      "value": 130,
+      "confidence": 0.7
+    },
+    "fixedMonthlySalary": {
+      "value": 1030,
+      "confidence": 0.65
+    },
+    "housingDeduction": {
+      "value": 0,
+      "confidence": 0.6
+    },
+    "otherMonthlyDeductions": {
+      "value": 90,
+      "confidence": 0.65
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 253
+  },
+  "costUsd": 0.009568,
+  "mode": "api",
+  "ms": 52415,
+  "time": "2026-12-08T04:42:16.266Z"
+}

@@ -1,0 +1,49 @@
+{
+  "docId": "W013-ipa-lowlight",
+  "docType": "ipa",
+  "modelKey": "small",
+  "model": "claude-haiku-5-5",
+  "reading": 1,
+  "fields": {
+    "workerName": {
+      "value": "ABDUL BHUIYANDI",
+      "confidence": 0.95
+    },
+    "employerName": {
+      "value": "TORVANNE STEEL WORKS PTE LTD",
+      "confidence": 0.95
+    },
+    "occupation": {
+      "value": "Welder",
+      "confidence": 0.95
+    },
+    "basicMonthlySalary": {
+      "value": 800,
+      "confidence": 0.95
+    },
+    "fixedMonthlyAllowances": {
+      "value": 110,
+      "confidence": 0.95
+    },
+    "fixedMonthlySalary": {
+      "value": 910,
+      "confidence": 0.95
+    },
+    "housingDeduction": {
+      "value": 0,
+      "confidence": 0.95
+    },
+    "otherMonthlyDeductions": {
+      "value": 150,
+      "confidence": 0.95
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 245
+  },
+  "costUsd": 0.00047440000000000004,
+  "mode": "api",
+  "ms": 180018,
+  "time": "2026-12-08T04:44:23.881Z"
+}

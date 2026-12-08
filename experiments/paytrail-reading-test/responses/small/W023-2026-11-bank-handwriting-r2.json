@@ -1,0 +1,33 @@
+{
+  "docId": "W023-2026-11-bank-handwriting",
+  "docType": "bank",
+  "modelKey": "small",
+  "model": "claude-haiku-5-5",
+  "reading": 2,
+  "fields": {
+    "creditAmount": {
+      "value": 918.9,
+      "confidence": 0.9
+    },
+    "creditDate": {
+      "value": "2026-12-07",
+      "confidence": 0.9
+    },
+    "payerName": {
+      "value": "CORBELLINE M&E SERVICES PTE LTD",
+      "confidence": 0.9
+    },
+    "accountLast4": {
+      "value": "2321",
+      "confidence": 0.9
+    }
+  },
+  "usage": {
+    "inputTokens": 2829,
+    "outputTokens": 122
+  },
+  "costUsd": 0.0003439,
+  "mode": "api",
+  "ms": 261360,
+  "time": "2026-12-08T04:45:45.233Z"
+}

@@ -1,0 +1,49 @@
+{
+  "docId": "W038-ipa-blurred",
+  "docType": "ipa",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 2,
+  "fields": {
+    "workerName": {
+      "value": "SENTHIL VELMURUGAR",
+      "confidence": 0.8
+    },
+    "employerName": {
+      "value": "TORVANNE STEEL WORKS PTE LTD",
+      "confidence": 0.8
+    },
+    "occupation": {
+      "value": "Marine fitter",
+      "confidence": 0.8
+    },
+    "basicMonthlySalary": {
+      "value": 650,
+      "confidence": 0.75
+    },
+    "fixedMonthlyAllowances": {
+      "value": 110,
+      "confidence": 0.75
+    },
+    "fixedMonthlySalary": {
+      "value": 760,
+      "confidence": 0.75
+    },
+    "housingDeduction": {
+      "value": 140,
+      "confidence": 0.7
+    },
+    "otherMonthlyDeductions": {
+      "value": 190,
+      "confidence": 0.75
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 249
+  },
+  "costUsd": 0.009528,
+  "mode": "api",
+  "ms": 160252,
+  "time": "2026-12-08T04:44:04.114Z"
+}

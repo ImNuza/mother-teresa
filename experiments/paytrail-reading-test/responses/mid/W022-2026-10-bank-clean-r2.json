@@ -1,0 +1,33 @@
+{
+  "docId": "W022-2026-10-bank-clean",
+  "docType": "bank",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 2,
+  "fields": {
+    "creditAmount": {
+      "value": 947.54,
+      "confidence": 0.98
+    },
+    "creditDate": {
+      "value": "2026-11-01",
+      "confidence": 0.98
+    },
+    "payerName": {
+      "value": "TORVANNE STEEL WORKS PTE LTD",
+      "confidence": 0.97
+    },
+    "accountLast4": {
+      "value": "2687",
+      "confidence": 0.98
+    }
+  },
+  "usage": {
+    "inputTokens": 2279,
+    "outputTokens": 121
+  },
+  "costUsd": 0.005768,
+  "mode": "api",
+  "ms": 126332,
+  "time": "2026-12-08T04:43:30.191Z"
+}

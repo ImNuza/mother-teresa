@@ -1,0 +1,49 @@
+{
+  "docId": "W024-ipa-lowlight",
+  "docType": "ipa",
+  "modelKey": "small",
+  "model": "claude-haiku-5-5",
+  "reading": 1,
+  "fields": {
+    "workerName": {
+      "value": "XU DEXIN",
+      "confidence": 0.95
+    },
+    "employerName": {
+      "value": "ZENTRAVALE ENGINEERING PTE LTD",
+      "confidence": 0.95
+    },
+    "occupation": {
+      "value": "Formwork carpenter",
+      "confidence": 0.95
+    },
+    "basicMonthlySalary": {
+      "value": 1100,
+      "confidence": 0.9
+    },
+    "fixedMonthlyAllowances": {
+      "value": 0,
+      "confidence": 0.9
+    },
+    "fixedMonthlySalary": {
+      "value": 1100,
+      "confidence": 0.9
+    },
+    "housingDeduction": {
+      "value": null,
+      "confidence": 0
+    },
+    "otherMonthlyDeductions": {
+      "value": 60,
+      "confidence": 0.85
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 244
+  },
+  "costUsd": 0.0004739,
+  "mode": "api",
+  "ms": 201884,
+  "time": "2026-12-08T04:44:45.750Z"
+}

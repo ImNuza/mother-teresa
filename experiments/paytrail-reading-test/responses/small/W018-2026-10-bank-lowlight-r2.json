@@ -1,0 +1,33 @@
+{
+  "docId": "W018-2026-10-bank-lowlight",
+  "docType": "bank",
+  "modelKey": "small",
+  "model": "claude-haiku-5-5",
+  "reading": 2,
+  "fields": {
+    "creditAmount": {
+      "value": 1367.13,
+      "confidence": 0.95
+    },
+    "creditDate": {
+      "value": "2026-11-02",
+      "confidence": 0.9
+    },
+    "payerName": {
+      "value": "TORVANNE STEEL WORKS PTE LTD",
+      "confidence": 0.92
+    },
+    "accountLast4": {
+      "value": "2230",
+      "confidence": 0.93
+    }
+  },
+  "usage": {
+    "inputTokens": 2279,
+    "outputTokens": 122
+  },
+  "costUsd": 0.0002889,
+  "mode": "api",
+  "ms": 250247,
+  "time": "2026-12-08T04:45:34.119Z"
+}

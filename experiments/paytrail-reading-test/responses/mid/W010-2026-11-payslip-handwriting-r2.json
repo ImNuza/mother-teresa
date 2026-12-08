@@ -1,0 +1,92 @@
+{
+  "docId": "W010-2026-11-payslip-handwriting",
+  "docType": "payslip",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 2,
+  "fields": {
+    "employerName": {
+      "value": "BRINDLEMOOR BUILDERS PTE LTD",
+      "confidence": 0.97
+    },
+    "employeeName": {
+      "value": "Prakash Kathirvelan",
+      "confidence": 0.93
+    },
+    "paymentDate": {
+      "value": "2026-12-02",
+      "confidence": 0.9
+    },
+    "salaryPeriodStart": {
+      "value": "2026-11-01",
+      "confidence": 0.9
+    },
+    "salaryPeriodEnd": {
+      "value": "2026-11-30",
+      "confidence": 0.9
+    },
+    "basicSalary": {
+      "value": 800,
+      "confidence": 0.95
+    },
+    "allowancesTotal": {
+      "value": 100,
+      "confidence": 0.95
+    },
+    "additionalPaymentsTotal": {
+      "value": 0,
+      "confidence": 0.95
+    },
+    "overtimeHours": {
+      "value": 54,
+      "confidence": 0.93
+    },
+    "overtimePay": {
+      "value": 340.2,
+      "confidence": 0.93
+    },
+    "deductionsTotal": {
+      "value": 64,
+      "confidence": 0.95
+    },
+    "netPay": {
+      "value": 1176.2,
+      "confidence": 0.93
+    }
+  },
+  "lines": [
+    {
+      "label": "Basic salary",
+      "amount": 800,
+      "side": "payment"
+    },
+    {
+      "label": "Transport allowance",
+      "amount": 100,
+      "side": "payment"
+    },
+    {
+      "label": "Other additional payments",
+      "amount": 0,
+      "side": "payment"
+    },
+    {
+      "label": "Overtime pay",
+      "amount": 340.2,
+      "side": "payment"
+    },
+    {
+      "label": "No-pay leave (2 days)",
+      "amount": 64,
+      "side": "deduction"
+    }
+  ],
+  "usage": {
+    "inputTokens": 4388,
+    "outputTokens": 493
+  },
+  "costUsd": 0.013706,
+  "mode": "api",
+  "ms": 97695,
+  "time": "2026-12-08T04:43:01.551Z"
+}

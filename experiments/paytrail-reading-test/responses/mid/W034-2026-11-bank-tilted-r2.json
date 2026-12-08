@@ -1,0 +1,33 @@
+{
+  "docId": "W034-2026-11-bank-tilted",
+  "docType": "bank",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 2,
+  "fields": {
+    "creditAmount": {
+      "value": 977.5,
+      "confidence": 0.95
+    },
+    "creditDate": {
+      "value": "2026-12-01",
+      "confidence": 0.95
+    },
+    "payerName": {
+      "value": "QUILLBROOK CONSTRUCTION PTE LTD.",
+      "confidence": 0.93
+    },
+    "accountLast4": {
+      "value": "2099",
+      "confidence": 0.93
+    }
+  },
+  "usage": {
+    "inputTokens": 2279,
+    "outputTokens": 125
+  },
+  "costUsd": 0.005808,
+  "mode": "api",
+  "ms": 148175,
+  "time": "2026-12-08T04:43:52.035Z"
+}

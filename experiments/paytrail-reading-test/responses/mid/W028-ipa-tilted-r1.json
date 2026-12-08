@@ -1,0 +1,49 @@
+{
+  "docId": "W028-ipa-tilted",
+  "docType": "ipa",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 1,
+  "fields": {
+    "workerName": {
+      "value": "LIU JIANHUA",
+      "confidence": 0.97
+    },
+    "employerName": {
+      "value": "BRINDLEMOOR BUILDERS PTE LTD",
+      "confidence": 0.96
+    },
+    "occupation": {
+      "value": "Formwork carpenter",
+      "confidence": 0.95
+    },
+    "basicMonthlySalary": {
+      "value": 1100,
+      "confidence": 0.93
+    },
+    "fixedMonthlyAllowances": {
+      "value": 240,
+      "confidence": 0.93
+    },
+    "fixedMonthlySalary": {
+      "value": 1340,
+      "confidence": 0.93
+    },
+    "housingDeduction": {
+      "value": 0,
+      "confidence": 0.85
+    },
+    "otherMonthlyDeductions": {
+      "value": 170,
+      "confidence": 0.93
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 250
+  },
+  "costUsd": 0.009538,
+  "mode": "api",
+  "ms": 55121,
+  "time": "2026-12-08T04:42:18.973Z"
+}

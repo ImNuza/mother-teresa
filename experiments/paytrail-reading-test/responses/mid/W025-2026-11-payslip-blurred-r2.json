@@ -1,0 +1,92 @@
+{
+  "docId": "W025-2026-11-payslip-blurred",
+  "docType": "payslip",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 2,
+  "fields": {
+    "employerName": {
+      "value": "BRINDLEMOOR BUILDERS PTE LTD",
+      "confidence": 0.9
+    },
+    "employeeName": {
+      "value": "Monir Mollakhan",
+      "confidence": 0.85
+    },
+    "paymentDate": {
+      "value": "2026-12-02",
+      "confidence": 0.85
+    },
+    "salaryPeriodStart": {
+      "value": "2026-11-01",
+      "confidence": 0.9
+    },
+    "salaryPeriodEnd": {
+      "value": "2026-11-30",
+      "confidence": 0.9
+    },
+    "basicSalary": {
+      "value": 900,
+      "confidence": 0.85
+    },
+    "allowancesTotal": {
+      "value": 130,
+      "confidence": 0.85
+    },
+    "additionalPaymentsTotal": {
+      "value": 70,
+      "confidence": 0.85
+    },
+    "overtimeHours": {
+      "value": 63,
+      "confidence": 0.85
+    },
+    "overtimePay": {
+      "value": 446.04,
+      "confidence": 0.8
+    },
+    "deductionsTotal": {
+      "value": 90,
+      "confidence": 0.85
+    },
+    "netPay": {
+      "value": 1456.04,
+      "confidence": 0.9
+    }
+  },
+  "lines": [
+    {
+      "label": "Basic salary",
+      "amount": 900,
+      "side": "payment"
+    },
+    {
+      "label": "Attendance allowance",
+      "amount": 130,
+      "side": "payment"
+    },
+    {
+      "label": "Safety bonus",
+      "amount": 70,
+      "side": "payment"
+    },
+    {
+      "label": "Overtime pay",
+      "amount": 446.04,
+      "side": "payment"
+    },
+    {
+      "label": "Utilities",
+      "amount": 90,
+      "side": "deduction"
+    }
+  ],
+  "usage": {
+    "inputTokens": 4388,
+    "outputTokens": 485
+  },
+  "costUsd": 0.013626,
+  "mode": "api",
+  "ms": 134737,
+  "time": "2026-12-08T04:43:38.596Z"
+}

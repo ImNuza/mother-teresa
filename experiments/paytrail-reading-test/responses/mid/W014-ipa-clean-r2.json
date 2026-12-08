@@ -1,0 +1,49 @@
+{
+  "docId": "W014-ipa-clean",
+  "docType": "ipa",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 2,
+  "fields": {
+    "workerName": {
+      "value": "VIJAY PANDIRAJ",
+      "confidence": 0.97
+    },
+    "employerName": {
+      "value": "BRINDLEMOOR BUILDERS PTE LTD",
+      "confidence": 0.97
+    },
+    "occupation": {
+      "value": "Scaffolder",
+      "confidence": 0.97
+    },
+    "basicMonthlySalary": {
+      "value": 970,
+      "confidence": 0.97
+    },
+    "fixedMonthlyAllowances": {
+      "value": 0,
+      "confidence": 0.95
+    },
+    "fixedMonthlySalary": {
+      "value": 970,
+      "confidence": 0.97
+    },
+    "housingDeduction": {
+      "value": 100,
+      "confidence": 0.96
+    },
+    "otherMonthlyDeductions": {
+      "value": 90,
+      "confidence": 0.96
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 250
+  },
+  "costUsd": 0.009538,
+  "mode": "api",
+  "ms": 106246,
+  "time": "2026-12-08T04:43:10.103Z"
+}

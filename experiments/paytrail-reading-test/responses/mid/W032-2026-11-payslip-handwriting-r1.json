@@ -1,0 +1,87 @@
+{
+  "docId": "W032-2026-11-payslip-handwriting",
+  "docType": "payslip",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 1,
+  "fields": {
+    "employerName": {
+      "value": "Quillbrook Construction Pte Ltd",
+      "confidence": 0.97
+    },
+    "employeeName": {
+      "value": "Xu Liangyu",
+      "confidence": 0.85
+    },
+    "paymentDate": {
+      "value": "2026-12-07",
+      "confidence": 0.85
+    },
+    "salaryPeriodStart": {
+      "value": "2026-11-01",
+      "confidence": 0.85
+    },
+    "salaryPeriodEnd": {
+      "value": "2026-11-30",
+      "confidence": 0.85
+    },
+    "basicSalary": {
+      "value": 1100,
+      "confidence": 0.92
+    },
+    "allowancesTotal": {
+      "value": 150,
+      "confidence": 0.93
+    },
+    "additionalPaymentsTotal": {
+      "value": 84.62,
+      "confidence": 0.9
+    },
+    "overtimeHours": {
+      "value": 48,
+      "confidence": 0.9
+    },
+    "overtimePay": {
+      "value": 415.2,
+      "confidence": 0.92
+    },
+    "deductionsTotal": {
+      "value": 0,
+      "confidence": 0.93
+    },
+    "netPay": {
+      "value": 1749.82,
+      "confidence": 0.9
+    }
+  },
+  "lines": [
+    {
+      "label": "A. Basic salary",
+      "amount": 1100,
+      "side": "payment"
+    },
+    {
+      "label": "Transport allowance",
+      "amount": 150,
+      "side": "payment"
+    },
+    {
+      "label": "Sunday work",
+      "amount": 84.62,
+      "side": "payment"
+    },
+    {
+      "label": "D. Overtime (01-11-2026 to 30-11-2026)",
+      "amount": 415.2,
+      "side": "payment"
+    }
+  ],
+  "usage": {
+    "inputTokens": 4388,
+    "outputTokens": 471
+  },
+  "costUsd": 0.013486,
+  "mode": "api",
+  "ms": 63424,
+  "time": "2026-12-08T04:42:27.275Z"
+}

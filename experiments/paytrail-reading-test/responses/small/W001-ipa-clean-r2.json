@@ -1,0 +1,49 @@
+{
+  "docId": "W001-ipa-clean",
+  "docType": "ipa",
+  "modelKey": "small",
+  "model": "claude-haiku-5-5",
+  "reading": 2,
+  "fields": {
+    "workerName": {
+      "value": "KAMAL MOLLAKHAN",
+      "confidence": 0.95
+    },
+    "employerName": {
+      "value": "OAKMERE PROCESS ENGINEERING PTE LTD",
+      "confidence": 0.95
+    },
+    "occupation": {
+      "value": "General worker",
+      "confidence": 0.95
+    },
+    "basicMonthlySalary": {
+      "value": 770,
+      "confidence": 0.95
+    },
+    "fixedMonthlyAllowances": {
+      "value": 200,
+      "confidence": 0.95
+    },
+    "fixedMonthlySalary": {
+      "value": 970,
+      "confidence": 0.95
+    },
+    "housingDeduction": {
+      "value": 80,
+      "confidence": 0.9
+    },
+    "otherMonthlyDeductions": {
+      "value": 120,
+      "confidence": 0.9
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 250
+  },
+  "costUsd": 0.00047690000000000005,
+  "mode": "api",
+  "ms": 228602,
+  "time": "2026-12-08T04:45:12.471Z"
+}

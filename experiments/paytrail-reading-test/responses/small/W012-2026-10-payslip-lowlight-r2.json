@@ -1,0 +1,117 @@
+{
+  "docId": "W012-2026-10-payslip-lowlight",
+  "docType": "payslip",
+  "modelKey": "small",
+  "model": "claude-haiku-5-5",
+  "reading": 2,
+  "fields": {
+    "employerName": {
+      "value": "TORVANNE STEEL WORKS PTE LTD",
+      "confidence": 0.95
+    },
+    "employeeName": {
+      "value": "HUANG SHAOLIN",
+      "confidence": 0.9
+    },
+    "paymentDate": {
+      "value": "2026-11-07",
+      "confidence": 0.85
+    },
+    "salaryPeriodStart": {
+      "value": "2026-10-01",
+      "confidence": 0.9
+    },
+    "salaryPeriodEnd": {
+      "value": "2026-10-31",
+      "confidence": 0.9
+    },
+    "basicSalary": {
+      "value": 750,
+      "confidence": 0.9
+    },
+    "allowancesTotal": {
+      "value": 160,
+      "confidence": 0.85
+    },
+    "additionalPaymentsTotal": {
+      "value": 145.4,
+      "confidence": 0.8
+    },
+    "overtimeHours": {
+      "value": 55,
+      "confidence": 0.85
+    },
+    "overtimePay": {
+      "value": 324.5,
+      "confidence": 0.85
+    },
+    "deductionsTotal": {
+      "value": 297.78,
+      "confidence": 0.85
+    },
+    "netPay": {
+      "value": 1082.12,
+      "confidence": 0.9
+    }
+  },
+  "lines": [
+    {
+      "label": "BASIC SALARY",
+      "amount": 750,
+      "side": "payment"
+    },
+    {
+      "label": "MEAL ALLOWANCE",
+      "amount": 90,
+      "side": "payment"
+    },
+    {
+      "label": "SITE ALLOWANCE",
+      "amount": 70,
+      "side": "payment"
+    },
+    {
+      "label": "REST DAY PAY",
+      "amount": 115.4,
+      "side": "payment"
+    },
+    {
+      "label": "PRODUCTIVITY INCENTIVE",
+      "amount": 30,
+      "side": "payment"
+    },
+    {
+      "label": "OT PAY",
+      "amount": 324.5,
+      "side": "payment"
+    },
+    {
+      "label": "LESS DORMITORY",
+      "amount": 110,
+      "side": "deduction"
+    },
+    {
+      "label": "LESS TRANSPORT",
+      "amount": 40,
+      "side": "deduction"
+    },
+    {
+      "label": "LESS UTILITIES",
+      "amount": 120,
+      "side": "deduction"
+    },
+    {
+      "label": "LESS NO-PAY LEAVE (1 DAY)",
+      "amount": 27.78,
+      "side": "deduction"
+    }
+  ],
+  "usage": {
+    "inputTokens": 4388,
+    "outputTokens": 675
+  },
+  "costUsd": 0.0007763,
+  "mode": "api",
+  "ms": 241860,
+  "time": "2026-12-08T04:45:25.731Z"
+}

@@ -1,0 +1,92 @@
+{
+  "docId": "W009-2026-10-payslip-handwriting",
+  "docType": "payslip",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 1,
+  "fields": {
+    "employerName": {
+      "value": "ZENTRAVALE ENGINEERING PTE LTD",
+      "confidence": 0.97
+    },
+    "employeeName": {
+      "value": "MIZAN MOLLAKHAN",
+      "confidence": 0.9
+    },
+    "paymentDate": {
+      "value": "2026-11-06",
+      "confidence": 0.93
+    },
+    "salaryPeriodStart": {
+      "value": "2026-10-01",
+      "confidence": 0.93
+    },
+    "salaryPeriodEnd": {
+      "value": "2026-10-31",
+      "confidence": 0.93
+    },
+    "basicSalary": {
+      "value": 800,
+      "confidence": 0.95
+    },
+    "allowancesTotal": {
+      "value": 200,
+      "confidence": 0.95
+    },
+    "additionalPaymentsTotal": {
+      "value": 0,
+      "confidence": 0.93
+    },
+    "overtimeHours": {
+      "value": 29,
+      "confidence": 0.93
+    },
+    "overtimePay": {
+      "value": 182.7,
+      "confidence": 0.93
+    },
+    "deductionsTotal": {
+      "value": 150,
+      "confidence": 0.95
+    },
+    "netPay": {
+      "value": 1032.7,
+      "confidence": 0.95
+    }
+  },
+  "lines": [
+    {
+      "label": "BASIC",
+      "amount": 800,
+      "side": "payment"
+    },
+    {
+      "label": "ATTENDANCE ALLOWANCE",
+      "amount": 120,
+      "side": "payment"
+    },
+    {
+      "label": "MEAL ALLOWANCE",
+      "amount": 80,
+      "side": "payment"
+    },
+    {
+      "label": "OT PAY",
+      "amount": 182.7,
+      "side": "payment"
+    },
+    {
+      "label": "LESS HOUSING",
+      "amount": 150,
+      "side": "deduction"
+    }
+  ],
+  "usage": {
+    "inputTokens": 4388,
+    "outputTokens": 507
+  },
+  "costUsd": 0.013846,
+  "mode": "api",
+  "ms": 6257,
+  "time": "2026-12-08T04:40:55.722Z"
+}

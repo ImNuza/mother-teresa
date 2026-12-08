@@ -1,0 +1,49 @@
+{
+  "docId": "W037-ipa-blurred",
+  "docType": "ipa",
+  "modelKey": "small",
+  "model": "claude-haiku-5-5",
+  "reading": 2,
+  "fields": {
+    "workerName": {
+      "value": "RAFIQ BHUIYANDI",
+      "confidence": 0.85
+    },
+    "employerName": {
+      "value": "FENWATCH SCAFFOLD PTE LTD",
+      "confidence": 0.8
+    },
+    "occupation": {
+      "value": "Steel rebar worker",
+      "confidence": 0.8
+    },
+    "basicMonthlySalary": {
+      "value": 800,
+      "confidence": 0.75
+    },
+    "fixedMonthlyAllowances": {
+      "value": 0,
+      "confidence": 0.6
+    },
+    "fixedMonthlySalary": {
+      "value": 800,
+      "confidence": 0.7
+    },
+    "housingDeduction": {
+      "value": 0,
+      "confidence": 0.5
+    },
+    "otherMonthlyDeductions": {
+      "value": 0,
+      "confidence": 0.5
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 251
+  },
+  "costUsd": 0.00047740000000000006,
+  "mode": "api",
+  "ms": 283935,
+  "time": "2026-12-08T04:46:07.810Z"
+}

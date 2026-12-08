@@ -1,0 +1,19 @@
+{
+  "name": "@mt/paytrail-reading-test",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "run": "tsx src/run.ts",
+    "analyze": "tsx src/analyze.ts",
+    "chart": "tsx src/chart.ts",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "dependencies": {
+    "@mt/llm": "workspace:*",
+    "@mt/pay-rules": "workspace:*",
+    "@mt/sample-docs": "workspace:*",
+    "@mt/schemas": "workspace:*",
+    "playwright-core": "^1.65.2"
+  }
+}

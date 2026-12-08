@@ -1,0 +1,2779 @@
+{
+  "mid": {
+    "model": "claude-sonnet-5-5",
+    "missingReading1": [],
+    "test": {
+      "allFields": {
+        "correct": 284,
+        "wrong": 4,
+        "notRead": 2,
+        "n": 290,
+        "accuracy": 0.9793103448275862,
+        "ciLow": 0.9556043369171845,
+        "ciHigh": 0.9904840777619179
+      },
+      "criticalFields": {
+        "correct": 206,
+        "wrong": 2,
+        "notRead": 2,
+        "n": 210,
+        "accuracy": 0.9809523809523809,
+        "ciLow": 0.9520566177564885,
+        "ciHigh": 0.9925684379121168
+      },
+      "textFields": {
+        "correct": 78,
+        "wrong": 2,
+        "notRead": 0,
+        "n": 80,
+        "accuracy": 0.975,
+        "ciLow": 0.9133556694270627,
+        "ciHigh": 0.9931171068589743
+      },
+      "docs": 40,
+      "byType": [
+        {
+          "docType": "ipa",
+          "docs": 10,
+          "correct": 48,
+          "wrong": 0,
+          "notRead": 2,
+          "n": 50,
+          "accuracy": 0.96,
+          "ciLow": 0.8653990920638485,
+          "ciHigh": 0.9889611157718264
+        },
+        {
+          "docType": "payslip",
+          "docs": 10,
+          "correct": 98,
+          "wrong": 2,
+          "notRead": 0,
+          "n": 100,
+          "accuracy": 0.98,
+          "ciLow": 0.9299882086824253,
+          "ciHigh": 0.9944980324993383
+        },
+        {
+          "docType": "timecard",
+          "docs": 10,
+          "correct": 40,
+          "wrong": 0,
+          "notRead": 0,
+          "n": 40,
+          "accuracy": 1,
+          "ciLow": 0.9123783975415363,
+          "ciHigh": 1
+        },
+        {
+          "docType": "bank",
+          "docs": 10,
+          "correct": 20,
+          "wrong": 0,
+          "notRead": 0,
+          "n": 20,
+          "accuracy": 1,
+          "ciLow": 0.8388748398148705,
+          "ciHigh": 1
+        }
+      ],
+      "byStyle": [
+        {
+          "style": "clean",
+          "docs": 8,
+          "correct": 42,
+          "wrong": 0,
+          "notRead": 0,
+          "n": 42,
+          "accuracy": 1,
+          "ciLow": 0.9162012079230888,
+          "ciHigh": 1
+        },
+        {
+          "style": "handwriting",
+          "docs": 8,
+          "correct": 42,
+          "wrong": 0,
+          "notRead": 0,
+          "n": 42,
+          "accuracy": 1,
+          "ciLow": 0.9162012079230888,
+          "ciHigh": 1
+        },
+        {
+          "style": "tilted",
+          "docs": 8,
+          "correct": 40,
+          "wrong": 2,
+          "notRead": 0,
+          "n": 42,
+          "accuracy": 0.9523809523809523,
+          "ciLow": 0.8421014748159644,
+          "ciHigh": 0.986842475209687
+        },
+        {
+          "style": "blurred",
+          "docs": 8,
+          "correct": 41,
+          "wrong": 0,
+          "notRead": 1,
+          "n": 42,
+          "accuracy": 0.9761904761904762,
+          "ciLow": 0.8767879830621691,
+          "ciHigh": 0.9957845959122008
+        },
+        {
+          "style": "lowlight",
+          "docs": 8,
+          "correct": 41,
+          "wrong": 0,
+          "notRead": 1,
+          "n": 42,
+          "accuracy": 0.9761904761904762,
+          "ciLow": 0.8767879830621691,
+          "ciHigh": 0.9957845959122008
+        }
+      ],
+      "byInk": [
+        {
+          "ink": "typed",
+          "docs": 25,
+          "correct": 126,
+          "wrong": 0,
+          "notRead": 2,
+          "n": 128,
+          "accuracy": 0.984375,
+          "ciLow": 0.9448190228492295,
+          "ciHigh": 0.9957045503284907
+        },
+        {
+          "ink": "hand",
+          "docs": 15,
+          "correct": 80,
+          "wrong": 2,
+          "notRead": 0,
+          "n": 82,
+          "accuracy": 0.975609756097561,
+          "ciLow": 0.9153662153874498,
+          "ciHigh": 0.9932856297292625
+        }
+      ]
+    },
+    "all80": {
+      "allFields": {
+        "correct": 572,
+        "wrong": 5,
+        "notRead": 3,
+        "n": 580,
+        "accuracy": 0.9862068965517241,
+        "ciLow": 0.973021061159938,
+        "ciHigh": 0.9929946121372025
+      },
+      "criticalFields": {
+        "correct": 415,
+        "wrong": 2,
+        "notRead": 3,
+        "n": 420,
+        "accuracy": 0.9880952380952381,
+        "ciLow": 0.9724382679759594,
+        "ciHigh": 0.9949045707405982
+      },
+      "textFields": {
+        "correct": 157,
+        "wrong": 3,
+        "notRead": 0,
+        "n": 160,
+        "accuracy": 0.98125,
+        "ciLow": 0.9463298875032913,
+        "ciHigh": 0.9936031492964714
+      },
+      "docs": 80,
+      "byType": [
+        {
+          "docType": "ipa",
+          "docs": 20,
+          "correct": 97,
+          "wrong": 0,
+          "notRead": 3,
+          "n": 100,
+          "accuracy": 0.97,
+          "ciLow": 0.9154806351014251,
+          "ciHigh": 0.9897454760557185
+        },
+        {
+          "docType": "payslip",
+          "docs": 20,
+          "correct": 198,
+          "wrong": 2,
+          "notRead": 0,
+          "n": 200,
+          "accuracy": 0.99,
+          "ciLow": 0.9642782379732652,
+          "ciHigh": 0.997253341891151
+        },
+        {
+          "docType": "timecard",
+          "docs": 20,
+          "correct": 80,
+          "wrong": 0,
+          "notRead": 0,
+          "n": 80,
+          "accuracy": 1,
+          "ciLow": 0.9541818697747756,
+          "ciHigh": 0.9999999999999999
+        },
+        {
+          "docType": "bank",
+          "docs": 20,
+          "correct": 40,
+          "wrong": 0,
+          "notRead": 0,
+          "n": 40,
+          "accuracy": 1,
+          "ciLow": 0.9123783975415363,
+          "ciHigh": 1
+        }
+      ],
+      "byStyle": [
+        {
+          "style": "clean",
+          "docs": 16,
+          "correct": 84,
+          "wrong": 0,
+          "notRead": 0,
+          "n": 84,
+          "accuracy": 1,
+          "ciLow": 0.95626827092561,
+          "ciHigh": 0.9999999999999999
+        },
+        {
+          "style": "handwriting",
+          "docs": 16,
+          "correct": 84,
+          "wrong": 0,
+          "notRead": 0,
+          "n": 84,
+          "accuracy": 1,
+          "ciLow": 0.95626827092561,
+          "ciHigh": 0.9999999999999999
+        },
+        {
+          "style": "tilted",
+          "docs": 16,
+          "correct": 82,
+          "wrong": 2,
+          "notRead": 0,
+          "n": 84,
+          "accuracy": 0.9761904761904762,
+          "ciLow": 0.917285589227007,
+          "ciHigh": 0.9934460973688121
+        },
+        {
+          "style": "blurred",
+          "docs": 16,
+          "correct": 82,
+          "wrong": 0,
+          "notRead": 2,
+          "n": 84,
+          "accuracy": 0.9761904761904762,
+          "ciLow": 0.917285589227007,
+          "ciHigh": 0.9934460973688121
+        },
+        {
+          "style": "lowlight",
+          "docs": 16,
+          "correct": 83,
+          "wrong": 0,
+          "notRead": 1,
+          "n": 84,
+          "accuracy": 0.9880952380952381,
+          "ciLow": 0.9356045618250035,
+          "ciHigh": 0.9978954169357108
+        }
+      ],
+      "byInk": [
+        {
+          "ink": "typed",
+          "docs": 50,
+          "correct": 253,
+          "wrong": 0,
+          "notRead": 3,
+          "n": 256,
+          "accuracy": 0.98828125,
+          "ciLow": 0.9661184270766885,
+          "ciHigh": 0.9960067129080286
+        },
+        {
+          "ink": "hand",
+          "docs": 30,
+          "correct": 162,
+          "wrong": 2,
+          "notRead": 0,
+          "n": 164,
+          "accuracy": 0.9878048780487805,
+          "ciLow": 0.9566312985783264,
+          "ciHigh": 0.9966492619365713
+        }
+      ]
+    },
+    "secondReadingCriticalAccuracyAll80": {
+      "correct": 414,
+      "wrong": 3,
+      "notRead": 3,
+      "n": 420,
+      "accuracy": 0.9857142857142858,
+      "ciLow": 0.9691873754246084,
+      "ciHigh": 0.9934367177372344
+    },
+    "criticalAgreementRateAll80": 0.9904761904761905,
+    "gate": {
+      "methods": [
+        {
+          "method": "confidence",
+          "threshold": 0.51,
+          "thresholdWithoutFloor": 0,
+          "reachedTargetOnCalibration": true,
+          "calibration": {
+            "n": 210,
+            "accepted": 205,
+            "acceptedCorrect": 205,
+            "acceptedWrong": 0,
+            "acceptedShare": 0.9761904761904762,
+            "acceptedAccuracy": 1,
+            "sentToPersonShare": 0.023809523809523808,
+            "docs": 40,
+            "dangerousBefore": 0,
+            "dangerousAfter": 0
+          },
+          "test": {
+            "n": 210,
+            "accepted": 208,
+            "acceptedCorrect": 206,
+            "acceptedWrong": 2,
+            "acceptedShare": 0.9904761904761905,
+            "acceptedAccuracy": 0.9903846153846154,
+            "sentToPersonShare": 0.009523809523809525,
+            "docs": 40,
+            "dangerousBefore": 1,
+            "dangerousAfter": 1
+          }
+        },
+        {
+          "method": "agreement",
+          "threshold": 0,
+          "thresholdWithoutFloor": null,
+          "reachedTargetOnCalibration": true,
+          "calibration": {
+            "n": 210,
+            "accepted": 208,
+            "acceptedCorrect": 208,
+            "acceptedWrong": 0,
+            "acceptedShare": 0.9904761904761905,
+            "acceptedAccuracy": 1,
+            "sentToPersonShare": 0.009523809523809525,
+            "docs": 40,
+            "dangerousBefore": 0,
+            "dangerousAfter": 0
+          },
+          "test": {
+            "n": 210,
+            "accepted": 208,
+            "acceptedCorrect": 206,
+            "acceptedWrong": 2,
+            "acceptedShare": 0.9904761904761905,
+            "acceptedAccuracy": 0.9903846153846154,
+            "sentToPersonShare": 0.009523809523809525,
+            "docs": 40,
+            "dangerousBefore": 1,
+            "dangerousAfter": 1
+          }
+        },
+        {
+          "method": "both",
+          "threshold": 0.51,
+          "thresholdWithoutFloor": 0,
+          "reachedTargetOnCalibration": true,
+          "calibration": {
+            "n": 210,
+            "accepted": 205,
+            "acceptedCorrect": 205,
+            "acceptedWrong": 0,
+            "acceptedShare": 0.9761904761904762,
+            "acceptedAccuracy": 1,
+            "sentToPersonShare": 0.023809523809523808,
+            "docs": 40,
+            "dangerousBefore": 0,
+            "dangerousAfter": 0
+          },
+          "test": {
+            "n": 210,
+            "accepted": 208,
+            "acceptedCorrect": 206,
+            "acceptedWrong": 2,
+            "acceptedShare": 0.9904761904761905,
+            "acceptedAccuracy": 0.9903846153846154,
+            "sentToPersonShare": 0.009523809523809525,
+            "docs": 40,
+            "dangerousBefore": 1,
+            "dangerousAfter": 1
+          }
+        }
+      ],
+      "noGate": {
+        "calibration": {
+          "n": 210,
+          "accepted": 209,
+          "acceptedCorrect": 209,
+          "acceptedWrong": 0,
+          "acceptedShare": 0.9952380952380953,
+          "acceptedAccuracy": 1,
+          "sentToPersonShare": 0.004761904761904762,
+          "docs": 40,
+          "dangerousBefore": 0,
+          "dangerousAfter": 0
+        },
+        "test": {
+          "n": 210,
+          "accepted": 208,
+          "acceptedCorrect": 206,
+          "acceptedWrong": 2,
+          "acceptedShare": 0.9904761904761905,
+          "acceptedAccuracy": 0.9903846153846154,
+          "sentToPersonShare": 0.009523809523809525,
+          "docs": 40,
+          "dangerousBefore": 1,
+          "dangerousAfter": 1
+        }
+      },
+      "sweep": [
+        {
+          "threshold": 0.5,
+          "calibration": {
+            "n": 210,
+            "accepted": 206,
+            "acceptedCorrect": 206,
+            "acceptedWrong": 0,
+            "acceptedShare": 0.9809523809523809,
+            "acceptedAccuracy": 1,
+            "sentToPersonShare": 0.01904761904761905,
+            "docs": 40,
+            "dangerousBefore": 0,
+            "dangerousAfter": 0
+          },
+          "test": {
+            "n": 210,
+            "accepted": 208,
+            "acceptedCorrect": 206,
+            "acceptedWrong": 2,
+            "acceptedShare": 0.9904761904761905,
+            "acceptedAccuracy": 0.9903846153846154,
+            "sentToPersonShare": 0.009523809523809525,
+            "docs": 40,
+            "dangerousBefore": 1,
+            "dangerousAfter": 1
+          }
+        },
+        {
+          "threshold": 0.7,
+          "calibration": {
+            "n": 210,
+            "accepted": 198,
+            "acceptedCorrect": 198,
+            "acceptedWrong": 0,
+            "acceptedShare": 0.9428571428571428,
+            "acceptedAccuracy": 1,
+            "sentToPersonShare": 0.05714285714285714,
+            "docs": 40,
+            "dangerousBefore": 0,
+            "dangerousAfter": 0
+          },
+          "test": {
+            "n": 210,
+            "accepted": 197,
+            "acceptedCorrect": 195,
+            "acceptedWrong": 2,
+            "acceptedShare": 0.9380952380952381,
+            "acceptedAccuracy": 0.9898477157360406,
+            "sentToPersonShare": 0.06190476190476191,
+            "docs": 40,
+            "dangerousBefore": 1,
+            "dangerousAfter": 1
+          }
+        },
+        {
+          "threshold": 0.8,
+          "calibration": {
+            "n": 210,
+            "accepted": 183,
+            "acceptedCorrect": 183,
+            "acceptedWrong": 0,
+            "acceptedShare": 0.8714285714285714,
+            "acceptedAccuracy": 1,
+            "sentToPersonShare": 0.12857142857142856,
+            "docs": 40,
+            "dangerousBefore": 0,
+            "dangerousAfter": 0
+          },
+          "test": {
+            "n": 210,
+            "accepted": 182,
+            "acceptedCorrect": 180,
+            "acceptedWrong": 2,
+            "acceptedShare": 0.8666666666666667,
+            "acceptedAccuracy": 0.989010989010989,
+            "sentToPersonShare": 0.13333333333333333,
+            "docs": 40,
+            "dangerousBefore": 1,
+            "dangerousAfter": 1
+          }
+        },
+        {
+          "threshold": 0.85,
+          "calibration": {
+            "n": 210,
+            "accepted": 176,
+            "acceptedCorrect": 176,
+            "acceptedWrong": 0,
+            "acceptedShare": 0.8380952380952381,
+            "acceptedAccuracy": 1,
+            "sentToPersonShare": 0.1619047619047619,
+            "docs": 40,
+            "dangerousBefore": 0,
+            "dangerousAfter": 0
+          },
+          "test": {
+            "n": 210,
+            "accepted": 176,
+            "acceptedCorrect": 174,
+            "acceptedWrong": 2,
+            "acceptedShare": 0.8380952380952381,
+            "acceptedAccuracy": 0.9886363636363636,
+            "sentToPersonShare": 0.1619047619047619,
+            "docs": 40,
+            "dangerousBefore": 1,
+            "dangerousAfter": 1
+          }
+        },
+        {
+          "threshold": 0.9,
+          "calibration": {
+            "n": 210,
+            "accepted": 163,
+            "acceptedCorrect": 163,
+            "acceptedWrong": 0,
+            "acceptedShare": 0.7761904761904762,
+            "acceptedAccuracy": 1,
+            "sentToPersonShare": 0.22380952380952382,
+            "docs": 40,
+            "dangerousBefore": 0,
+            "dangerousAfter": 0
+          },
+          "test": {
+            "n": 210,
+            "accepted": 155,
+            "acceptedCorrect": 154,
+            "acceptedWrong": 1,
+            "acceptedShare": 0.7380952380952381,
+            "acceptedAccuracy": 0.9935483870967742,
+            "sentToPersonShare": 0.2619047619047619,
+            "docs": 40,
+            "dangerousBefore": 1,
+            "dangerousAfter": 1
+          }
+        },
+        {
+          "threshold": 0.95,
+          "calibration": {
+            "n": 210,
+            "accepted": 90,
+            "acceptedCorrect": 90,
+            "acceptedWrong": 0,
+            "acceptedShare": 0.42857142857142855,
+            "acceptedAccuracy": 1,
+            "sentToPersonShare": 0.5714285714285714,
+            "docs": 40,
+            "dangerousBefore": 0,
+            "dangerousAfter": 0
+          },
+          "test": {
+            "n": 210,
+            "accepted": 82,
+            "acceptedCorrect": 82,
+            "acceptedWrong": 0,
+            "acceptedShare": 0.3904761904761905,
+            "acceptedAccuracy": 1,
+            "sentToPersonShare": 0.6095238095238096,
+            "docs": 40,
+            "dangerousBefore": 1,
+            "dangerousAfter": 0
+          }
+        },
+        {
+          "threshold": 0.97,
+          "calibration": {
+            "n": 210,
+            "accepted": 26,
+            "acceptedCorrect": 26,
+            "acceptedWrong": 0,
+            "acceptedShare": 0.12380952380952381,
+            "acceptedAccuracy": 1,
+            "sentToPersonShare": 0.8761904761904762,
+            "docs": 40,
+            "dangerousBefore": 0,
+            "dangerousAfter": 0
+          },
+          "test": {
+            "n": 210,
+            "accepted": 16,
+            "acceptedCorrect": 16,
+            "acceptedWrong": 0,
+            "acceptedShare": 0.0761904761904762,
+            "acceptedAccuracy": 1,
+            "sentToPersonShare": 0.9238095238095239,
+            "docs": 40,
+            "dangerousBefore": 1,
+            "dangerousAfter": 0
+          }
+        },
+        {
+          "threshold": 0.99,
+          "calibration": {
+            "n": 210,
+            "accepted": 0,
+            "acceptedCorrect": 0,
+            "acceptedWrong": 0,
+            "acceptedShare": 0,
+            "acceptedAccuracy": null,
+            "sentToPersonShare": 1,
+            "docs": 40,
+            "dangerousBefore": 0,
+            "dangerousAfter": 0
+          },
+          "test": {
+            "n": 210,
+            "accepted": 0,
+            "acceptedCorrect": 0,
+            "acceptedWrong": 0,
+            "acceptedShare": 0,
+            "acceptedAccuracy": null,
+            "sentToPersonShare": 1,
+            "docs": 40,
+            "dangerousBefore": 1,
+            "dangerousAfter": 0
+          }
+        },
+        {
+          "threshold": 1,
+          "calibration": {
+            "n": 210,
+            "accepted": 0,
+            "acceptedCorrect": 0,
+            "acceptedWrong": 0,
+            "acceptedShare": 0,
+            "acceptedAccuracy": null,
+            "sentToPersonShare": 1,
+            "docs": 40,
+            "dangerousBefore": 0,
+            "dangerousAfter": 0
+          },
+          "test": {
+            "n": 210,
+            "accepted": 0,
+            "acceptedCorrect": 0,
+            "acceptedWrong": 0,
+            "acceptedShare": 0,
+            "acceptedAccuracy": null,
+            "sentToPersonShare": 1,
+            "docs": 40,
+            "dangerousBefore": 1,
+            "dangerousAfter": 0
+          }
+        }
+      ]
+    },
+    "reliabilityAll80Critical": [
+      {
+        "low": 0,
+        "high": 0.5,
+        "n": 6,
+        "correct": 3,
+        "meanConfidence": 0.2833333333333334,
+        "accuracy": 0.5
+      },
+      {
+        "low": 0.5,
+        "high": 0.7,
+        "n": 19,
+        "correct": 19,
+        "meanConfidence": 0.6,
+        "accuracy": 1
+      },
+      {
+        "low": 0.7,
+        "high": 0.8,
+        "n": 30,
+        "correct": 30,
+        "meanConfidence": 0.7199999999999996,
+        "accuracy": 1
+      },
+      {
+        "low": 0.8,
+        "high": 0.9,
+        "n": 47,
+        "correct": 46,
+        "meanConfidence": 0.8393617021276599,
+        "accuracy": 0.9787234042553191
+      },
+      {
+        "low": 0.9,
+        "high": 0.95,
+        "n": 146,
+        "correct": 145,
+        "meanConfidence": 0.9182191780821943,
+        "accuracy": 0.9931506849315068
+      },
+      {
+        "low": 0.95,
+        "high": 0.99,
+        "n": 172,
+        "correct": 172,
+        "meanConfidence": 0.9558720930232542,
+        "accuracy": 1
+      },
+      {
+        "low": 0.99,
+        "high": 1,
+        "n": 0,
+        "correct": 0,
+        "meanConfidence": null,
+        "accuracy": null
+      }
+    ],
+    "reliabilityTestCritical": [
+      {
+        "low": 0,
+        "high": 0.5,
+        "n": 2,
+        "correct": 0,
+        "meanConfidence": 0.25,
+        "accuracy": 0
+      },
+      {
+        "low": 0.5,
+        "high": 0.7,
+        "n": 11,
+        "correct": 11,
+        "meanConfidence": 0.6136363636363634,
+        "accuracy": 1
+      },
+      {
+        "low": 0.7,
+        "high": 0.8,
+        "n": 15,
+        "correct": 15,
+        "meanConfidence": 0.7133333333333333,
+        "accuracy": 1
+      },
+      {
+        "low": 0.8,
+        "high": 0.9,
+        "n": 27,
+        "correct": 26,
+        "meanConfidence": 0.8444444444444448,
+        "accuracy": 0.9629629629629629
+      },
+      {
+        "low": 0.9,
+        "high": 0.95,
+        "n": 73,
+        "correct": 72,
+        "meanConfidence": 0.916986301369863,
+        "accuracy": 0.9863013698630136
+      },
+      {
+        "low": 0.95,
+        "high": 0.99,
+        "n": 82,
+        "correct": 82,
+        "meanConfidence": 0.9547560975609769,
+        "accuracy": 1
+      },
+      {
+        "low": 0.99,
+        "high": 1,
+        "n": 0,
+        "correct": 0,
+        "meanConfidence": null,
+        "accuracy": null
+      }
+    ],
+    "worstErrors": [
+      {
+        "critical": true,
+        "docId": "W018-2026-11-payslip-tilted",
+        "split": "test",
+        "style": "tilted",
+        "ink": "hand",
+        "field": "additionalPaymentsTotal",
+        "truth": 80.76,
+        "reading": 60,
+        "confidence": 0.9,
+        "reading2": 60,
+        "readingsAgree": true
+      },
+      {
+        "critical": true,
+        "docId": "W018-2026-11-payslip-tilted",
+        "split": "test",
+        "style": "tilted",
+        "ink": "hand",
+        "field": "allowancesTotal",
+        "truth": 60,
+        "reading": 80.76,
+        "confidence": 0.88,
+        "reading2": 80.76,
+        "readingsAgree": true
+      },
+      {
+        "critical": false,
+        "docId": "W033-2026-10-bank-tilted",
+        "split": "test",
+        "style": "tilted",
+        "ink": "typed",
+        "field": "payerName",
+        "truth": "OAKMERE PROCESS ENGINEERING PTE LTD",
+        "reading": "OAKMERE PROCESS ENGINEERING PTE LTD.",
+        "confidence": 0.93,
+        "reading2": "OAKMERE PROCESS ENGINEERING PTE LTD.",
+        "readingsAgree": true
+      },
+      {
+        "critical": false,
+        "docId": "W034-2026-11-bank-tilted",
+        "split": "calibration",
+        "style": "tilted",
+        "ink": "typed",
+        "field": "payerName",
+        "truth": "QUILLBROOK CONSTRUCTION PTE LTD",
+        "reading": "QUILLBROOK CONSTRUCTION PTE LTD.",
+        "confidence": 0.92,
+        "reading2": "QUILLBROOK CONSTRUCTION PTE LTD.",
+        "readingsAgree": true
+      },
+      {
+        "critical": false,
+        "docId": "W031-2026-11-timecard-blurred",
+        "split": "test",
+        "style": "blurred",
+        "ink": "hand",
+        "field": "workerName",
+        "truth": "Aung Zaw Hein",
+        "reading": "Aung Zaw Htein",
+        "confidence": 0.6,
+        "reading2": "Aung Zaw Hein",
+        "readingsAgree": false
+      }
+    ],
+    "cost": {
+      "calls": 160,
+      "costUsd": 2.008959999999999,
+      "inputTokens": 541600,
+      "outputTokens": 92576,
+      "modes": [
+        "api"
+      ]
+    },
+    "verdictFlips": {
+      "definition": "Worker-months whose case type is overtime_underpaid, payslip_hours_below_timecard or banned_deduction and where computeMonth on the true input says underpaid. For each test-split document of that worker (IPA) or worker-month (other types), the model's reading 1 replaces the true values of the fields computeMonth uses; everything else stays true. A null reading, or a value the gate does not accept, goes into lowConfidenceFields (verdict needs_check).",
+      "underpaidMonths": 17,
+      "trials": 7,
+      "trialsWithWrongUsedField": 0,
+      "falsePaidInFullNoGate": 0,
+      "falsePaidInFullByGate": {
+        "confidence": 0,
+        "agreement": 0,
+        "both": 0
+      },
+      "verdictChangedNoGate": 1,
+      "needsCheckByGate": {
+        "confidence": 1,
+        "agreement": 1,
+        "both": 1
+      },
+      "engineVerdictOnTruthByCaseType": {
+        "paid_correctly": {
+          "paid_in_full": 26,
+          "overpaid": 10,
+          "underpaid": 3
+        },
+        "overtime_underpaid": {
+          "underpaid": 6
+        },
+        "payslip_hours_below_timecard": {
+          "underpaid": 5
+        },
+        "banned_deduction": {
+          "underpaid": 6
+        },
+        "vague_deduction": {
+          "needs_check": 6
+        },
+        "no_payslip": {
+          "underpaid": 5
+        },
+        "late_payment": {
+          "paid_in_full": 4,
+          "underpaid": 2
+        }
+      },
+      "trialList": [
+        {
+          "docId": "W001-ipa-clean",
+          "workerId": "W001",
+          "month": "2026-11",
+          "caseType": "overtime_underpaid",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W014-ipa-clean",
+          "workerId": "W014",
+          "month": "2026-11",
+          "caseType": "overtime_underpaid",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W022-2026-10-payslip-lowlight",
+          "workerId": "W022",
+          "month": "2026-10",
+          "caseType": "overtime_underpaid",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W032-ipa-tilted",
+          "workerId": "W032",
+          "month": "2026-10",
+          "caseType": "banned_deduction",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W034-ipa-blurred",
+          "workerId": "W034",
+          "month": "2026-11",
+          "caseType": "payslip_hours_below_timecard",
+          "wrongUsedFields": [],
+          "verdictNoGate": "needs_check",
+          "verdictByGate": {
+            "confidence": "needs_check",
+            "agreement": "needs_check",
+            "both": "needs_check"
+          }
+        },
+        {
+          "docId": "W035-2026-11-bank-clean",
+          "workerId": "W035",
+          "month": "2026-11",
+          "caseType": "overtime_underpaid",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W035-2026-11-payslip-lowlight",
+          "workerId": "W035",
+          "month": "2026-11",
+          "caseType": "overtime_underpaid",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        }
+      ]
+    },
+    "verdictFlipsAll80": {
+      "definition": "Worker-months whose case type is overtime_underpaid, payslip_hours_below_timecard or banned_deduction and where computeMonth on the true input says underpaid. For each test-split document of that worker (IPA) or worker-month (other types), the model's reading 1 replaces the true values of the fields computeMonth uses; everything else stays true. A null reading, or a value the gate does not accept, goes into lowConfidenceFields (verdict needs_check).",
+      "underpaidMonths": 17,
+      "trials": 22,
+      "trialsWithWrongUsedField": 0,
+      "falsePaidInFullNoGate": 0,
+      "falsePaidInFullByGate": {
+        "confidence": 0,
+        "agreement": 0,
+        "both": 0
+      },
+      "verdictChangedNoGate": 2,
+      "needsCheckByGate": {
+        "confidence": 2,
+        "agreement": 2,
+        "both": 2
+      },
+      "engineVerdictOnTruthByCaseType": {
+        "paid_correctly": {
+          "paid_in_full": 26,
+          "overpaid": 10,
+          "underpaid": 3
+        },
+        "overtime_underpaid": {
+          "underpaid": 6
+        },
+        "payslip_hours_below_timecard": {
+          "underpaid": 5
+        },
+        "banned_deduction": {
+          "underpaid": 6
+        },
+        "vague_deduction": {
+          "needs_check": 6
+        },
+        "no_payslip": {
+          "underpaid": 5
+        },
+        "late_payment": {
+          "paid_in_full": 4,
+          "underpaid": 2
+        }
+      },
+      "trialList": [
+        {
+          "docId": "W001-2026-11-bank-handwriting",
+          "workerId": "W001",
+          "month": "2026-11",
+          "caseType": "overtime_underpaid",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W001-ipa-clean",
+          "workerId": "W001",
+          "month": "2026-11",
+          "caseType": "overtime_underpaid",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W004-2026-11-payslip-tilted",
+          "workerId": "W004",
+          "month": "2026-11",
+          "caseType": "banned_deduction",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W004-ipa-clean",
+          "workerId": "W004",
+          "month": "2026-09",
+          "caseType": "payslip_hours_below_timecard",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W004-ipa-clean",
+          "workerId": "W004",
+          "month": "2026-11",
+          "caseType": "banned_deduction",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W007-ipa-lowlight",
+          "workerId": "W007",
+          "month": "2026-11",
+          "caseType": "banned_deduction",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W008-ipa-tilted",
+          "workerId": "W008",
+          "month": "2026-09",
+          "caseType": "banned_deduction",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W013-ipa-lowlight",
+          "workerId": "W013",
+          "month": "2026-10",
+          "caseType": "payslip_hours_below_timecard",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W014-ipa-clean",
+          "workerId": "W014",
+          "month": "2026-11",
+          "caseType": "overtime_underpaid",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W019-2026-11-bank-blurred",
+          "workerId": "W019",
+          "month": "2026-11",
+          "caseType": "banned_deduction",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W021-2026-10-bank-tilted",
+          "workerId": "W021",
+          "month": "2026-10",
+          "caseType": "overtime_underpaid",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W021-ipa-handwriting",
+          "workerId": "W021",
+          "month": "2026-10",
+          "caseType": "overtime_underpaid",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W022-2026-10-bank-clean",
+          "workerId": "W022",
+          "month": "2026-10",
+          "caseType": "overtime_underpaid",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W022-2026-10-payslip-lowlight",
+          "workerId": "W022",
+          "month": "2026-10",
+          "caseType": "overtime_underpaid",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W032-ipa-tilted",
+          "workerId": "W032",
+          "month": "2026-10",
+          "caseType": "banned_deduction",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W034-2026-11-bank-tilted",
+          "workerId": "W034",
+          "month": "2026-11",
+          "caseType": "payslip_hours_below_timecard",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W034-2026-11-payslip-handwriting",
+          "workerId": "W034",
+          "month": "2026-11",
+          "caseType": "payslip_hours_below_timecard",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W034-ipa-blurred",
+          "workerId": "W034",
+          "month": "2026-11",
+          "caseType": "payslip_hours_below_timecard",
+          "wrongUsedFields": [],
+          "verdictNoGate": "needs_check",
+          "verdictByGate": {
+            "confidence": "needs_check",
+            "agreement": "needs_check",
+            "both": "needs_check"
+          }
+        },
+        {
+          "docId": "W035-2026-11-bank-clean",
+          "workerId": "W035",
+          "month": "2026-11",
+          "caseType": "overtime_underpaid",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W035-2026-11-payslip-lowlight",
+          "workerId": "W035",
+          "month": "2026-11",
+          "caseType": "overtime_underpaid",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W037-ipa-blurred",
+          "workerId": "W037",
+          "month": "2026-10",
+          "caseType": "banned_deduction",
+          "wrongUsedFields": [],
+          "verdictNoGate": "needs_check",
+          "verdictByGate": {
+            "confidence": "needs_check",
+            "agreement": "needs_check",
+            "both": "needs_check"
+          }
+        },
+        {
+          "docId": "W040-2026-10-timecard-lowlight",
+          "workerId": "W040",
+          "month": "2026-10",
+          "caseType": "payslip_hours_below_timecard",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        }
+      ]
+    }
+  },
+  "small": {
+    "model": "claude-haiku-5-5",
+    "missingReading1": [],
+    "test": {
+      "allFields": {
+        "correct": 278,
+        "wrong": 9,
+        "notRead": 3,
+        "n": 290,
+        "accuracy": 0.9586206896551724,
+        "ciLow": 0.9290766827627518,
+        "ciHigh": 0.9761733830812817
+      },
+      "criticalFields": {
+        "correct": 200,
+        "wrong": 7,
+        "notRead": 3,
+        "n": 210,
+        "accuracy": 0.9523809523809523,
+        "ciLow": 0.9145771320733742,
+        "ciHigh": 0.9739315836545217
+      },
+      "textFields": {
+        "correct": 78,
+        "wrong": 2,
+        "notRead": 0,
+        "n": 80,
+        "accuracy": 0.975,
+        "ciLow": 0.9133556694270627,
+        "ciHigh": 0.9931171068589743
+      },
+      "docs": 40,
+      "byType": [
+        {
+          "docType": "ipa",
+          "docs": 10,
+          "correct": 48,
+          "wrong": 0,
+          "notRead": 2,
+          "n": 50,
+          "accuracy": 0.96,
+          "ciLow": 0.8653990920638485,
+          "ciHigh": 0.9889611157718264
+        },
+        {
+          "docType": "payslip",
+          "docs": 10,
+          "correct": 93,
+          "wrong": 6,
+          "notRead": 1,
+          "n": 100,
+          "accuracy": 0.93,
+          "ciLow": 0.8625048519384759,
+          "ciHigh": 0.9656807391201874
+        },
+        {
+          "docType": "timecard",
+          "docs": 10,
+          "correct": 40,
+          "wrong": 0,
+          "notRead": 0,
+          "n": 40,
+          "accuracy": 1,
+          "ciLow": 0.9123783975415363,
+          "ciHigh": 1
+        },
+        {
+          "docType": "bank",
+          "docs": 10,
+          "correct": 19,
+          "wrong": 1,
+          "notRead": 0,
+          "n": 20,
+          "accuracy": 0.95,
+          "ciLow": 0.7638688045357189,
+          "ciHigh": 0.9911185512976646
+        }
+      ],
+      "byStyle": [
+        {
+          "style": "clean",
+          "docs": 8,
+          "correct": 42,
+          "wrong": 0,
+          "notRead": 0,
+          "n": 42,
+          "accuracy": 1,
+          "ciLow": 0.9162012079230888,
+          "ciHigh": 1
+        },
+        {
+          "style": "handwriting",
+          "docs": 8,
+          "correct": 42,
+          "wrong": 0,
+          "notRead": 0,
+          "n": 42,
+          "accuracy": 1,
+          "ciLow": 0.9162012079230888,
+          "ciHigh": 1
+        },
+        {
+          "style": "tilted",
+          "docs": 8,
+          "correct": 35,
+          "wrong": 6,
+          "notRead": 1,
+          "n": 42,
+          "accuracy": 0.8333333333333334,
+          "ciLow": 0.6939599712938105,
+          "ciHigh": 0.9168408339882488
+        },
+        {
+          "style": "blurred",
+          "docs": 8,
+          "correct": 41,
+          "wrong": 1,
+          "notRead": 0,
+          "n": 42,
+          "accuracy": 0.9761904761904762,
+          "ciLow": 0.8767879830621691,
+          "ciHigh": 0.9957845959122008
+        },
+        {
+          "style": "lowlight",
+          "docs": 8,
+          "correct": 40,
+          "wrong": 0,
+          "notRead": 2,
+          "n": 42,
+          "accuracy": 0.9523809523809523,
+          "ciLow": 0.8421014748159644,
+          "ciHigh": 0.986842475209687
+        }
+      ],
+      "byInk": [
+        {
+          "ink": "typed",
+          "docs": 25,
+          "correct": 125,
+          "wrong": 1,
+          "notRead": 2,
+          "n": 128,
+          "accuracy": 0.9765625,
+          "ciLow": 0.9333562544609977,
+          "ciHigh": 0.9919975836654691
+        },
+        {
+          "ink": "hand",
+          "docs": 15,
+          "correct": 75,
+          "wrong": 6,
+          "notRead": 1,
+          "n": 82,
+          "accuracy": 0.9146341463414634,
+          "ciLow": 0.834124543583869,
+          "ciHigh": 0.9580334752358289
+        }
+      ]
+    },
+    "all80": {
+      "allFields": {
+        "correct": 555,
+        "wrong": 21,
+        "notRead": 4,
+        "n": 580,
+        "accuracy": 0.9568965517241379,
+        "ciLow": 0.937144670187272,
+        "ciHigh": 0.9706360157125232
+      },
+      "criticalFields": {
+        "correct": 402,
+        "wrong": 14,
+        "notRead": 4,
+        "n": 420,
+        "accuracy": 0.9571428571428572,
+        "ciLow": 0.9332776934403424,
+        "ciHigh": 0.9727214530649215
+      },
+      "textFields": {
+        "correct": 153,
+        "wrong": 7,
+        "notRead": 0,
+        "n": 160,
+        "accuracy": 0.95625,
+        "ciLow": 0.9124569580111666,
+        "ciHigh": 0.978648388565232
+      },
+      "docs": 80,
+      "byType": [
+        {
+          "docType": "ipa",
+          "docs": 20,
+          "correct": 92,
+          "wrong": 6,
+          "notRead": 2,
+          "n": 100,
+          "accuracy": 0.92,
+          "ciLow": 0.8500189223072278,
+          "ciHigh": 0.9589065387268155
+        },
+        {
+          "docType": "payslip",
+          "docs": 20,
+          "correct": 191,
+          "wrong": 7,
+          "notRead": 2,
+          "n": 200,
+          "accuracy": 0.955,
+          "ciLow": 0.916703295616288,
+          "ciHigh": 0.9761474571149557
+        },
+        {
+          "docType": "timecard",
+          "docs": 20,
+          "correct": 80,
+          "wrong": 0,
+          "notRead": 0,
+          "n": 80,
+          "accuracy": 1,
+          "ciLow": 0.9541818697747756,
+          "ciHigh": 0.9999999999999999
+        },
+        {
+          "docType": "bank",
+          "docs": 20,
+          "correct": 39,
+          "wrong": 1,
+          "notRead": 0,
+          "n": 40,
+          "accuracy": 0.975,
+          "ciLow": 0.8711863091181636,
+          "ciHigh": 0.9955731685462955
+        }
+      ],
+      "byStyle": [
+        {
+          "style": "clean",
+          "docs": 16,
+          "correct": 84,
+          "wrong": 0,
+          "notRead": 0,
+          "n": 84,
+          "accuracy": 1,
+          "ciLow": 0.95626827092561,
+          "ciHigh": 0.9999999999999999
+        },
+        {
+          "style": "handwriting",
+          "docs": 16,
+          "correct": 84,
+          "wrong": 0,
+          "notRead": 0,
+          "n": 84,
+          "accuracy": 1,
+          "ciLow": 0.95626827092561,
+          "ciHigh": 0.9999999999999999
+        },
+        {
+          "style": "tilted",
+          "docs": 16,
+          "correct": 74,
+          "wrong": 9,
+          "notRead": 1,
+          "n": 84,
+          "accuracy": 0.8809523809523809,
+          "ciLow": 0.7945508414478961,
+          "ciHigh": 0.9340345078287591
+        },
+        {
+          "style": "blurred",
+          "docs": 16,
+          "correct": 78,
+          "wrong": 5,
+          "notRead": 1,
+          "n": 84,
+          "accuracy": 0.9285714285714286,
+          "ciLow": 0.8528043276782156,
+          "ciHigh": 0.9668541902580217
+        },
+        {
+          "style": "lowlight",
+          "docs": 16,
+          "correct": 82,
+          "wrong": 0,
+          "notRead": 2,
+          "n": 84,
+          "accuracy": 0.9761904761904762,
+          "ciLow": 0.917285589227007,
+          "ciHigh": 0.9934460973688121
+        }
+      ],
+      "byInk": [
+        {
+          "ink": "typed",
+          "docs": 50,
+          "correct": 246,
+          "wrong": 7,
+          "notRead": 3,
+          "n": 256,
+          "accuracy": 0.9609375,
+          "ciLow": 0.9296001678889297,
+          "ciHigh": 0.9786459642566431
+        },
+        {
+          "ink": "hand",
+          "docs": 30,
+          "correct": 156,
+          "wrong": 7,
+          "notRead": 1,
+          "n": 164,
+          "accuracy": 0.9512195121951219,
+          "ciLow": 0.9067067289639142,
+          "ciHigh": 0.975077789512366
+        }
+      ]
+    },
+    "secondReadingCriticalAccuracyAll80": {
+      "correct": 406,
+      "wrong": 11,
+      "notRead": 3,
+      "n": 420,
+      "accuracy": 0.9666666666666667,
+      "ciLow": 0.9448321359524823,
+      "ciHigh": 0.9800419927716411
+    },
+    "criticalAgreementRateAll80": 0.9738095238095238,
+    "gate": {
+      "methods": [
+        {
+          "method": "confidence",
+          "threshold": 0.81,
+          "thresholdWithoutFloor": 0.81,
+          "reachedTargetOnCalibration": true,
+          "calibration": {
+            "n": 210,
+            "accepted": 171,
+            "acceptedCorrect": 170,
+            "acceptedWrong": 1,
+            "acceptedShare": 0.8142857142857143,
+            "acceptedAccuracy": 0.9941520467836257,
+            "sentToPersonShare": 0.18571428571428572,
+            "docs": 40,
+            "dangerousBefore": 3,
+            "dangerousAfter": 1
+          },
+          "test": {
+            "n": 210,
+            "accepted": 158,
+            "acceptedCorrect": 154,
+            "acceptedWrong": 4,
+            "acceptedShare": 0.7523809523809524,
+            "acceptedAccuracy": 0.9746835443037974,
+            "sentToPersonShare": 0.24761904761904763,
+            "docs": 40,
+            "dangerousBefore": 3,
+            "dangerousAfter": 2
+          }
+        },
+        {
+          "method": "agreement",
+          "threshold": 0,
+          "thresholdWithoutFloor": null,
+          "reachedTargetOnCalibration": true,
+          "calibration": {
+            "n": 210,
+            "accepted": 204,
+            "acceptedCorrect": 202,
+            "acceptedWrong": 2,
+            "acceptedShare": 0.9714285714285714,
+            "acceptedAccuracy": 0.9901960784313726,
+            "sentToPersonShare": 0.02857142857142857,
+            "docs": 40,
+            "dangerousBefore": 3,
+            "dangerousAfter": 2
+          },
+          "test": {
+            "n": 210,
+            "accepted": 205,
+            "acceptedCorrect": 199,
+            "acceptedWrong": 6,
+            "acceptedShare": 0.9761904761904762,
+            "acceptedAccuracy": 0.9707317073170731,
+            "sentToPersonShare": 0.023809523809523808,
+            "docs": 40,
+            "dangerousBefore": 3,
+            "dangerousAfter": 3
+          }
+        },
+        {
+          "method": "both",
+          "threshold": 0.51,
+          "thresholdWithoutFloor": 0,
+          "reachedTargetOnCalibration": true,
+          "calibration": {
+            "n": 210,
+            "accepted": 199,
+            "acceptedCorrect": 198,
+            "acceptedWrong": 1,
+            "acceptedShare": 0.9476190476190476,
+            "acceptedAccuracy": 0.9949748743718593,
+            "sentToPersonShare": 0.05238095238095238,
+            "docs": 40,
+            "dangerousBefore": 3,
+            "dangerousAfter": 1
+          },
+          "test": {
+            "n": 210,
+            "accepted": 201,
+            "acceptedCorrect": 195,
+            "acceptedWrong": 6,
+            "acceptedShare": 0.9571428571428572,
+            "acceptedAccuracy": 0.9701492537313433,
+            "sentToPersonShare": 0.04285714285714286,
+            "docs": 40,
+            "dangerousBefore": 3,
+            "dangerousAfter": 3
+          }
+        }
+      ],
+      "noGate": {
+        "calibration": {
+          "n": 210,
+          "accepted": 209,
+          "acceptedCorrect": 202,
+          "acceptedWrong": 7,
+          "acceptedShare": 0.9952380952380953,
+          "acceptedAccuracy": 0.9665071770334929,
+          "sentToPersonShare": 0.004761904761904762,
+          "docs": 40,
+          "dangerousBefore": 3,
+          "dangerousAfter": 3
+        },
+        "test": {
+          "n": 210,
+          "accepted": 207,
+          "acceptedCorrect": 200,
+          "acceptedWrong": 7,
+          "acceptedShare": 0.9857142857142858,
+          "acceptedAccuracy": 0.966183574879227,
+          "sentToPersonShare": 0.014285714285714285,
+          "docs": 40,
+          "dangerousBefore": 3,
+          "dangerousAfter": 3
+        }
+      },
+      "sweep": [
+        {
+          "threshold": 0.5,
+          "calibration": {
+            "n": 210,
+            "accepted": 208,
+            "acceptedCorrect": 202,
+            "acceptedWrong": 6,
+            "acceptedShare": 0.9904761904761905,
+            "acceptedAccuracy": 0.9711538461538461,
+            "sentToPersonShare": 0.009523809523809525,
+            "docs": 40,
+            "dangerousBefore": 3,
+            "dangerousAfter": 3
+          },
+          "test": {
+            "n": 210,
+            "accepted": 206,
+            "acceptedCorrect": 199,
+            "acceptedWrong": 7,
+            "acceptedShare": 0.9809523809523809,
+            "acceptedAccuracy": 0.9660194174757282,
+            "sentToPersonShare": 0.01904761904761905,
+            "docs": 40,
+            "dangerousBefore": 3,
+            "dangerousAfter": 3
+          }
+        },
+        {
+          "threshold": 0.7,
+          "calibration": {
+            "n": 210,
+            "accepted": 192,
+            "acceptedCorrect": 190,
+            "acceptedWrong": 2,
+            "acceptedShare": 0.9142857142857143,
+            "acceptedAccuracy": 0.9895833333333334,
+            "sentToPersonShare": 0.08571428571428572,
+            "docs": 40,
+            "dangerousBefore": 3,
+            "dangerousAfter": 1
+          },
+          "test": {
+            "n": 210,
+            "accepted": 187,
+            "acceptedCorrect": 181,
+            "acceptedWrong": 6,
+            "acceptedShare": 0.8904761904761904,
+            "acceptedAccuracy": 0.9679144385026738,
+            "sentToPersonShare": 0.10952380952380952,
+            "docs": 40,
+            "dangerousBefore": 3,
+            "dangerousAfter": 3
+          }
+        },
+        {
+          "threshold": 0.8,
+          "calibration": {
+            "n": 210,
+            "accepted": 183,
+            "acceptedCorrect": 181,
+            "acceptedWrong": 2,
+            "acceptedShare": 0.8714285714285714,
+            "acceptedAccuracy": 0.9890710382513661,
+            "sentToPersonShare": 0.12857142857142856,
+            "docs": 40,
+            "dangerousBefore": 3,
+            "dangerousAfter": 1
+          },
+          "test": {
+            "n": 210,
+            "accepted": 178,
+            "acceptedCorrect": 173,
+            "acceptedWrong": 5,
+            "acceptedShare": 0.8476190476190476,
+            "acceptedAccuracy": 0.9719101123595506,
+            "sentToPersonShare": 0.1523809523809524,
+            "docs": 40,
+            "dangerousBefore": 3,
+            "dangerousAfter": 2
+          }
+        },
+        {
+          "threshold": 0.85,
+          "calibration": {
+            "n": 210,
+            "accepted": 171,
+            "acceptedCorrect": 170,
+            "acceptedWrong": 1,
+            "acceptedShare": 0.8142857142857143,
+            "acceptedAccuracy": 0.9941520467836257,
+            "sentToPersonShare": 0.18571428571428572,
+            "docs": 40,
+            "dangerousBefore": 3,
+            "dangerousAfter": 1
+          },
+          "test": {
+            "n": 210,
+            "accepted": 158,
+            "acceptedCorrect": 154,
+            "acceptedWrong": 4,
+            "acceptedShare": 0.7523809523809524,
+            "acceptedAccuracy": 0.9746835443037974,
+            "sentToPersonShare": 0.24761904761904763,
+            "docs": 40,
+            "dangerousBefore": 3,
+            "dangerousAfter": 2
+          }
+        },
+        {
+          "threshold": 0.9,
+          "calibration": {
+            "n": 210,
+            "accepted": 136,
+            "acceptedCorrect": 136,
+            "acceptedWrong": 0,
+            "acceptedShare": 0.6476190476190476,
+            "acceptedAccuracy": 1,
+            "sentToPersonShare": 0.3523809523809524,
+            "docs": 40,
+            "dangerousBefore": 3,
+            "dangerousAfter": 0
+          },
+          "test": {
+            "n": 210,
+            "accepted": 124,
+            "acceptedCorrect": 124,
+            "acceptedWrong": 0,
+            "acceptedShare": 0.5904761904761905,
+            "acceptedAccuracy": 1,
+            "sentToPersonShare": 0.4095238095238095,
+            "docs": 40,
+            "dangerousBefore": 3,
+            "dangerousAfter": 0
+          }
+        },
+        {
+          "threshold": 0.95,
+          "calibration": {
+            "n": 210,
+            "accepted": 58,
+            "acceptedCorrect": 58,
+            "acceptedWrong": 0,
+            "acceptedShare": 0.2761904761904762,
+            "acceptedAccuracy": 1,
+            "sentToPersonShare": 0.7238095238095238,
+            "docs": 40,
+            "dangerousBefore": 3,
+            "dangerousAfter": 0
+          },
+          "test": {
+            "n": 210,
+            "accepted": 44,
+            "acceptedCorrect": 44,
+            "acceptedWrong": 0,
+            "acceptedShare": 0.20952380952380953,
+            "acceptedAccuracy": 1,
+            "sentToPersonShare": 0.7904761904761904,
+            "docs": 40,
+            "dangerousBefore": 3,
+            "dangerousAfter": 0
+          }
+        },
+        {
+          "threshold": 0.97,
+          "calibration": {
+            "n": 210,
+            "accepted": 0,
+            "acceptedCorrect": 0,
+            "acceptedWrong": 0,
+            "acceptedShare": 0,
+            "acceptedAccuracy": null,
+            "sentToPersonShare": 1,
+            "docs": 40,
+            "dangerousBefore": 3,
+            "dangerousAfter": 0
+          },
+          "test": {
+            "n": 210,
+            "accepted": 0,
+            "acceptedCorrect": 0,
+            "acceptedWrong": 0,
+            "acceptedShare": 0,
+            "acceptedAccuracy": null,
+            "sentToPersonShare": 1,
+            "docs": 40,
+            "dangerousBefore": 3,
+            "dangerousAfter": 0
+          }
+        },
+        {
+          "threshold": 0.99,
+          "calibration": {
+            "n": 210,
+            "accepted": 0,
+            "acceptedCorrect": 0,
+            "acceptedWrong": 0,
+            "acceptedShare": 0,
+            "acceptedAccuracy": null,
+            "sentToPersonShare": 1,
+            "docs": 40,
+            "dangerousBefore": 3,
+            "dangerousAfter": 0
+          },
+          "test": {
+            "n": 210,
+            "accepted": 0,
+            "acceptedCorrect": 0,
+            "acceptedWrong": 0,
+            "acceptedShare": 0,
+            "acceptedAccuracy": null,
+            "sentToPersonShare": 1,
+            "docs": 40,
+            "dangerousBefore": 3,
+            "dangerousAfter": 0
+          }
+        },
+        {
+          "threshold": 1,
+          "calibration": {
+            "n": 210,
+            "accepted": 0,
+            "acceptedCorrect": 0,
+            "acceptedWrong": 0,
+            "acceptedShare": 0,
+            "acceptedAccuracy": null,
+            "sentToPersonShare": 1,
+            "docs": 40,
+            "dangerousBefore": 3,
+            "dangerousAfter": 0
+          },
+          "test": {
+            "n": 210,
+            "accepted": 0,
+            "acceptedCorrect": 0,
+            "acceptedWrong": 0,
+            "acceptedShare": 0,
+            "acceptedAccuracy": null,
+            "sentToPersonShare": 1,
+            "docs": 40,
+            "dangerousBefore": 3,
+            "dangerousAfter": 0
+          }
+        }
+      ]
+    },
+    "reliabilityAll80Critical": [
+      {
+        "low": 0,
+        "high": 0.5,
+        "n": 6,
+        "correct": 1,
+        "meanConfidence": 0.13333333333333333,
+        "accuracy": 0.16666666666666666
+      },
+      {
+        "low": 0.5,
+        "high": 0.7,
+        "n": 35,
+        "correct": 30,
+        "meanConfidence": 0.5757142857142856,
+        "accuracy": 0.8571428571428571
+      },
+      {
+        "low": 0.7,
+        "high": 0.8,
+        "n": 18,
+        "correct": 17,
+        "meanConfidence": 0.7055555555555554,
+        "accuracy": 0.9444444444444444
+      },
+      {
+        "low": 0.8,
+        "high": 0.9,
+        "n": 101,
+        "correct": 94,
+        "meanConfidence": 0.8344554455445533,
+        "accuracy": 0.9306930693069307
+      },
+      {
+        "low": 0.9,
+        "high": 0.95,
+        "n": 158,
+        "correct": 158,
+        "meanConfidence": 0.9026582278481038,
+        "accuracy": 1
+      },
+      {
+        "low": 0.95,
+        "high": 0.99,
+        "n": 102,
+        "correct": 102,
+        "meanConfidence": 0.9501960784313741,
+        "accuracy": 1
+      },
+      {
+        "low": 0.99,
+        "high": 1,
+        "n": 0,
+        "correct": 0,
+        "meanConfidence": null,
+        "accuracy": null
+      }
+    ],
+    "reliabilityTestCritical": [
+      {
+        "low": 0,
+        "high": 0.5,
+        "n": 4,
+        "correct": 1,
+        "meanConfidence": 0.1,
+        "accuracy": 0.25
+      },
+      {
+        "low": 0.5,
+        "high": 0.7,
+        "n": 19,
+        "correct": 18,
+        "meanConfidence": 0.5842105263157894,
+        "accuracy": 0.9473684210526315
+      },
+      {
+        "low": 0.7,
+        "high": 0.8,
+        "n": 9,
+        "correct": 8,
+        "meanConfidence": 0.7000000000000001,
+        "accuracy": 0.8888888888888888
+      },
+      {
+        "low": 0.8,
+        "high": 0.9,
+        "n": 54,
+        "correct": 49,
+        "meanConfidence": 0.8314814814814819,
+        "accuracy": 0.9074074074074074
+      },
+      {
+        "low": 0.9,
+        "high": 0.95,
+        "n": 80,
+        "correct": 80,
+        "meanConfidence": 0.9032499999999999,
+        "accuracy": 1
+      },
+      {
+        "low": 0.95,
+        "high": 0.99,
+        "n": 44,
+        "correct": 44,
+        "meanConfidence": 0.9500000000000003,
+        "accuracy": 1
+      },
+      {
+        "low": 0.99,
+        "high": 1,
+        "n": 0,
+        "correct": 0,
+        "meanConfidence": null,
+        "accuracy": null
+      }
+    ],
+    "worstErrors": [
+      {
+        "critical": true,
+        "docId": "W018-2026-11-payslip-tilted",
+        "split": "test",
+        "style": "tilted",
+        "ink": "hand",
+        "field": "paymentDate",
+        "truth": "2026-12-01",
+        "reading": "2026-02-12",
+        "confidence": 0.85,
+        "reading2": "2026-02-12",
+        "readingsAgree": true
+      },
+      {
+        "critical": true,
+        "docId": "W018-2026-11-payslip-tilted",
+        "split": "test",
+        "style": "tilted",
+        "ink": "hand",
+        "field": "salaryPeriodStart",
+        "truth": "2026-11-01",
+        "reading": "2026-02-01",
+        "confidence": 0.85,
+        "reading2": "2026-02-01",
+        "readingsAgree": true
+      },
+      {
+        "critical": true,
+        "docId": "W018-2026-11-payslip-tilted",
+        "split": "test",
+        "style": "tilted",
+        "ink": "hand",
+        "field": "salaryPeriodEnd",
+        "truth": "2026-11-30",
+        "reading": "2026-02-28",
+        "confidence": 0.85,
+        "reading2": "2026-02-28",
+        "readingsAgree": true
+      },
+      {
+        "critical": true,
+        "docId": "W028-ipa-tilted",
+        "split": "calibration",
+        "style": "tilted",
+        "ink": "typed",
+        "field": "fixedMonthlyAllowances",
+        "truth": 240,
+        "reading": 130,
+        "confidence": 0.85,
+        "reading2": 240,
+        "readingsAgree": false
+      },
+      {
+        "critical": true,
+        "docId": "W035-2026-10-bank-blurred",
+        "split": "test",
+        "style": "blurred",
+        "ink": "typed",
+        "field": "creditAmount",
+        "truth": 660.64,
+        "reading": 660.54,
+        "confidence": 0.85,
+        "reading2": 660.54,
+        "readingsAgree": true
+      },
+      {
+        "critical": true,
+        "docId": "W018-2026-11-payslip-tilted",
+        "split": "test",
+        "style": "tilted",
+        "ink": "hand",
+        "field": "allowancesTotal",
+        "truth": 60,
+        "reading": 80.76,
+        "confidence": 0.8,
+        "reading2": 80.76,
+        "readingsAgree": true
+      },
+      {
+        "critical": true,
+        "docId": "W028-ipa-tilted",
+        "split": "calibration",
+        "style": "tilted",
+        "ink": "typed",
+        "field": "housingDeduction",
+        "truth": 0,
+        "reading": 240,
+        "confidence": 0.8,
+        "reading2": 170,
+        "readingsAgree": false
+      },
+      {
+        "critical": true,
+        "docId": "W015-2026-11-payslip-tilted",
+        "split": "test",
+        "style": "tilted",
+        "ink": "hand",
+        "field": "deductionsTotal",
+        "truth": 0,
+        "reading": 428.4,
+        "confidence": 0.7,
+        "reading2": 428.4,
+        "readingsAgree": true
+      },
+      {
+        "critical": true,
+        "docId": "W015-2026-11-payslip-tilted",
+        "split": "test",
+        "style": "tilted",
+        "ink": "hand",
+        "field": "overtimePay",
+        "truth": 428.4,
+        "reading": 61.54,
+        "confidence": 0.6,
+        "reading2": null,
+        "readingsAgree": false
+      },
+      {
+        "critical": true,
+        "docId": "W020-2026-10-payslip-tilted",
+        "split": "calibration",
+        "style": "tilted",
+        "ink": "hand",
+        "field": "allowancesTotal",
+        "truth": 0,
+        "reading": 138.48,
+        "confidence": 0.6,
+        "reading2": 138.48,
+        "readingsAgree": true
+      }
+    ],
+    "cost": {
+      "calls": 160,
+      "costUsd": 0.10073900000000009,
+      "inputTokens": 541600,
+      "outputTokens": 93158,
+      "modes": [
+        "api"
+      ]
+    },
+    "verdictFlips": {
+      "definition": "Worker-months whose case type is overtime_underpaid, payslip_hours_below_timecard or banned_deduction and where computeMonth on the true input says underpaid. For each test-split document of that worker (IPA) or worker-month (other types), the model's reading 1 replaces the true values of the fields computeMonth uses; everything else stays true. A null reading, or a value the gate does not accept, goes into lowConfidenceFields (verdict needs_check).",
+      "underpaidMonths": 17,
+      "trials": 7,
+      "trialsWithWrongUsedField": 0,
+      "falsePaidInFullNoGate": 0,
+      "falsePaidInFullByGate": {
+        "confidence": 0,
+        "agreement": 0,
+        "both": 0
+      },
+      "verdictChangedNoGate": 0,
+      "needsCheckByGate": {
+        "confidence": 1,
+        "agreement": 0,
+        "both": 1
+      },
+      "engineVerdictOnTruthByCaseType": {
+        "paid_correctly": {
+          "paid_in_full": 26,
+          "overpaid": 10,
+          "underpaid": 3
+        },
+        "overtime_underpaid": {
+          "underpaid": 6
+        },
+        "payslip_hours_below_timecard": {
+          "underpaid": 5
+        },
+        "banned_deduction": {
+          "underpaid": 6
+        },
+        "vague_deduction": {
+          "needs_check": 6
+        },
+        "no_payslip": {
+          "underpaid": 5
+        },
+        "late_payment": {
+          "paid_in_full": 4,
+          "underpaid": 2
+        }
+      },
+      "trialList": [
+        {
+          "docId": "W001-ipa-clean",
+          "workerId": "W001",
+          "month": "2026-11",
+          "caseType": "overtime_underpaid",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W014-ipa-clean",
+          "workerId": "W014",
+          "month": "2026-11",
+          "caseType": "overtime_underpaid",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W022-2026-10-payslip-lowlight",
+          "workerId": "W022",
+          "month": "2026-10",
+          "caseType": "overtime_underpaid",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W032-ipa-tilted",
+          "workerId": "W032",
+          "month": "2026-10",
+          "caseType": "banned_deduction",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W034-ipa-blurred",
+          "workerId": "W034",
+          "month": "2026-11",
+          "caseType": "payslip_hours_below_timecard",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "needs_check",
+            "agreement": "underpaid",
+            "both": "needs_check"
+          }
+        },
+        {
+          "docId": "W035-2026-11-bank-clean",
+          "workerId": "W035",
+          "month": "2026-11",
+          "caseType": "overtime_underpaid",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W035-2026-11-payslip-lowlight",
+          "workerId": "W035",
+          "month": "2026-11",
+          "caseType": "overtime_underpaid",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        }
+      ]
+    },
+    "verdictFlipsAll80": {
+      "definition": "Worker-months whose case type is overtime_underpaid, payslip_hours_below_timecard or banned_deduction and where computeMonth on the true input says underpaid. For each test-split document of that worker (IPA) or worker-month (other types), the model's reading 1 replaces the true values of the fields computeMonth uses; everything else stays true. A null reading, or a value the gate does not accept, goes into lowConfidenceFields (verdict needs_check).",
+      "underpaidMonths": 17,
+      "trials": 22,
+      "trialsWithWrongUsedField": 1,
+      "falsePaidInFullNoGate": 0,
+      "falsePaidInFullByGate": {
+        "confidence": 0,
+        "agreement": 0,
+        "both": 0
+      },
+      "verdictChangedNoGate": 1,
+      "needsCheckByGate": {
+        "confidence": 5,
+        "agreement": 1,
+        "both": 2
+      },
+      "engineVerdictOnTruthByCaseType": {
+        "paid_correctly": {
+          "paid_in_full": 26,
+          "overpaid": 10,
+          "underpaid": 3
+        },
+        "overtime_underpaid": {
+          "underpaid": 6
+        },
+        "payslip_hours_below_timecard": {
+          "underpaid": 5
+        },
+        "banned_deduction": {
+          "underpaid": 6
+        },
+        "vague_deduction": {
+          "needs_check": 6
+        },
+        "no_payslip": {
+          "underpaid": 5
+        },
+        "late_payment": {
+          "paid_in_full": 4,
+          "underpaid": 2
+        }
+      },
+      "trialList": [
+        {
+          "docId": "W001-2026-11-bank-handwriting",
+          "workerId": "W001",
+          "month": "2026-11",
+          "caseType": "overtime_underpaid",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W001-ipa-clean",
+          "workerId": "W001",
+          "month": "2026-11",
+          "caseType": "overtime_underpaid",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W004-2026-11-payslip-tilted",
+          "workerId": "W004",
+          "month": "2026-11",
+          "caseType": "banned_deduction",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W004-ipa-clean",
+          "workerId": "W004",
+          "month": "2026-09",
+          "caseType": "payslip_hours_below_timecard",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W004-ipa-clean",
+          "workerId": "W004",
+          "month": "2026-11",
+          "caseType": "banned_deduction",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W007-ipa-lowlight",
+          "workerId": "W007",
+          "month": "2026-11",
+          "caseType": "banned_deduction",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "needs_check",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W008-ipa-tilted",
+          "workerId": "W008",
+          "month": "2026-09",
+          "caseType": "banned_deduction",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "needs_check",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W013-ipa-lowlight",
+          "workerId": "W013",
+          "month": "2026-10",
+          "caseType": "payslip_hours_below_timecard",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W014-ipa-clean",
+          "workerId": "W014",
+          "month": "2026-11",
+          "caseType": "overtime_underpaid",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W019-2026-11-bank-blurred",
+          "workerId": "W019",
+          "month": "2026-11",
+          "caseType": "banned_deduction",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "needs_check",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W021-2026-10-bank-tilted",
+          "workerId": "W021",
+          "month": "2026-10",
+          "caseType": "overtime_underpaid",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W021-ipa-handwriting",
+          "workerId": "W021",
+          "month": "2026-10",
+          "caseType": "overtime_underpaid",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W022-2026-10-bank-clean",
+          "workerId": "W022",
+          "month": "2026-10",
+          "caseType": "overtime_underpaid",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W022-2026-10-payslip-lowlight",
+          "workerId": "W022",
+          "month": "2026-10",
+          "caseType": "overtime_underpaid",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W032-ipa-tilted",
+          "workerId": "W032",
+          "month": "2026-10",
+          "caseType": "banned_deduction",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W034-2026-11-bank-tilted",
+          "workerId": "W034",
+          "month": "2026-11",
+          "caseType": "payslip_hours_below_timecard",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W034-2026-11-payslip-handwriting",
+          "workerId": "W034",
+          "month": "2026-11",
+          "caseType": "payslip_hours_below_timecard",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W034-ipa-blurred",
+          "workerId": "W034",
+          "month": "2026-11",
+          "caseType": "payslip_hours_below_timecard",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "needs_check",
+            "agreement": "underpaid",
+            "both": "needs_check"
+          }
+        },
+        {
+          "docId": "W035-2026-11-bank-clean",
+          "workerId": "W035",
+          "month": "2026-11",
+          "caseType": "overtime_underpaid",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W035-2026-11-payslip-lowlight",
+          "workerId": "W035",
+          "month": "2026-11",
+          "caseType": "overtime_underpaid",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        },
+        {
+          "docId": "W037-ipa-blurred",
+          "workerId": "W037",
+          "month": "2026-10",
+          "caseType": "banned_deduction",
+          "wrongUsedFields": [
+            "basicMonthlySalary",
+            "housingDeduction",
+            "otherMonthlyDeductions"
+          ],
+          "verdictNoGate": "needs_check",
+          "verdictByGate": {
+            "confidence": "needs_check",
+            "agreement": "needs_check",
+            "both": "needs_check"
+          }
+        },
+        {
+          "docId": "W040-2026-10-timecard-lowlight",
+          "workerId": "W040",
+          "month": "2026-10",
+          "caseType": "payslip_hours_below_timecard",
+          "wrongUsedFields": [],
+          "verdictNoGate": "underpaid",
+          "verdictByGate": {
+            "confidence": "underpaid",
+            "agreement": "underpaid",
+            "both": "underpaid"
+          }
+        }
+      ]
+    }
+  }
+}

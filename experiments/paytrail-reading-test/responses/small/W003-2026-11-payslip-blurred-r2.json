@@ -1,0 +1,97 @@
+{
+  "docId": "W003-2026-11-payslip-blurred",
+  "docType": "payslip",
+  "modelKey": "small",
+  "model": "claude-haiku-5-5",
+  "reading": 2,
+  "fields": {
+    "employerName": {
+      "value": "PENWATCH SCAFFOLD PTE LTD",
+      "confidence": 0.8
+    },
+    "employeeName": {
+      "value": "PAING AUNG LAW",
+      "confidence": 0.7
+    },
+    "paymentDate": {
+      "value": "2026-12-07",
+      "confidence": 0.6
+    },
+    "salaryPeriodStart": {
+      "value": "2026-11-01",
+      "confidence": 0.7
+    },
+    "salaryPeriodEnd": {
+      "value": "2026-11-30",
+      "confidence": 0.7
+    },
+    "basicSalary": {
+      "value": 800,
+      "confidence": 0.6
+    },
+    "allowancesTotal": {
+      "value": 90,
+      "confidence": 0.5
+    },
+    "additionalPaymentsTotal": {
+      "value": 0,
+      "confidence": 0.5
+    },
+    "overtimeHours": {
+      "value": 22,
+      "confidence": 0.6
+    },
+    "overtimePay": {
+      "value": 138.6,
+      "confidence": 0.6
+    },
+    "deductionsTotal": {
+      "value": 200,
+      "confidence": 0.6
+    },
+    "netPay": {
+      "value": 828.6,
+      "confidence": 0.7
+    }
+  },
+  "lines": [
+    {
+      "label": "BASIC",
+      "amount": 800,
+      "side": "payment"
+    },
+    {
+      "label": "MEAL ALLOWANCE",
+      "amount": 20,
+      "side": "payment"
+    },
+    {
+      "label": "PHONE ALLOWANCE",
+      "amount": 70,
+      "side": "payment"
+    },
+    {
+      "label": "OT PAY",
+      "amount": 138.6,
+      "side": "payment"
+    },
+    {
+      "label": "LESS TRANSPORT",
+      "amount": 90,
+      "side": "deduction"
+    },
+    {
+      "label": "LESS MEALS",
+      "amount": 110,
+      "side": "deduction"
+    }
+  ],
+  "usage": {
+    "inputTokens": 4388,
+    "outputTokens": 527
+  },
+  "costUsd": 0.0007023,
+  "mode": "api",
+  "ms": 230135,
+  "time": "2026-12-08T04:45:14.004Z"
+}

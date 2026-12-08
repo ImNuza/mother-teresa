@@ -1,0 +1,49 @@
+{
+  "docId": "W032-ipa-tilted",
+  "docType": "ipa",
+  "modelKey": "small",
+  "model": "claude-haiku-5-5",
+  "reading": 2,
+  "fields": {
+    "workerName": {
+      "value": "XU LIANGYU",
+      "confidence": 0.95
+    },
+    "employerName": {
+      "value": "QUILLBROOK CONSTRUCTION PTE LTD",
+      "confidence": 0.95
+    },
+    "occupation": {
+      "value": "Construction worker",
+      "confidence": 0.95
+    },
+    "basicMonthlySalary": {
+      "value": 1100,
+      "confidence": 0.9
+    },
+    "fixedMonthlyAllowances": {
+      "value": 150,
+      "confidence": 0.85
+    },
+    "fixedMonthlySalary": {
+      "value": 1250,
+      "confidence": 0.85
+    },
+    "housingDeduction": {
+      "value": 0,
+      "confidence": 0.8
+    },
+    "otherMonthlyDeductions": {
+      "value": 0,
+      "confidence": 0.8
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 247
+  },
+  "costUsd": 0.0004754,
+  "mode": "api",
+  "ms": 274386,
+  "time": "2026-12-08T04:45:58.261Z"
+}

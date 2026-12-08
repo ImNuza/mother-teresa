@@ -1,0 +1,33 @@
+{
+  "docId": "W025-2026-10-bank-lowlight",
+  "docType": "bank",
+  "modelKey": "small",
+  "model": "claude-haiku-5-5",
+  "reading": 1,
+  "fields": {
+    "creditAmount": {
+      "value": 1241.49,
+      "confidence": 0.95
+    },
+    "creditDate": {
+      "value": "2026-11-02",
+      "confidence": 0.9
+    },
+    "payerName": {
+      "value": "BRINDLEMOOR BUILDERS PTE LTD.",
+      "confidence": 0.95
+    },
+    "accountLast4": {
+      "value": "5894",
+      "confidence": 0.9
+    }
+  },
+  "usage": {
+    "inputTokens": 2279,
+    "outputTokens": 125
+  },
+  "costUsd": 0.00029039999999999996,
+  "mode": "api",
+  "ms": 202017,
+  "time": "2026-12-08T04:44:45.883Z"
+}

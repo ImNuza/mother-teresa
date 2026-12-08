@@ -1,0 +1,49 @@
+{
+  "docId": "W004-ipa-clean",
+  "docType": "ipa",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 2,
+  "fields": {
+    "workerName": {
+      "value": "SUN SHAOLIN",
+      "confidence": 0.97
+    },
+    "employerName": {
+      "value": "ZENTRAVALE ENGINEERING PTE LTD",
+      "confidence": 0.97
+    },
+    "occupation": {
+      "value": "Pipe fitter",
+      "confidence": 0.97
+    },
+    "basicMonthlySalary": {
+      "value": 700,
+      "confidence": 0.97
+    },
+    "fixedMonthlyAllowances": {
+      "value": 150,
+      "confidence": 0.97
+    },
+    "fixedMonthlySalary": {
+      "value": 850,
+      "confidence": 0.97
+    },
+    "housingDeduction": {
+      "value": 0,
+      "confidence": 0.95
+    },
+    "otherMonthlyDeductions": {
+      "value": 0,
+      "confidence": 0.95
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 248
+  },
+  "costUsd": 0.009518,
+  "mode": "api",
+  "ms": 5961,
+  "time": "2026-12-08T04:40:55.426Z"
+}

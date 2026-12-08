@@ -1,0 +1,49 @@
+{
+  "docId": "W025-ipa-blurred",
+  "docType": "ipa",
+  "modelKey": "small",
+  "model": "claude-haiku-5-5",
+  "reading": 1,
+  "fields": {
+    "workerName": {
+      "value": "MONIR MOLLAKHAN",
+      "confidence": 0.8
+    },
+    "employerName": {
+      "value": "BRINDLEMOOR BUILDERS PTE LTD",
+      "confidence": 0.75
+    },
+    "occupation": {
+      "value": "Steel rebar worker",
+      "confidence": 0.7
+    },
+    "basicMonthlySalary": {
+      "value": 900,
+      "confidence": 0.7
+    },
+    "fixedMonthlyAllowances": {
+      "value": 130,
+      "confidence": 0.6
+    },
+    "fixedMonthlySalary": {
+      "value": 1030,
+      "confidence": 0.6
+    },
+    "housingDeduction": {
+      "value": 0,
+      "confidence": 0.5
+    },
+    "otherMonthlyDeductions": {
+      "value": 90,
+      "confidence": 0.6
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 253
+  },
+  "costUsd": 0.00047840000000000003,
+  "mode": "api",
+  "ms": 204119,
+  "time": "2026-12-08T04:44:47.984Z"
+}

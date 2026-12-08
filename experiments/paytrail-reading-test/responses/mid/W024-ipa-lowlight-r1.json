@@ -1,0 +1,49 @@
+{
+  "docId": "W024-ipa-lowlight",
+  "docType": "ipa",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 1,
+  "fields": {
+    "workerName": {
+      "value": "XU DEXIN",
+      "confidence": 0.95
+    },
+    "employerName": {
+      "value": "ZENTRAVALE ENGINEERING PTE LTD",
+      "confidence": 0.95
+    },
+    "occupation": {
+      "value": "Formwork carpenter",
+      "confidence": 0.93
+    },
+    "basicMonthlySalary": {
+      "value": 1100,
+      "confidence": 0.9
+    },
+    "fixedMonthlyAllowances": {
+      "value": 0,
+      "confidence": 0.85
+    },
+    "fixedMonthlySalary": {
+      "value": 1100,
+      "confidence": 0.9
+    },
+    "housingDeduction": {
+      "value": null,
+      "confidence": 0.3
+    },
+    "otherMonthlyDeductions": {
+      "value": 60,
+      "confidence": 0.9
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 246
+  },
+  "costUsd": 0.009498,
+  "mode": "api",
+  "ms": 48042,
+  "time": "2026-12-08T04:42:11.893Z"
+}

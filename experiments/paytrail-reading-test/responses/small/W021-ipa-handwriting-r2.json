@@ -1,0 +1,49 @@
+{
+  "docId": "W021-ipa-handwriting",
+  "docType": "ipa",
+  "modelKey": "small",
+  "model": "claude-haiku-5-5",
+  "reading": 2,
+  "fields": {
+    "workerName": {
+      "value": "NURUL PATWARIM",
+      "confidence": 0.95
+    },
+    "employerName": {
+      "value": "ZENTRAVALE ENGINEERING PTE LTD",
+      "confidence": 0.95
+    },
+    "occupation": {
+      "value": "Formwork carpenter",
+      "confidence": 0.95
+    },
+    "basicMonthlySalary": {
+      "value": 1100,
+      "confidence": 0.95
+    },
+    "fixedMonthlyAllowances": {
+      "value": 40,
+      "confidence": 0.95
+    },
+    "fixedMonthlySalary": {
+      "value": 1140,
+      "confidence": 0.95
+    },
+    "housingDeduction": {
+      "value": 200,
+      "confidence": 0.95
+    },
+    "otherMonthlyDeductions": {
+      "value": 90,
+      "confidence": 0.9
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 251
+  },
+  "costUsd": 0.00047740000000000006,
+  "mode": "api",
+  "ms": 259684,
+  "time": "2026-12-08T04:45:43.558Z"
+}

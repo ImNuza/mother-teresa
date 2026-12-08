@@ -1,0 +1,33 @@
+{
+  "docId": "W038-2026-11-bank-blurred",
+  "docType": "bank",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 2,
+  "fields": {
+    "creditAmount": {
+      "value": 588.72,
+      "confidence": 0.8
+    },
+    "creditDate": {
+      "value": "2026-12-01",
+      "confidence": 0.9
+    },
+    "payerName": {
+      "value": "TORVANNE STEEL WORKS PTE. LTD.",
+      "confidence": 0.8
+    },
+    "accountLast4": {
+      "value": "1347",
+      "confidence": 0.85
+    }
+  },
+  "usage": {
+    "inputTokens": 2279,
+    "outputTokens": 123
+  },
+  "costUsd": 0.005788,
+  "mode": "api",
+  "ms": 158136,
+  "time": "2026-12-08T04:44:01.997Z"
+}

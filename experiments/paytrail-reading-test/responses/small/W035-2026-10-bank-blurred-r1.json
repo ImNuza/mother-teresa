@@ -1,0 +1,33 @@
+{
+  "docId": "W035-2026-10-bank-blurred",
+  "docType": "bank",
+  "modelKey": "small",
+  "model": "claude-haiku-5-5",
+  "reading": 1,
+  "fields": {
+    "creditAmount": {
+      "value": 660.54,
+      "confidence": 0.85
+    },
+    "creditDate": {
+      "value": "2026-11-21",
+      "confidence": 0.8
+    },
+    "payerName": {
+      "value": "BRINDLEMOOR BUILDERS",
+      "confidence": 0.85
+    },
+    "accountLast4": {
+      "value": "8773",
+      "confidence": 0.85
+    }
+  },
+  "usage": {
+    "inputTokens": 2279,
+    "outputTokens": 117
+  },
+  "costUsd": 0.00028639999999999997,
+  "mode": "api",
+  "ms": 215975,
+  "time": "2026-12-08T04:44:59.842Z"
+}

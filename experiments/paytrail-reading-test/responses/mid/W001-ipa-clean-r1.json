@@ -1,0 +1,49 @@
+{
+  "docId": "W001-ipa-clean",
+  "docType": "ipa",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 1,
+  "fields": {
+    "workerName": {
+      "value": "KAMAL MOLLAKHAN",
+      "confidence": 0.97
+    },
+    "employerName": {
+      "value": "OAKMERE PROCESS ENGINEERING PTE LTD",
+      "confidence": 0.97
+    },
+    "occupation": {
+      "value": "General worker",
+      "confidence": 0.97
+    },
+    "basicMonthlySalary": {
+      "value": 770,
+      "confidence": 0.97
+    },
+    "fixedMonthlyAllowances": {
+      "value": 200,
+      "confidence": 0.97
+    },
+    "fixedMonthlySalary": {
+      "value": 970,
+      "confidence": 0.97
+    },
+    "housingDeduction": {
+      "value": 80,
+      "confidence": 0.97
+    },
+    "otherMonthlyDeductions": {
+      "value": 120,
+      "confidence": 0.97
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 250
+  },
+  "costUsd": 0.009538,
+  "mode": "api",
+  "ms": 3160,
+  "time": "2026-12-08T04:41:27.005Z"
+}

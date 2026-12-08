@@ -1,0 +1,49 @@
+{
+  "docId": "W013-ipa-lowlight",
+  "docType": "ipa",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 2,
+  "fields": {
+    "workerName": {
+      "value": "ABDUL BHUIYANDI",
+      "confidence": 0.95
+    },
+    "employerName": {
+      "value": "TORVANNE STEEL WORKS PTE LTD",
+      "confidence": 0.96
+    },
+    "occupation": {
+      "value": "Welder",
+      "confidence": 0.97
+    },
+    "basicMonthlySalary": {
+      "value": 800,
+      "confidence": 0.97
+    },
+    "fixedMonthlyAllowances": {
+      "value": 110,
+      "confidence": 0.96
+    },
+    "fixedMonthlySalary": {
+      "value": 910,
+      "confidence": 0.97
+    },
+    "housingDeduction": {
+      "value": 0,
+      "confidence": 0.95
+    },
+    "otherMonthlyDeductions": {
+      "value": 150,
+      "confidence": 0.96
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 245
+  },
+  "costUsd": 0.009488,
+  "mode": "api",
+  "ms": 105466,
+  "time": "2026-12-08T04:43:09.323Z"
+}

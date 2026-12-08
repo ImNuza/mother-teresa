@@ -1,0 +1,92 @@
+{
+  "docId": "W020-2026-10-payslip-tilted",
+  "docType": "payslip",
+  "modelKey": "small",
+  "model": "claude-haiku-5-5",
+  "reading": 2,
+  "fields": {
+    "employerName": {
+      "value": "CORBELLINE M&E SERVICES PTE LTD",
+      "confidence": 0.95
+    },
+    "employeeName": {
+      "value": "Huang Zhenbo",
+      "confidence": 0.9
+    },
+    "paymentDate": {
+      "value": "2026-11-06",
+      "confidence": 0.85
+    },
+    "salaryPeriodStart": {
+      "value": "2026-10-01",
+      "confidence": 0.9
+    },
+    "salaryPeriodEnd": {
+      "value": "2026-10-31",
+      "confidence": 0.9
+    },
+    "basicSalary": {
+      "value": 900,
+      "confidence": 0.9
+    },
+    "allowancesTotal": {
+      "value": 138.48,
+      "confidence": 0.6
+    },
+    "additionalPaymentsTotal": {
+      "value": 138.48,
+      "confidence": 0.5
+    },
+    "overtimeHours": {
+      "value": 28,
+      "confidence": 0.85
+    },
+    "overtimePay": {
+      "value": 198.24,
+      "confidence": 0.85
+    },
+    "deductionsTotal": {
+      "value": 213.33,
+      "confidence": 0.9
+    },
+    "netPay": {
+      "value": 1023.39,
+      "confidence": 0.95
+    }
+  },
+  "lines": [
+    {
+      "label": "Basic",
+      "amount": 900,
+      "side": "payment"
+    },
+    {
+      "label": "Sunday work",
+      "amount": 138.48,
+      "side": "payment"
+    },
+    {
+      "label": "Other additional payments",
+      "amount": 0,
+      "side": "payment"
+    },
+    {
+      "label": "Housing",
+      "amount": 180,
+      "side": "deduction"
+    },
+    {
+      "label": "No-pay leave (1 day)",
+      "amount": 33.33,
+      "side": "deduction"
+    }
+  ],
+  "usage": {
+    "inputTokens": 4388,
+    "outputTokens": 485
+  },
+  "costUsd": 0.0006812999999999999,
+  "mode": "api",
+  "ms": 256013,
+  "time": "2026-12-08T04:45:39.885Z"
+}

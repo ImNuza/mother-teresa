@@ -1,0 +1,721 @@
+{
+  "headline": {
+    "text": "On 40 synthetic test documents, claude-sonnet-5-5 read 206 of 210 critical fields correctly (98.1%, 95% CI 95.2 to 99.3%). With the agreement gate, 1 of 40 test documents still had a wrong critical value accepted (1 before the gate), and 1% of critical fields went to a person.",
+    "criticalAccuracy": 0.981,
+    "ciLow": 0.952,
+    "ciHigh": 0.993,
+    "n": 210,
+    "docs": 40,
+    "split": "test",
+    "model": "claude-sonnet-5-5"
+  },
+  "byStyle": [
+    {
+      "style": "clean",
+      "accuracy": 1,
+      "ciLow": 0.916,
+      "ciHigh": 1,
+      "n": 42,
+      "docs": 8,
+      "wrong": 0,
+      "notRead": 0
+    },
+    {
+      "style": "handwriting",
+      "accuracy": 1,
+      "ciLow": 0.916,
+      "ciHigh": 1,
+      "n": 42,
+      "docs": 8,
+      "wrong": 0,
+      "notRead": 0
+    },
+    {
+      "style": "tilted",
+      "accuracy": 0.952,
+      "ciLow": 0.842,
+      "ciHigh": 0.987,
+      "n": 42,
+      "docs": 8,
+      "wrong": 2,
+      "notRead": 0
+    },
+    {
+      "style": "blurred",
+      "accuracy": 0.976,
+      "ciLow": 0.877,
+      "ciHigh": 0.996,
+      "n": 42,
+      "docs": 8,
+      "wrong": 0,
+      "notRead": 1
+    },
+    {
+      "style": "lowlight",
+      "accuracy": 0.976,
+      "ciLow": 0.877,
+      "ciHigh": 0.996,
+      "n": 42,
+      "docs": 8,
+      "wrong": 0,
+      "notRead": 1
+    }
+  ],
+  "byType": [
+    {
+      "docType": "ipa",
+      "accuracy": 0.96,
+      "ciLow": 0.865,
+      "ciHigh": 0.989,
+      "n": 50,
+      "docs": 10,
+      "wrong": 0,
+      "notRead": 2
+    },
+    {
+      "docType": "payslip",
+      "accuracy": 0.98,
+      "ciLow": 0.93,
+      "ciHigh": 0.994,
+      "n": 100,
+      "docs": 10,
+      "wrong": 2,
+      "notRead": 0
+    },
+    {
+      "docType": "timecard",
+      "accuracy": 1,
+      "ciLow": 0.912,
+      "ciHigh": 1,
+      "n": 40,
+      "docs": 10,
+      "wrong": 0,
+      "notRead": 0
+    },
+    {
+      "docType": "bank",
+      "accuracy": 1,
+      "ciLow": 0.839,
+      "ciHigh": 1,
+      "n": 20,
+      "docs": 10,
+      "wrong": 0,
+      "notRead": 0
+    }
+  ],
+  "byInk": [
+    {
+      "ink": "typed",
+      "accuracy": 0.984,
+      "ciLow": 0.945,
+      "ciHigh": 0.996,
+      "n": 128,
+      "docs": 25,
+      "wrong": 0,
+      "notRead": 2
+    },
+    {
+      "ink": "hand",
+      "accuracy": 0.976,
+      "ciLow": 0.915,
+      "ciHigh": 0.993,
+      "n": 82,
+      "docs": 15,
+      "wrong": 2,
+      "notRead": 0
+    }
+  ],
+  "fieldAccuracy": {
+    "split": "test",
+    "all": {
+      "accuracy": 0.979,
+      "ciLow": 0.956,
+      "ciHigh": 0.99,
+      "n": 290,
+      "wrong": 4,
+      "notRead": 2
+    },
+    "critical": {
+      "accuracy": 0.981,
+      "ciLow": 0.952,
+      "ciHigh": 0.993,
+      "n": 210,
+      "wrong": 2,
+      "notRead": 2
+    },
+    "text": {
+      "accuracy": 0.975,
+      "ciLow": 0.913,
+      "ciHigh": 0.993,
+      "n": 80,
+      "wrong": 2,
+      "notRead": 0
+    }
+  },
+  "gate": {
+    "method": "agreement",
+    "threshold": 0,
+    "acceptedShare": 0.99,
+    "acceptedAccuracy": 0.99,
+    "sentToPersonShare": 0.01,
+    "dangerousBefore": 1,
+    "dangerousAfter": 1,
+    "n": 210,
+    "docs": 40,
+    "acceptedWrongFields": 2,
+    "reachedTargetOnCalibration": true,
+    "calibration": {
+      "acceptedShare": 0.99,
+      "acceptedAccuracy": 1,
+      "dangerousBefore": 0,
+      "dangerousAfter": 0,
+      "n": 210
+    },
+    "why": "Fewest documents with a wrong critical value accepted on the calibration split (confidence 0, agreement 0); a tie goes to the larger accepted share.",
+    "noGate": {
+      "dangerous": 1,
+      "docs": 40
+    },
+    "compared": [
+      {
+        "method": "confidence",
+        "threshold": 0.51,
+        "acceptedShare": 0.99,
+        "acceptedAccuracy": 0.99,
+        "sentToPersonShare": 0.01,
+        "dangerousBefore": 1,
+        "dangerousAfter": 1,
+        "n": 210,
+        "docs": 40,
+        "acceptedWrongFields": 2,
+        "reachedTargetOnCalibration": true,
+        "calibration": {
+          "acceptedShare": 0.976,
+          "acceptedAccuracy": 1,
+          "dangerousBefore": 0,
+          "dangerousAfter": 0,
+          "n": 210
+        }
+      },
+      {
+        "method": "agreement",
+        "threshold": 0,
+        "acceptedShare": 0.99,
+        "acceptedAccuracy": 0.99,
+        "sentToPersonShare": 0.01,
+        "dangerousBefore": 1,
+        "dangerousAfter": 1,
+        "n": 210,
+        "docs": 40,
+        "acceptedWrongFields": 2,
+        "reachedTargetOnCalibration": true,
+        "calibration": {
+          "acceptedShare": 0.99,
+          "acceptedAccuracy": 1,
+          "dangerousBefore": 0,
+          "dangerousAfter": 0,
+          "n": 210
+        }
+      },
+      {
+        "method": "both",
+        "threshold": 0.51,
+        "acceptedShare": 0.99,
+        "acceptedAccuracy": 0.99,
+        "sentToPersonShare": 0.01,
+        "dangerousBefore": 1,
+        "dangerousAfter": 1,
+        "n": 210,
+        "docs": 40,
+        "acceptedWrongFields": 2,
+        "reachedTargetOnCalibration": true,
+        "calibration": {
+          "acceptedShare": 0.976,
+          "acceptedAccuracy": 1,
+          "dangerousBefore": 0,
+          "dangerousAfter": 0,
+          "n": 210
+        }
+      }
+    ],
+    "confidenceSweep": [
+      {
+        "threshold": 0.5,
+        "calibration": {
+          "acceptedShare": 0.981,
+          "acceptedAccuracy": 1,
+          "dangerousAfter": 0
+        },
+        "test": {
+          "acceptedShare": 0.99,
+          "acceptedAccuracy": 0.99,
+          "dangerousAfter": 1,
+          "n": 210
+        }
+      },
+      {
+        "threshold": 0.7,
+        "calibration": {
+          "acceptedShare": 0.943,
+          "acceptedAccuracy": 1,
+          "dangerousAfter": 0
+        },
+        "test": {
+          "acceptedShare": 0.938,
+          "acceptedAccuracy": 0.99,
+          "dangerousAfter": 1,
+          "n": 210
+        }
+      },
+      {
+        "threshold": 0.8,
+        "calibration": {
+          "acceptedShare": 0.871,
+          "acceptedAccuracy": 1,
+          "dangerousAfter": 0
+        },
+        "test": {
+          "acceptedShare": 0.867,
+          "acceptedAccuracy": 0.989,
+          "dangerousAfter": 1,
+          "n": 210
+        }
+      },
+      {
+        "threshold": 0.85,
+        "calibration": {
+          "acceptedShare": 0.838,
+          "acceptedAccuracy": 1,
+          "dangerousAfter": 0
+        },
+        "test": {
+          "acceptedShare": 0.838,
+          "acceptedAccuracy": 0.989,
+          "dangerousAfter": 1,
+          "n": 210
+        }
+      },
+      {
+        "threshold": 0.9,
+        "calibration": {
+          "acceptedShare": 0.776,
+          "acceptedAccuracy": 1,
+          "dangerousAfter": 0
+        },
+        "test": {
+          "acceptedShare": 0.738,
+          "acceptedAccuracy": 0.994,
+          "dangerousAfter": 1,
+          "n": 210
+        }
+      },
+      {
+        "threshold": 0.95,
+        "calibration": {
+          "acceptedShare": 0.429,
+          "acceptedAccuracy": 1,
+          "dangerousAfter": 0
+        },
+        "test": {
+          "acceptedShare": 0.39,
+          "acceptedAccuracy": 1,
+          "dangerousAfter": 0,
+          "n": 210
+        }
+      },
+      {
+        "threshold": 0.97,
+        "calibration": {
+          "acceptedShare": 0.124,
+          "acceptedAccuracy": 1,
+          "dangerousAfter": 0
+        },
+        "test": {
+          "acceptedShare": 0.076,
+          "acceptedAccuracy": 1,
+          "dangerousAfter": 0,
+          "n": 210
+        }
+      },
+      {
+        "threshold": 0.99,
+        "calibration": {
+          "acceptedShare": 0,
+          "acceptedAccuracy": null,
+          "dangerousAfter": 0
+        },
+        "test": {
+          "acceptedShare": 0,
+          "acceptedAccuracy": null,
+          "dangerousAfter": 0,
+          "n": 210
+        }
+      },
+      {
+        "threshold": 1,
+        "calibration": {
+          "acceptedShare": 0,
+          "acceptedAccuracy": null,
+          "dangerousAfter": 0
+        },
+        "test": {
+          "acceptedShare": 0,
+          "acceptedAccuracy": null,
+          "dangerousAfter": 0,
+          "n": 210
+        }
+      }
+    ]
+  },
+  "safety": {
+    "documentLevelDefinition": "A document is dangerous when at least one critical field has a wrong (non-null) value that would be used. Before the gate every non-null value is used. After the gate only accepted values are used. A null value is never used: it goes to a person.",
+    "verdictFlips": {
+      "definition": "Worker-months whose case type is overtime_underpaid, payslip_hours_below_timecard or banned_deduction and where computeMonth on the true input says underpaid. For each test-split document of that worker (IPA) or worker-month (other types), the model's reading 1 replaces the true values of the fields computeMonth uses; everything else stays true. A null reading, or a value the gate does not accept, goes into lowConfidenceFields (verdict needs_check).",
+      "underpaidMonths": 17,
+      "trials": 7,
+      "trialsWithWrongUsedField": 0,
+      "falsePaidInFullNoGate": 0,
+      "falsePaidInFullByGate": {
+        "confidence": 0,
+        "agreement": 0,
+        "both": 0
+      },
+      "verdictChangedNoGate": 1,
+      "needsCheckByGate": {
+        "confidence": 1,
+        "agreement": 1,
+        "both": 1
+      },
+      "engineVerdictOnTruthByCaseType": {
+        "paid_correctly": {
+          "paid_in_full": 26,
+          "overpaid": 10,
+          "underpaid": 3
+        },
+        "overtime_underpaid": {
+          "underpaid": 6
+        },
+        "payslip_hours_below_timecard": {
+          "underpaid": 5
+        },
+        "banned_deduction": {
+          "underpaid": 6
+        },
+        "vague_deduction": {
+          "needs_check": 6
+        },
+        "no_payslip": {
+          "underpaid": 5
+        },
+        "late_payment": {
+          "paid_in_full": 4,
+          "underpaid": 2
+        }
+      }
+    },
+    "verdictFlipsOtherRuns": {
+      "mid-all80-docs": {
+        "underpaidMonths": 17,
+        "trials": 22,
+        "trialsWithWrongUsedField": 0,
+        "falsePaidInFullNoGate": 0,
+        "falsePaidInFullByGate": {
+          "confidence": 0,
+          "agreement": 0,
+          "both": 0
+        },
+        "verdictChangedNoGate": 2,
+        "needsCheckByGate": {
+          "confidence": 2,
+          "agreement": 2,
+          "both": 2
+        }
+      },
+      "small-all80-docs": {
+        "underpaidMonths": 17,
+        "trials": 22,
+        "trialsWithWrongUsedField": 1,
+        "falsePaidInFullNoGate": 0,
+        "falsePaidInFullByGate": {
+          "confidence": 0,
+          "agreement": 0,
+          "both": 0
+        },
+        "verdictChangedNoGate": 1,
+        "needsCheckByGate": {
+          "confidence": 5,
+          "agreement": 1,
+          "both": 2
+        }
+      },
+      "small-test-docs": {
+        "underpaidMonths": 17,
+        "trials": 7,
+        "trialsWithWrongUsedField": 0,
+        "falsePaidInFullNoGate": 0,
+        "falsePaidInFullByGate": {
+          "confidence": 0,
+          "agreement": 0,
+          "both": 0
+        },
+        "verdictChangedNoGate": 0,
+        "needsCheckByGate": {
+          "confidence": 1,
+          "agreement": 0,
+          "both": 1
+        }
+      }
+    }
+  },
+  "reliability": {
+    "note": "Model confidence (reading 1) against actual accuracy, critical fields, all 80 documents of the mid model.",
+    "bins": [
+      {
+        "low": 0,
+        "high": 0.5,
+        "n": 6,
+        "correct": 3,
+        "meanConfidence": 0.283,
+        "accuracy": 0.5
+      },
+      {
+        "low": 0.5,
+        "high": 0.7,
+        "n": 19,
+        "correct": 19,
+        "meanConfidence": 0.6,
+        "accuracy": 1
+      },
+      {
+        "low": 0.7,
+        "high": 0.8,
+        "n": 30,
+        "correct": 30,
+        "meanConfidence": 0.72,
+        "accuracy": 1
+      },
+      {
+        "low": 0.8,
+        "high": 0.9,
+        "n": 47,
+        "correct": 46,
+        "meanConfidence": 0.839,
+        "accuracy": 0.979
+      },
+      {
+        "low": 0.9,
+        "high": 0.95,
+        "n": 146,
+        "correct": 145,
+        "meanConfidence": 0.918,
+        "accuracy": 0.993
+      },
+      {
+        "low": 0.95,
+        "high": 0.99,
+        "n": 172,
+        "correct": 172,
+        "meanConfidence": 0.956,
+        "accuracy": 1
+      },
+      {
+        "low": 0.99,
+        "high": 1,
+        "n": 0,
+        "correct": 0,
+        "meanConfidence": null,
+        "accuracy": null
+      }
+    ]
+  },
+  "worstErrors": [
+    {
+      "model": "claude-sonnet-5-5",
+      "critical": true,
+      "docId": "W018-2026-11-payslip-tilted",
+      "split": "test",
+      "style": "tilted",
+      "ink": "hand",
+      "field": "additionalPaymentsTotal",
+      "truth": 80.76,
+      "reading": 60,
+      "confidence": 0.9,
+      "reading2": 60,
+      "readingsAgree": true
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "critical": true,
+      "docId": "W018-2026-11-payslip-tilted",
+      "split": "test",
+      "style": "tilted",
+      "ink": "hand",
+      "field": "allowancesTotal",
+      "truth": 60,
+      "reading": 80.76,
+      "confidence": 0.88,
+      "reading2": 80.76,
+      "readingsAgree": true
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "critical": false,
+      "docId": "W033-2026-10-bank-tilted",
+      "split": "test",
+      "style": "tilted",
+      "ink": "typed",
+      "field": "payerName",
+      "truth": "OAKMERE PROCESS ENGINEERING PTE LTD",
+      "reading": "OAKMERE PROCESS ENGINEERING PTE LTD.",
+      "confidence": 0.93,
+      "reading2": "OAKMERE PROCESS ENGINEERING PTE LTD.",
+      "readingsAgree": true
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "critical": false,
+      "docId": "W034-2026-11-bank-tilted",
+      "split": "calibration",
+      "style": "tilted",
+      "ink": "typed",
+      "field": "payerName",
+      "truth": "QUILLBROOK CONSTRUCTION PTE LTD",
+      "reading": "QUILLBROOK CONSTRUCTION PTE LTD.",
+      "confidence": 0.92,
+      "reading2": "QUILLBROOK CONSTRUCTION PTE LTD.",
+      "readingsAgree": true
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "critical": false,
+      "docId": "W031-2026-11-timecard-blurred",
+      "split": "test",
+      "style": "blurred",
+      "ink": "hand",
+      "field": "workerName",
+      "truth": "Aung Zaw Hein",
+      "reading": "Aung Zaw Htein",
+      "confidence": 0.6,
+      "reading2": "Aung Zaw Hein",
+      "readingsAgree": false
+    },
+    {
+      "model": "claude-haiku-5-5",
+      "critical": true,
+      "docId": "W018-2026-11-payslip-tilted",
+      "split": "test",
+      "style": "tilted",
+      "ink": "hand",
+      "field": "paymentDate",
+      "truth": "2026-12-01",
+      "reading": "2026-02-12",
+      "confidence": 0.85,
+      "reading2": "2026-02-12",
+      "readingsAgree": true
+    },
+    {
+      "model": "claude-haiku-5-5",
+      "critical": true,
+      "docId": "W018-2026-11-payslip-tilted",
+      "split": "test",
+      "style": "tilted",
+      "ink": "hand",
+      "field": "salaryPeriodStart",
+      "truth": "2026-11-01",
+      "reading": "2026-02-01",
+      "confidence": 0.85,
+      "reading2": "2026-02-01",
+      "readingsAgree": true
+    },
+    {
+      "model": "claude-haiku-5-5",
+      "critical": true,
+      "docId": "W018-2026-11-payslip-tilted",
+      "split": "test",
+      "style": "tilted",
+      "ink": "hand",
+      "field": "salaryPeriodEnd",
+      "truth": "2026-11-30",
+      "reading": "2026-02-28",
+      "confidence": 0.85,
+      "reading2": "2026-02-28",
+      "readingsAgree": true
+    },
+    {
+      "model": "claude-haiku-5-5",
+      "critical": true,
+      "docId": "W028-ipa-tilted",
+      "split": "calibration",
+      "style": "tilted",
+      "ink": "typed",
+      "field": "fixedMonthlyAllowances",
+      "truth": 240,
+      "reading": 130,
+      "confidence": 0.85,
+      "reading2": 240,
+      "readingsAgree": false
+    },
+    {
+      "model": "claude-haiku-5-5",
+      "critical": true,
+      "docId": "W035-2026-10-bank-blurred",
+      "split": "test",
+      "style": "blurred",
+      "ink": "typed",
+      "field": "creditAmount",
+      "truth": 660.64,
+      "reading": 660.54,
+      "confidence": 0.85,
+      "reading2": 660.54,
+      "readingsAgree": true
+    }
+  ],
+  "worstErrorsNote": "All 80 documents, reading 1. Mid model errors first (critical fields first, then text), sorted by the model's own confidence; then small model critical errors.",
+  "models": {
+    "mid": {
+      "id": "claude-sonnet-5-5",
+      "calls": 160,
+      "costUsd": 2.009,
+      "criticalAccuracyTest": 0.981,
+      "criticalCiTest": [
+        0.952,
+        0.993
+      ],
+      "criticalAccuracyAll80": 0.988,
+      "nCriticalTest": 210,
+      "readingsPerDoc": 2
+    },
+    "small": {
+      "id": "claude-haiku-5-5",
+      "calls": 160,
+      "costUsd": 0.101,
+      "criticalAccuracyTest": 0.952,
+      "criticalCiTest": [
+        0.915,
+        0.974
+      ],
+      "criticalAccuracyAll80": 0.957,
+      "nCriticalTest": 210,
+      "readingsPerDoc": 2
+    }
+  },
+  "calls": 320,
+  "costUsd": 2.11,
+  "mode": "api",
+  "date": "2026-12-08",
+  "limits": [
+    "The documents are synthetic: rendered in a browser, then given photo effects. No real paper, folds, stains, glare or real phone cameras.",
+    "Handwriting is a system handwriting font (Bradley Hand, Noteworthy, Marker Felt), which is far easier than real handwriting. The numbers are an upper limit for real documents.",
+    "Small sample: 40 test documents, 8 for each style, so the by-style intervals are wide.",
+    "One model family (Anthropic). Two models, one prompt (the app's readDocument), no prompt tuning.",
+    "Published reference for contrast (source A10 in the PayTrail attack note): the best general model read 79% to 81% of fields on real handwritten records, and 95% to 97% after fine-tuning.",
+    "The second reading uses the same prompt at the default temperature, so the two readings are not fully independent; agreement can hide a shared mistake.",
+    "The verdict-flip step substitutes one document at a time and takes the line classification as perfect.",
+    "The calibration split had no wrong critical value for the mid model, so the threshold rule had little to learn from. Thresholds must be above 0.5 (the reader's prompt calls 0.5 or less unclear); without that floor the rule picks t = 0."
+  ],
+  "chartPath": "experiments/paytrail-reading-test/results/chart-accuracy-by-style.png",
+  "charts": [
+    "experiments/paytrail-reading-test/results/chart-accuracy-by-style.png",
+    "experiments/paytrail-reading-test/results/chart-gate.png"
+  ]
+}

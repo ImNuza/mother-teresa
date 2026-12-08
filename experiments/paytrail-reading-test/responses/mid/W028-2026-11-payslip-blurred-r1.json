@@ -1,0 +1,102 @@
+{
+  "docId": "W028-2026-11-payslip-blurred",
+  "docType": "payslip",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 1,
+  "fields": {
+    "employerName": {
+      "value": "Brindlemoor Builders Pte Ltd",
+      "confidence": 0.9
+    },
+    "employeeName": {
+      "value": "Liu Jianhua",
+      "confidence": 0.85
+    },
+    "paymentDate": {
+      "value": "2026-12-04",
+      "confidence": 0.85
+    },
+    "salaryPeriodStart": {
+      "value": "2026-11-01",
+      "confidence": 0.88
+    },
+    "salaryPeriodEnd": {
+      "value": "2026-11-30",
+      "confidence": 0.88
+    },
+    "basicSalary": {
+      "value": 1100,
+      "confidence": 0.9
+    },
+    "allowancesTotal": {
+      "value": 240,
+      "confidence": 0.88
+    },
+    "additionalPaymentsTotal": {
+      "value": 0,
+      "confidence": 0.85
+    },
+    "overtimeHours": {
+      "value": 48,
+      "confidence": 0.85
+    },
+    "overtimePay": {
+      "value": 415.2,
+      "confidence": 0.85
+    },
+    "deductionsTotal": {
+      "value": 214,
+      "confidence": 0.85
+    },
+    "netPay": {
+      "value": 1541.2,
+      "confidence": 0.9
+    }
+  },
+  "lines": [
+    {
+      "label": "Basic salary",
+      "amount": 1100,
+      "side": "payment"
+    },
+    {
+      "label": "Site allowance",
+      "amount": 130,
+      "side": "payment"
+    },
+    {
+      "label": "Attendance allowance",
+      "amount": 110,
+      "side": "payment"
+    },
+    {
+      "label": "Overtime (01-11-2026 to 30-11-2026)",
+      "amount": 415.2,
+      "side": "payment"
+    },
+    {
+      "label": "Meals",
+      "amount": 90,
+      "side": "deduction"
+    },
+    {
+      "label": "Transport",
+      "amount": 80,
+      "side": "deduction"
+    },
+    {
+      "label": "No-pay leave (1 day)",
+      "amount": 44,
+      "side": "deduction"
+    }
+  ],
+  "usage": {
+    "inputTokens": 4388,
+    "outputTokens": 552
+  },
+  "costUsd": 0.014296,
+  "mode": "api",
+  "ms": 55927,
+  "time": "2026-12-08T04:42:19.779Z"
+}

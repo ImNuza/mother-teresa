@@ -1,0 +1,33 @@
+{
+  "docId": "W009-2026-11-bank-clean",
+  "docType": "bank",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 1,
+  "fields": {
+    "creditAmount": {
+      "value": 1106.84,
+      "confidence": 0.98
+    },
+    "creditDate": {
+      "value": "2026-12-04",
+      "confidence": 0.97
+    },
+    "payerName": {
+      "value": "ZENTRAVALE ENGINEERING PTE. LTD.",
+      "confidence": 0.95
+    },
+    "accountLast4": {
+      "value": "7083",
+      "confidence": 0.98
+    }
+  },
+  "usage": {
+    "inputTokens": 2279,
+    "outputTokens": 126
+  },
+  "costUsd": 0.005818,
+  "mode": "api",
+  "ms": 9189,
+  "time": "2026-12-08T04:41:33.035Z"
+}

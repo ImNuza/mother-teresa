@@ -1,0 +1,49 @@
+{
+  "docId": "W021-ipa-handwriting",
+  "docType": "ipa",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 1,
+  "fields": {
+    "workerName": {
+      "value": "NURUL PATWARIM",
+      "confidence": 0.9
+    },
+    "employerName": {
+      "value": "ZENTRAVALE ENGINEERING PTE LTD",
+      "confidence": 0.9
+    },
+    "occupation": {
+      "value": "Formwork carpenter",
+      "confidence": 0.9
+    },
+    "basicMonthlySalary": {
+      "value": 1100,
+      "confidence": 0.95
+    },
+    "fixedMonthlyAllowances": {
+      "value": 40,
+      "confidence": 0.95
+    },
+    "fixedMonthlySalary": {
+      "value": 1140,
+      "confidence": 0.95
+    },
+    "housingDeduction": {
+      "value": 200,
+      "confidence": 0.95
+    },
+    "otherMonthlyDeductions": {
+      "value": 90,
+      "confidence": 0.95
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 251
+  },
+  "costUsd": 0.009548,
+  "mode": "api",
+  "ms": 44866,
+  "time": "2026-12-08T04:42:08.717Z"
+}

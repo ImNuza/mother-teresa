@@ -1,0 +1,49 @@
+{
+  "docId": "W008-ipa-tilted",
+  "docType": "ipa",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 1,
+  "fields": {
+    "workerName": {
+      "value": "WANG DEXIN",
+      "confidence": 0.95
+    },
+    "employerName": {
+      "value": "QUILLBROOK CONSTRUCTION PTE LTD",
+      "confidence": 0.95
+    },
+    "occupation": {
+      "value": "General worker",
+      "confidence": 0.95
+    },
+    "basicMonthlySalary": {
+      "value": 850,
+      "confidence": 0.93
+    },
+    "fixedMonthlyAllowances": {
+      "value": 0,
+      "confidence": 0.9
+    },
+    "fixedMonthlySalary": {
+      "value": 850,
+      "confidence": 0.93
+    },
+    "housingDeduction": {
+      "value": 220,
+      "confidence": 0.9
+    },
+    "otherMonthlyDeductions": {
+      "value": 30,
+      "confidence": 0.9
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 243
+  },
+  "costUsd": 0.009468,
+  "mode": "api",
+  "ms": 9426,
+  "time": "2026-12-08T04:41:33.273Z"
+}

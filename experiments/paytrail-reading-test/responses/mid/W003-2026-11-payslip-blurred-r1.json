@@ -1,0 +1,97 @@
+{
+  "docId": "W003-2026-11-payslip-blurred",
+  "docType": "payslip",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 1,
+  "fields": {
+    "employerName": {
+      "value": "FENWATCH SCAFFOLD PTE LTD",
+      "confidence": 0.75
+    },
+    "employeeName": {
+      "value": "PAING AUNG ZAW",
+      "confidence": 0.7
+    },
+    "paymentDate": {
+      "value": "2026-12-07",
+      "confidence": 0.75
+    },
+    "salaryPeriodStart": {
+      "value": "2026-11-01",
+      "confidence": 0.8
+    },
+    "salaryPeriodEnd": {
+      "value": "2026-11-30",
+      "confidence": 0.8
+    },
+    "basicSalary": {
+      "value": 800,
+      "confidence": 0.8
+    },
+    "allowancesTotal": {
+      "value": 90,
+      "confidence": 0.75
+    },
+    "additionalPaymentsTotal": {
+      "value": 0,
+      "confidence": 0.7
+    },
+    "overtimeHours": {
+      "value": 22,
+      "confidence": 0.75
+    },
+    "overtimePay": {
+      "value": 138.6,
+      "confidence": 0.75
+    },
+    "deductionsTotal": {
+      "value": 200,
+      "confidence": 0.75
+    },
+    "netPay": {
+      "value": 828.6,
+      "confidence": 0.8
+    }
+  },
+  "lines": [
+    {
+      "label": "BASIC",
+      "amount": 800,
+      "side": "payment"
+    },
+    {
+      "label": "MEAL ALLOWANCE",
+      "amount": 20,
+      "side": "payment"
+    },
+    {
+      "label": "PHONE ALLOWANCE",
+      "amount": 70,
+      "side": "payment"
+    },
+    {
+      "label": "OT PAY",
+      "amount": 138.6,
+      "side": "payment"
+    },
+    {
+      "label": "LESS TRANSPORT",
+      "amount": 90,
+      "side": "deduction"
+    },
+    {
+      "label": "LESS MEALS",
+      "amount": 110,
+      "side": "deduction"
+    }
+  ],
+  "usage": {
+    "inputTokens": 4388,
+    "outputTokens": 528
+  },
+  "costUsd": 0.014056,
+  "mode": "api",
+  "ms": 4710,
+  "time": "2026-12-08T04:41:28.557Z"
+}

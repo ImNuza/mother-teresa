@@ -1,0 +1,33 @@
+{
+  "docId": "W001-2026-11-bank-handwriting",
+  "docType": "bank",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 2,
+  "fields": {
+    "creditAmount": {
+      "value": 912.44,
+      "confidence": 0.9
+    },
+    "creditDate": {
+      "value": "2026-12-07",
+      "confidence": 0.9
+    },
+    "payerName": {
+      "value": "OAKMERE PROCESS ENGINEERING PTE. LTD.",
+      "confidence": 0.93
+    },
+    "accountLast4": {
+      "value": "7311",
+      "confidence": 0.92
+    }
+  },
+  "usage": {
+    "inputTokens": 2829,
+    "outputTokens": 127
+  },
+  "costUsd": 0.006928,
+  "mode": "api",
+  "ms": 85114,
+  "time": "2026-12-08T04:42:48.969Z"
+}

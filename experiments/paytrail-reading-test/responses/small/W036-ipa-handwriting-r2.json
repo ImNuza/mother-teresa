@@ -1,0 +1,49 @@
+{
+  "docId": "W036-ipa-handwriting",
+  "docType": "ipa",
+  "modelKey": "small",
+  "model": "claude-haiku-5-5",
+  "reading": 2,
+  "fields": {
+    "workerName": {
+      "value": "HUANG LIANGYU",
+      "confidence": 0.95
+    },
+    "employerName": {
+      "value": "QUILLBROOK CONSTRUCTION PTE LTD",
+      "confidence": 0.95
+    },
+    "occupation": {
+      "value": "General worker",
+      "confidence": 0.95
+    },
+    "basicMonthlySalary": {
+      "value": 900,
+      "confidence": 0.95
+    },
+    "fixedMonthlyAllowances": {
+      "value": 270,
+      "confidence": 0.9
+    },
+    "fixedMonthlySalary": {
+      "value": 1170,
+      "confidence": 0.9
+    },
+    "housingDeduction": {
+      "value": 180,
+      "confidence": 0.9
+    },
+    "otherMonthlyDeductions": {
+      "value": 0,
+      "confidence": 0.9
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 246
+  },
+  "costUsd": 0.00047490000000000005,
+  "mode": "api",
+  "ms": 282029,
+  "time": "2026-12-08T04:46:05.905Z"
+}

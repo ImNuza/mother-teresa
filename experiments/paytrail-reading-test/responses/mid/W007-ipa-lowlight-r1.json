@@ -1,0 +1,49 @@
+{
+  "docId": "W007-ipa-lowlight",
+  "docType": "ipa",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 1,
+  "fields": {
+    "workerName": {
+      "value": "MYO ZAW THURA",
+      "confidence": 0.95
+    },
+    "employerName": {
+      "value": "FENWATCH SCAFFOLD PTE LTD",
+      "confidence": 0.95
+    },
+    "occupation": {
+      "value": "Pipe fitter",
+      "confidence": 0.95
+    },
+    "basicMonthlySalary": {
+      "value": 820,
+      "confidence": 0.93
+    },
+    "fixedMonthlyAllowances": {
+      "value": 0,
+      "confidence": 0.9
+    },
+    "fixedMonthlySalary": {
+      "value": 820,
+      "confidence": 0.93
+    },
+    "housingDeduction": {
+      "value": 120,
+      "confidence": 0.9
+    },
+    "otherMonthlyDeductions": {
+      "value": 0,
+      "confidence": 0.9
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 246
+  },
+  "costUsd": 0.009498,
+  "mode": "api",
+  "ms": 7726,
+  "time": "2026-12-08T04:41:31.572Z"
+}

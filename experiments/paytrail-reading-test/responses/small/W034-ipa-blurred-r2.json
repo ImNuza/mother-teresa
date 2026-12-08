@@ -1,0 +1,49 @@
+{
+  "docId": "W034-ipa-blurred",
+  "docType": "ipa",
+  "modelKey": "small",
+  "model": "claude-haiku-5-5",
+  "reading": 2,
+  "fields": {
+    "workerName": {
+      "value": "PRAKASH SUNDARAVEL",
+      "confidence": 0.85
+    },
+    "employerName": {
+      "value": "QUILLBROOK CONSTRUCTION PTE LTD",
+      "confidence": 0.8
+    },
+    "occupation": {
+      "value": "Pipe fitter",
+      "confidence": 0.8
+    },
+    "basicMonthlySalary": {
+      "value": 750,
+      "confidence": 0.6
+    },
+    "fixedMonthlyAllowances": {
+      "value": 0,
+      "confidence": 0.6
+    },
+    "fixedMonthlySalary": {
+      "value": 750,
+      "confidence": 0.6
+    },
+    "housingDeduction": {
+      "value": 0,
+      "confidence": 0.4
+    },
+    "otherMonthlyDeductions": {
+      "value": 0,
+      "confidence": 0.5
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 254
+  },
+  "costUsd": 0.00047890000000000004,
+  "mode": "api",
+  "ms": 278663,
+  "time": "2026-12-08T04:46:02.539Z"
+}

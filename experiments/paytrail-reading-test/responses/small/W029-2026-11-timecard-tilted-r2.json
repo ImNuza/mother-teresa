@@ -1,0 +1,249 @@
+{
+  "docId": "W029-2026-11-timecard-tilted",
+  "docType": "timecard",
+  "modelKey": "small",
+  "model": "claude-haiku-5-5",
+  "reading": 2,
+  "fields": {
+    "workerName": {
+      "value": "Habib Patwarim",
+      "confidence": 0.85
+    },
+    "month": {
+      "value": "2026-11",
+      "confidence": 0.8
+    },
+    "daysWorked": {
+      "value": 24,
+      "confidence": 0.85
+    },
+    "totalOvertimeHours": {
+      "value": 67,
+      "confidence": 0.8
+    },
+    "restDaysWorked": {
+      "value": 1,
+      "confidence": 0.8
+    }
+  },
+  "days": [
+    {
+      "day": 1,
+      "timeIn": null,
+      "timeOut": null,
+      "overtimeHours": null,
+      "restDay": true
+    },
+    {
+      "day": 2,
+      "timeIn": "08:05",
+      "timeOut": "19:30",
+      "overtimeHours": 2.5,
+      "restDay": false
+    },
+    {
+      "day": 3,
+      "timeIn": "08:00",
+      "timeOut": "20:00",
+      "overtimeHours": 3,
+      "restDay": false
+    },
+    {
+      "day": 4,
+      "timeIn": "08:00",
+      "timeOut": "19:30",
+      "overtimeHours": 2.5,
+      "restDay": false
+    },
+    {
+      "day": 5,
+      "timeIn": "07:50",
+      "timeOut": "19:00",
+      "overtimeHours": 2,
+      "restDay": false
+    },
+    {
+      "day": 6,
+      "timeIn": "07:55",
+      "timeOut": "21:00",
+      "overtimeHours": 4,
+      "restDay": false
+    },
+    {
+      "day": 7,
+      "timeIn": "07:55",
+      "timeOut": "20:30",
+      "overtimeHours": 3.5,
+      "restDay": false
+    },
+    {
+      "day": 8,
+      "timeIn": null,
+      "timeOut": null,
+      "overtimeHours": null,
+      "restDay": true
+    },
+    {
+      "day": 9,
+      "timeIn": "07:50",
+      "timeOut": "20:30",
+      "overtimeHours": 3.5,
+      "restDay": false
+    },
+    {
+      "day": 10,
+      "timeIn": "08:00",
+      "timeOut": "21:00",
+      "overtimeHours": 4,
+      "restDay": false
+    },
+    {
+      "day": 11,
+      "timeIn": "08:05",
+      "timeOut": "21:00",
+      "overtimeHours": 4,
+      "restDay": false
+    },
+    {
+      "day": 12,
+      "timeIn": "08:00",
+      "timeOut": "19:30",
+      "overtimeHours": 2.5,
+      "restDay": false
+    },
+    {
+      "day": 13,
+      "timeIn": "08:00",
+      "timeOut": "18:30",
+      "overtimeHours": 1.5,
+      "restDay": false
+    },
+    {
+      "day": 14,
+      "timeIn": "08:05",
+      "timeOut": "21:00",
+      "overtimeHours": 4,
+      "restDay": false
+    },
+    {
+      "day": 15,
+      "timeIn": "08:00",
+      "timeOut": "17:00",
+      "overtimeHours": null,
+      "restDay": false
+    },
+    {
+      "day": 16,
+      "timeIn": "08:05",
+      "timeOut": "20:30",
+      "overtimeHours": 3.5,
+      "restDay": false
+    },
+    {
+      "day": 17,
+      "timeIn": "08:05",
+      "timeOut": "19:00",
+      "overtimeHours": 2,
+      "restDay": false
+    },
+    {
+      "day": 18,
+      "timeIn": null,
+      "timeOut": null,
+      "overtimeHours": null,
+      "restDay": false
+    },
+    {
+      "day": 19,
+      "timeIn": "07:55",
+      "timeOut": null,
+      "overtimeHours": null,
+      "restDay": false
+    },
+    {
+      "day": 20,
+      "timeIn": "07:50",
+      "timeOut": "20:00",
+      "overtimeHours": 3,
+      "restDay": false
+    },
+    {
+      "day": 21,
+      "timeIn": "07:50",
+      "timeOut": "20:00",
+      "overtimeHours": 3,
+      "restDay": false
+    },
+    {
+      "day": 22,
+      "timeIn": null,
+      "timeOut": "19:30",
+      "overtimeHours": 2.5,
+      "restDay": true
+    },
+    {
+      "day": 23,
+      "timeIn": "08:05",
+      "timeOut": "17:00",
+      "overtimeHours": null,
+      "restDay": false
+    },
+    {
+      "day": 24,
+      "timeIn": "07:50",
+      "timeOut": "19:00",
+      "overtimeHours": 2,
+      "restDay": false
+    },
+    {
+      "day": 25,
+      "timeIn": null,
+      "timeOut": null,
+      "overtimeHours": null,
+      "restDay": false
+    },
+    {
+      "day": 26,
+      "timeIn": "07:50",
+      "timeOut": null,
+      "overtimeHours": null,
+      "restDay": false
+    },
+    {
+      "day": 27,
+      "timeIn": "08:00",
+      "timeOut": "21:00",
+      "overtimeHours": 4,
+      "restDay": false
+    },
+    {
+      "day": 28,
+      "timeIn": "07:50",
+      "timeOut": "21:00",
+      "overtimeHours": 4,
+      "restDay": false
+    },
+    {
+      "day": 29,
+      "timeIn": null,
+      "timeOut": "19:00",
+      "overtimeHours": 2,
+      "restDay": true
+    },
+    {
+      "day": 30,
+      "timeIn": "07:55",
+      "timeOut": "21:00",
+      "overtimeHours": 4,
+      "restDay": false
+    }
+  ],
+  "usage": {
+    "inputTokens": 3244,
+    "outputTokens": 1416
+  },
+  "costUsd": 0.0010324000000000002,
+  "mode": "api",
+  "ms": 271837,
+  "time": "2026-12-08T04:45:55.711Z"
+}

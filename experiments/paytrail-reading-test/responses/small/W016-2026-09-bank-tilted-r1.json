@@ -1,0 +1,33 @@
+{
+  "docId": "W016-2026-09-bank-tilted",
+  "docType": "bank",
+  "modelKey": "small",
+  "model": "claude-haiku-5-5",
+  "reading": 1,
+  "fields": {
+    "creditAmount": {
+      "value": 964.55,
+      "confidence": 0.9
+    },
+    "creditDate": {
+      "value": "2026-10-04",
+      "confidence": 0.85
+    },
+    "payerName": {
+      "value": "ZENTRAVALE ENGINEERING",
+      "confidence": 0.8
+    },
+    "accountLast4": {
+      "value": "2518",
+      "confidence": 0.9
+    }
+  },
+  "usage": {
+    "inputTokens": 2279,
+    "outputTokens": 117
+  },
+  "costUsd": 0.00028639999999999997,
+  "mode": "api",
+  "ms": 181760,
+  "time": "2026-12-08T04:44:25.623Z"
+}

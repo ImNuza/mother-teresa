@@ -1,0 +1,33 @@
+{
+  "docId": "W011-2026-11-bank-blurred",
+  "docType": "bank",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 2,
+  "fields": {
+    "creditAmount": {
+      "value": 1465.57,
+      "confidence": 0.8
+    },
+    "creditDate": {
+      "value": "2026-12-05",
+      "confidence": 0.8
+    },
+    "payerName": {
+      "value": "FENWATCH SCAFFOLD PTE LTD",
+      "confidence": 0.85
+    },
+    "accountLast4": {
+      "value": "7050",
+      "confidence": 0.8
+    }
+  },
+  "usage": {
+    "inputTokens": 2279,
+    "outputTokens": 122
+  },
+  "costUsd": 0.005778,
+  "mode": "api",
+  "ms": 100120,
+  "time": "2026-12-08T04:43:03.977Z"
+}

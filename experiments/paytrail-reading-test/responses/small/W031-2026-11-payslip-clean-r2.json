@@ -1,0 +1,117 @@
+{
+  "docId": "W031-2026-11-payslip-clean",
+  "docType": "payslip",
+  "modelKey": "small",
+  "model": "claude-haiku-5-5",
+  "reading": 2,
+  "fields": {
+    "employerName": {
+      "value": "Torvanne Steel Works Pte Ltd",
+      "confidence": 0.95
+    },
+    "employeeName": {
+      "value": "Aung Zaw Hein",
+      "confidence": 0.95
+    },
+    "paymentDate": {
+      "value": "2026-12-04",
+      "confidence": 0.95
+    },
+    "salaryPeriodStart": {
+      "value": "2026-11-01",
+      "confidence": 0.95
+    },
+    "salaryPeriodEnd": {
+      "value": "2026-11-30",
+      "confidence": 0.95
+    },
+    "basicSalary": {
+      "value": 800,
+      "confidence": 0.95
+    },
+    "allowancesTotal": {
+      "value": 140,
+      "confidence": 0.95
+    },
+    "additionalPaymentsTotal": {
+      "value": 50,
+      "confidence": 0.95
+    },
+    "overtimeHours": {
+      "value": 39,
+      "confidence": 0.95
+    },
+    "overtimePay": {
+      "value": 245.7,
+      "confidence": 0.95
+    },
+    "deductionsTotal": {
+      "value": 372,
+      "confidence": 0.95
+    },
+    "netPay": {
+      "value": 863.7,
+      "confidence": 0.95
+    }
+  },
+  "lines": [
+    {
+      "label": "Basic salary",
+      "amount": 800,
+      "side": "payment"
+    },
+    {
+      "label": "Meal allowance",
+      "amount": 40,
+      "side": "payment"
+    },
+    {
+      "label": "Site allowance",
+      "amount": 100,
+      "side": "payment"
+    },
+    {
+      "label": "Productivity incentive",
+      "amount": 50,
+      "side": "payment"
+    },
+    {
+      "label": "Overtime (Hours: 39, Rate: 6.30)",
+      "amount": 245.7,
+      "side": "payment"
+    },
+    {
+      "label": "Accommodation",
+      "amount": 90,
+      "side": "deduction"
+    },
+    {
+      "label": "Transport",
+      "amount": 50,
+      "side": "deduction"
+    },
+    {
+      "label": "Meals",
+      "amount": 80,
+      "side": "deduction"
+    },
+    {
+      "label": "No-pay leave (1 day)",
+      "amount": 32,
+      "side": "deduction"
+    },
+    {
+      "label": "Sundry",
+      "amount": 120,
+      "side": "deduction"
+    }
+  ],
+  "usage": {
+    "inputTokens": 4388,
+    "outputTokens": 631
+  },
+  "costUsd": 0.0007543,
+  "mode": "api",
+  "ms": 271916,
+  "time": "2026-12-08T04:45:55.791Z"
+}

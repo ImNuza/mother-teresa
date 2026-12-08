@@ -1,0 +1,33 @@
+{
+  "docId": "W022-2026-10-bank-clean",
+  "docType": "bank",
+  "modelKey": "small",
+  "model": "claude-haiku-5-5",
+  "reading": 1,
+  "fields": {
+    "creditAmount": {
+      "value": 947.54,
+      "confidence": 0.95
+    },
+    "creditDate": {
+      "value": "2026-11-01",
+      "confidence": 0.95
+    },
+    "payerName": {
+      "value": "TORVANNE STEEL WORKS PTE LTD.",
+      "confidence": 0.95
+    },
+    "accountLast4": {
+      "value": "2687",
+      "confidence": 0.95
+    }
+  },
+  "usage": {
+    "inputTokens": 2279,
+    "outputTokens": 122
+  },
+  "costUsd": 0.0002889,
+  "mode": "api",
+  "ms": 197826,
+  "time": "2026-12-08T04:44:41.691Z"
+}

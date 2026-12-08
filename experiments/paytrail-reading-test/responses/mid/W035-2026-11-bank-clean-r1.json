@@ -1,0 +1,33 @@
+{
+  "docId": "W035-2026-11-bank-clean",
+  "docType": "bank",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 1,
+  "fields": {
+    "creditAmount": {
+      "value": 525.84,
+      "confidence": 0.97
+    },
+    "creditDate": {
+      "value": "2026-12-03",
+      "confidence": 0.95
+    },
+    "payerName": {
+      "value": "BRINDLEMOOR BUILDERS",
+      "confidence": 0.95
+    },
+    "accountLast4": {
+      "value": "8773",
+      "confidence": 0.97
+    }
+  },
+  "usage": {
+    "inputTokens": 2279,
+    "outputTokens": 117
+  },
+  "costUsd": 0.005728,
+  "mode": "api",
+  "ms": 70960,
+  "time": "2026-12-08T04:42:34.812Z"
+}

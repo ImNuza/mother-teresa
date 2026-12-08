@@ -1,0 +1,33 @@
+{
+  "docId": "W033-2026-10-bank-tilted",
+  "docType": "bank",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 2,
+  "fields": {
+    "creditAmount": {
+      "value": 913.52,
+      "confidence": 0.97
+    },
+    "creditDate": {
+      "value": "2026-11-01",
+      "confidence": 0.96
+    },
+    "payerName": {
+      "value": "OAKMERE PROCESS ENGINEERING PTE LTD.",
+      "confidence": 0.95
+    },
+    "accountLast4": {
+      "value": "9883",
+      "confidence": 0.95
+    }
+  },
+  "usage": {
+    "inputTokens": 2279,
+    "outputTokens": 126
+  },
+  "costUsd": 0.005818,
+  "mode": "api",
+  "ms": 145739,
+  "time": "2026-12-08T04:43:49.600Z"
+}

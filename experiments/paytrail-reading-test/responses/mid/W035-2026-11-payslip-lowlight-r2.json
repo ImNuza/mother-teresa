@@ -1,0 +1,92 @@
+{
+  "docId": "W035-2026-11-payslip-lowlight",
+  "docType": "payslip",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 2,
+  "fields": {
+    "employerName": {
+      "value": "BRINDLEMOOR BUILDERS PTE LTD",
+      "confidence": 0.95
+    },
+    "employeeName": {
+      "value": "Kyaw Aung Myo",
+      "confidence": 0.93
+    },
+    "paymentDate": {
+      "value": "2026-12-03",
+      "confidence": 0.92
+    },
+    "salaryPeriodStart": {
+      "value": "2026-11-01",
+      "confidence": 0.95
+    },
+    "salaryPeriodEnd": {
+      "value": "2026-11-30",
+      "confidence": 0.95
+    },
+    "basicSalary": {
+      "value": 650,
+      "confidence": 0.95
+    },
+    "allowancesTotal": {
+      "value": 0,
+      "confidence": 0.93
+    },
+    "additionalPaymentsTotal": {
+      "value": 50,
+      "confidence": 0.93
+    },
+    "overtimeHours": {
+      "value": 24,
+      "confidence": 0.92
+    },
+    "overtimePay": {
+      "value": 81.84,
+      "confidence": 0.93
+    },
+    "deductionsTotal": {
+      "value": 256,
+      "confidence": 0.93
+    },
+    "netPay": {
+      "value": 525.84,
+      "confidence": 0.95
+    }
+  },
+  "lines": [
+    {
+      "label": "Basic pay",
+      "amount": 650,
+      "side": "payment"
+    },
+    {
+      "label": "Rest day pay",
+      "amount": 50,
+      "side": "payment"
+    },
+    {
+      "label": "Overtime pay",
+      "amount": 81.84,
+      "side": "payment"
+    },
+    {
+      "label": "Accommodation",
+      "amount": 230,
+      "side": "deduction"
+    },
+    {
+      "label": "No-pay leave (1 day)",
+      "amount": 26,
+      "side": "deduction"
+    }
+  ],
+  "usage": {
+    "inputTokens": 4388,
+    "outputTokens": 492
+  },
+  "costUsd": 0.013696,
+  "mode": "api",
+  "ms": 154316,
+  "time": "2026-12-08T04:43:58.177Z"
+}

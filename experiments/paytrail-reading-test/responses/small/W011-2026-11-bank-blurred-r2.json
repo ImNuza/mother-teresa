@@ -1,0 +1,33 @@
+{
+  "docId": "W011-2026-11-bank-blurred",
+  "docType": "bank",
+  "modelKey": "small",
+  "model": "claude-haiku-5-5",
+  "reading": 2,
+  "fields": {
+    "creditAmount": {
+      "value": 1465.57,
+      "confidence": 0.75
+    },
+    "creditDate": {
+      "value": "2025-12-05",
+      "confidence": 0.7
+    },
+    "payerName": {
+      "value": "FENWATCH SCAFFOLD PTE LTD",
+      "confidence": 0.75
+    },
+    "accountLast4": {
+      "value": "7050",
+      "confidence": 0.7
+    }
+  },
+  "usage": {
+    "inputTokens": 2279,
+    "outputTokens": 122
+  },
+  "costUsd": 0.0002889,
+  "mode": "api",
+  "ms": 240616,
+  "time": "2026-12-08T04:45:24.487Z"
+}

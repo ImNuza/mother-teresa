@@ -1,0 +1,33 @@
+{
+  "docId": "W005-2026-10-bank-lowlight",
+  "docType": "bank",
+  "modelKey": "small",
+  "model": "claude-haiku-5-5",
+  "reading": 1,
+  "fields": {
+    "creditAmount": {
+      "value": 921.76,
+      "confidence": 0.95
+    },
+    "creditDate": {
+      "value": "2026-11-06",
+      "confidence": 0.9
+    },
+    "payerName": {
+      "value": "HALVORSEA MARINE WORKS PTE. LTD.",
+      "confidence": 0.9
+    },
+    "accountLast4": {
+      "value": "8583",
+      "confidence": 0.9
+    }
+  },
+  "usage": {
+    "inputTokens": 2279,
+    "outputTokens": 124
+  },
+  "costUsd": 0.0002899,
+  "mode": "api",
+  "ms": 15291,
+  "time": "2026-12-08T04:41:04.758Z"
+}

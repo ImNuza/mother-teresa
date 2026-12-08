@@ -1,0 +1,49 @@
+{
+  "docId": "W027-ipa-clean",
+  "docType": "ipa",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 2,
+  "fields": {
+    "workerName": {
+      "value": "HTET MYO SOE",
+      "confidence": 0.97
+    },
+    "employerName": {
+      "value": "TORVANNE STEEL WORKS PTE LTD",
+      "confidence": 0.97
+    },
+    "occupation": {
+      "value": "Scaffolder",
+      "confidence": 0.97
+    },
+    "basicMonthlySalary": {
+      "value": 720,
+      "confidence": 0.97
+    },
+    "fixedMonthlyAllowances": {
+      "value": 130,
+      "confidence": 0.97
+    },
+    "fixedMonthlySalary": {
+      "value": 850,
+      "confidence": 0.97
+    },
+    "housingDeduction": {
+      "value": 0,
+      "confidence": 0.96
+    },
+    "otherMonthlyDeductions": {
+      "value": 240,
+      "confidence": 0.97
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 244
+  },
+  "costUsd": 0.009478,
+  "mode": "api",
+  "ms": 134917,
+  "time": "2026-12-08T04:43:38.777Z"
+}

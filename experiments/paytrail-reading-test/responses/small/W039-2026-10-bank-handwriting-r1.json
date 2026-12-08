@@ -1,0 +1,33 @@
+{
+  "docId": "W039-2026-10-bank-handwriting",
+  "docType": "bank",
+  "modelKey": "small",
+  "model": "claude-haiku-5-5",
+  "reading": 1,
+  "fields": {
+    "creditAmount": {
+      "value": 581.63,
+      "confidence": 0.85
+    },
+    "creditDate": {
+      "value": "2026-11-25",
+      "confidence": 0.8
+    },
+    "payerName": {
+      "value": "QUILLBROOK CONSTRUCTION",
+      "confidence": 0.9
+    },
+    "accountLast4": {
+      "value": "3272",
+      "confidence": 0.85
+    }
+  },
+  "usage": {
+    "inputTokens": 2829,
+    "outputTokens": 118
+  },
+  "costUsd": 0.0003419,
+  "mode": "api",
+  "ms": 225611,
+  "time": "2026-12-08T04:45:09.480Z"
+}

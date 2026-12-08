@@ -1,0 +1,92 @@
+{
+  "docId": "W022-2026-10-payslip-lowlight",
+  "docType": "payslip",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 2,
+  "fields": {
+    "employerName": {
+      "value": "Torvanne Steel Works Pte Ltd",
+      "confidence": 0.95
+    },
+    "employeeName": {
+      "value": "Murugan Maruthamani",
+      "confidence": 0.93
+    },
+    "paymentDate": {
+      "value": "2026-11-01",
+      "confidence": 0.93
+    },
+    "salaryPeriodStart": {
+      "value": "2026-10-01",
+      "confidence": 0.95
+    },
+    "salaryPeriodEnd": {
+      "value": "2026-10-31",
+      "confidence": 0.95
+    },
+    "basicSalary": {
+      "value": 800,
+      "confidence": 0.95
+    },
+    "allowancesTotal": {
+      "value": 40,
+      "confidence": 0.93
+    },
+    "additionalPaymentsTotal": {
+      "value": 61.54,
+      "confidence": 0.93
+    },
+    "overtimeHours": {
+      "value": 32,
+      "confidence": 0.93
+    },
+    "overtimePay": {
+      "value": 96,
+      "confidence": 0.93
+    },
+    "deductionsTotal": {
+      "value": 50,
+      "confidence": 0.93
+    },
+    "netPay": {
+      "value": 947.54,
+      "confidence": 0.95
+    }
+  },
+  "lines": [
+    {
+      "label": "Basic salary",
+      "amount": 800,
+      "side": "payment"
+    },
+    {
+      "label": "Attendance allowance",
+      "amount": 40,
+      "side": "payment"
+    },
+    {
+      "label": "Sunday work",
+      "amount": 61.54,
+      "side": "payment"
+    },
+    {
+      "label": "Overtime (01/10/2026 to 31/10/2026)",
+      "amount": 96,
+      "side": "payment"
+    },
+    {
+      "label": "Meals",
+      "amount": 50,
+      "side": "deduction"
+    }
+  ],
+  "usage": {
+    "inputTokens": 4388,
+    "outputTokens": 493
+  },
+  "costUsd": 0.013706,
+  "mode": "api",
+  "ms": 130527,
+  "time": "2026-12-08T04:43:34.386Z"
+}

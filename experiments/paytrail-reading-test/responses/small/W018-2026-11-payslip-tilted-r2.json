@@ -1,0 +1,102 @@
+{
+  "docId": "W018-2026-11-payslip-tilted",
+  "docType": "payslip",
+  "modelKey": "small",
+  "model": "claude-haiku-5-5",
+  "reading": 2,
+  "fields": {
+    "employerName": {
+      "value": "TORVANNE STEEL WORKS PTE LTD",
+      "confidence": 0.95
+    },
+    "employeeName": {
+      "value": "Arun Pandiraj",
+      "confidence": 0.9
+    },
+    "paymentDate": {
+      "value": "2026-02-12",
+      "confidence": 0.85
+    },
+    "salaryPeriodStart": {
+      "value": "2026-02-01",
+      "confidence": 0.85
+    },
+    "salaryPeriodEnd": {
+      "value": "2026-02-28",
+      "confidence": 0.85
+    },
+    "basicSalary": {
+      "value": 1050,
+      "confidence": 0.9
+    },
+    "allowancesTotal": {
+      "value": 80.76,
+      "confidence": 0.8
+    },
+    "additionalPaymentsTotal": {
+      "value": 80.76,
+      "confidence": 0.7
+    },
+    "overtimeHours": {
+      "value": 31,
+      "confidence": 0.8
+    },
+    "overtimePay": {
+      "value": 256.37,
+      "confidence": 0.85
+    },
+    "deductionsTotal": {
+      "value": 122,
+      "confidence": 0.9
+    },
+    "netPay": {
+      "value": 1325.13,
+      "confidence": 0.9
+    }
+  },
+  "lines": [
+    {
+      "label": "Basic salary",
+      "amount": 1050,
+      "side": "payment"
+    },
+    {
+      "label": "Transport allowance",
+      "amount": 60,
+      "side": "payment"
+    },
+    {
+      "label": "Rest day pay",
+      "amount": 80.76,
+      "side": "payment"
+    },
+    {
+      "label": "Other additional payments",
+      "amount": 60,
+      "side": "payment"
+    },
+    {
+      "label": "Overtime pay",
+      "amount": 80.76,
+      "side": "payment"
+    },
+    {
+      "label": "Transport",
+      "amount": 80,
+      "side": "deduction"
+    },
+    {
+      "label": "No-pay leave (1 day)",
+      "amount": 42,
+      "side": "deduction"
+    }
+  ],
+  "usage": {
+    "inputTokens": 4388,
+    "outputTokens": 543
+  },
+  "costUsd": 0.0007103,
+  "mode": "api",
+  "ms": 253092,
+  "time": "2026-12-08T04:45:36.965Z"
+}

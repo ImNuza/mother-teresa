@@ -1,0 +1,49 @@
+{
+  "docId": "W032-ipa-tilted",
+  "docType": "ipa",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 1,
+  "fields": {
+    "workerName": {
+      "value": "XU LIANGYU",
+      "confidence": 0.95
+    },
+    "employerName": {
+      "value": "QUILLBROOK CONSTRUCTION PTE LTD",
+      "confidence": 0.95
+    },
+    "occupation": {
+      "value": "Construction worker",
+      "confidence": 0.93
+    },
+    "basicMonthlySalary": {
+      "value": 1100,
+      "confidence": 0.93
+    },
+    "fixedMonthlyAllowances": {
+      "value": 150,
+      "confidence": 0.93
+    },
+    "fixedMonthlySalary": {
+      "value": 1250,
+      "confidence": 0.93
+    },
+    "housingDeduction": {
+      "value": 0,
+      "confidence": 0.9
+    },
+    "otherMonthlyDeductions": {
+      "value": 0,
+      "confidence": 0.9
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 247
+  },
+  "costUsd": 0.009508,
+  "mode": "api",
+  "ms": 63507,
+  "time": "2026-12-08T04:42:27.358Z"
+}

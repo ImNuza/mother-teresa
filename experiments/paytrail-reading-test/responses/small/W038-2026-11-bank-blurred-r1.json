@@ -1,0 +1,33 @@
+{
+  "docId": "W038-2026-11-bank-blurred",
+  "docType": "bank",
+  "modelKey": "small",
+  "model": "claude-haiku-5-5",
+  "reading": 1,
+  "fields": {
+    "creditAmount": {
+      "value": 588.72,
+      "confidence": 0.9
+    },
+    "creditDate": {
+      "value": "2026-12-01",
+      "confidence": 0.9
+    },
+    "payerName": {
+      "value": "TORVANNE STEEL WORKS PTE. LTD.",
+      "confidence": 0.85
+    },
+    "accountLast4": {
+      "value": "1347",
+      "confidence": 0.9
+    }
+  },
+  "usage": {
+    "inputTokens": 2279,
+    "outputTokens": 123
+  },
+  "costUsd": 0.0002894,
+  "mode": "api",
+  "ms": 221220,
+  "time": "2026-12-08T04:45:05.090Z"
+}

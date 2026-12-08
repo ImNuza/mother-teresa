@@ -1,0 +1,49 @@
+{
+  "docId": "W004-ipa-clean",
+  "docType": "ipa",
+  "modelKey": "small",
+  "model": "claude-haiku-5-5",
+  "reading": 1,
+  "fields": {
+    "workerName": {
+      "value": "SUN SHAOLIN",
+      "confidence": 0.95
+    },
+    "employerName": {
+      "value": "ZENTRAVALE ENGINEERING PTE LTD",
+      "confidence": 0.95
+    },
+    "occupation": {
+      "value": "Pipe fitter",
+      "confidence": 0.95
+    },
+    "basicMonthlySalary": {
+      "value": 700,
+      "confidence": 0.95
+    },
+    "fixedMonthlyAllowances": {
+      "value": 150,
+      "confidence": 0.95
+    },
+    "fixedMonthlySalary": {
+      "value": 850,
+      "confidence": 0.95
+    },
+    "housingDeduction": {
+      "value": 0,
+      "confidence": 0.95
+    },
+    "otherMonthlyDeductions": {
+      "value": 0,
+      "confidence": 0.9
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 248
+  },
+  "costUsd": 0.0004759,
+  "mode": "api",
+  "ms": 12076,
+  "time": "2026-12-08T04:41:01.543Z"
+}

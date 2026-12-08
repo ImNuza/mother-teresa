@@ -1,0 +1,49 @@
+{
+  "docId": "W012-ipa-handwriting",
+  "docType": "ipa",
+  "modelKey": "mid",
+  "model": "claude-sonnet-5-5",
+  "reading": 1,
+  "fields": {
+    "workerName": {
+      "value": "HUANG SHAOLIN",
+      "confidence": 0.95
+    },
+    "employerName": {
+      "value": "TORVANNE STEEL WORKS PTE LTD",
+      "confidence": 0.95
+    },
+    "occupation": {
+      "value": "Pipe fitter",
+      "confidence": 0.95
+    },
+    "basicMonthlySalary": {
+      "value": 750,
+      "confidence": 0.97
+    },
+    "fixedMonthlyAllowances": {
+      "value": 160,
+      "confidence": 0.97
+    },
+    "fixedMonthlySalary": {
+      "value": 910,
+      "confidence": 0.97
+    },
+    "housingDeduction": {
+      "value": 110,
+      "confidence": 0.95
+    },
+    "otherMonthlyDeductions": {
+      "value": 160,
+      "confidence": 0.97
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 247
+  },
+  "costUsd": 0.009508,
+  "mode": "api",
+  "ms": 19066,
+  "time": "2026-12-08T04:41:42.913Z"
+}
