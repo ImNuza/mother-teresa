@@ -388,9 +388,8 @@
       },
       "engineVerdictOnTruthByCaseType": {
         "paid_correctly": {
-          "paid_in_full": 26,
-          "overpaid": 10,
-          "underpaid": 3
+          "paid_in_full": 28,
+          "overpaid": 11
         },
         "overtime_underpaid": {
           "underpaid": 6
@@ -408,8 +407,8 @@
           "underpaid": 5
         },
         "late_payment": {
-          "paid_in_full": 4,
-          "underpaid": 2
+          "paid_in_full": 5,
+          "underpaid": 1
         }
       }
     },

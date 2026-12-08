@@ -1,6 +1,6 @@
 // Worker-month inputs for computeMonth, built from the synthetic truth in workers.json,
 // and substitution of a model reading for the true values of one document.
-import { computeMonth, type MonthInput, type PayslipLine } from "@mt/pay-rules";
+import { computeMonth, type MonthInput, type MonthResult, type PayslipLine } from "@mt/pay-rules";
 import type { Worker, MonthTruth } from "@mt/sample-docs";
 import type { DocType, FieldValue, PayLineCategory } from "@mt/schemas";
 
@@ -58,6 +58,8 @@ export function trueMonthInput(w: Worker, m: MonthTruth): MonthInput | null {
       restDaysWorked: m.restDaysWorked,
       publicHolidaysWorked: 0,
       unpaidAbsenceDays: m.absentDays,
+      // daysWorked includes rest days worked, so the engine must not derive the absence divisor from it.
+      workingDaysInMonth: m.days.filter((d) => !d.restDay).length,
     },
     payslipLines: lines,
     bankCredit: m.bank ? { amount: m.bank.creditAmount, date: m.bank.creditDate } : null,
@@ -125,6 +127,14 @@ export function substitute(
   }
   out.lowConfidenceFields = low;
   return out;
+}
+
+/**
+ * Outcome of one month for a count by case type: the verdict, with "+late" when the engine's paidLate is true
+ * (salary or overtime pay after its deadline). A late month is counted by paidLate, not by the verdict.
+ */
+export function monthOutcome(r: MonthResult): string {
+  return r.paidLate ? `${r.verdict}+late` : r.verdict;
 }
 
 export { computeMonth };

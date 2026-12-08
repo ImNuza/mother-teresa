@@ -1,0 +1,47 @@
+{
+  "task": "read-doc",
+  "model": "claude-haiku-5-5",
+  "text": "{\"fields\":{\"workerName\":{\"value\":\"KAMAL MOLLAKHAN\",\"confidence\":0.95},\"employerName\":{\"value\":\"OAKMERE PROCESS ENGINEERING PTE LTD\",\"confidence\":0.95},\"occupation\":{\"value\":\"General worker\",\"confidence\":0.95},\"basicMonthlySalary\":{\"value\":770.00,\"confidence\":0.95},\"fixedMonthlyAllowances\":{\"value\":200.00,\"confidence\":0.95},\"fixedMonthlySalary\":{\"value\":970.00,\"confidence\":0.95},\"housingDeduction\":{\"value\":80.00,\"confidence\":0.9},\"otherMonthlyDeductions\":{\"value\":120.00,\"confidence\":0.9}}}",
+  "json": {
+    "fields": {
+      "workerName": {
+        "value": "KAMAL MOLLAKHAN",
+        "confidence": 0.95
+      },
+      "employerName": {
+        "value": "OAKMERE PROCESS ENGINEERING PTE LTD",
+        "confidence": 0.95
+      },
+      "occupation": {
+        "value": "General worker",
+        "confidence": 0.95
+      },
+      "basicMonthlySalary": {
+        "value": 770,
+        "confidence": 0.95
+      },
+      "fixedMonthlyAllowances": {
+        "value": 200,
+        "confidence": 0.95
+      },
+      "fixedMonthlySalary": {
+        "value": 970,
+        "confidence": 0.95
+      },
+      "housingDeduction": {
+        "value": 80,
+        "confidence": 0.9
+      },
+      "otherMonthlyDeductions": {
+        "value": 120,
+        "confidence": 0.9
+      }
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 250
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T04:54:22.413Z"
+}

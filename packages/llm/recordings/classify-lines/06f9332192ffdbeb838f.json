@@ -1,0 +1,63 @@
+{
+  "task": "classify-lines",
+  "model": "claude-haiku-5-5",
+  "text": "{\"lines\":[{\"index\":0,\"category\":\"basic_salary\",\"confidence\":1,\"reason\":\"Labelled basic salary payment\"},{\"index\":1,\"category\":\"fixed_allowance\",\"confidence\":0.8,\"reason\":\"Recurring site allowance, a fixed allowance payment\"},{\"index\":2,\"category\":\"fixed_allowance\",\"confidence\":0.7,\"reason\":\"Meal allowance is a fixed allowance payment\"},{\"index\":3,\"category\":\"rest_day_pay\",\"confidence\":0.9,\"reason\":\"Sunday work is rest day work payment\"},{\"index\":4,\"category\":\"overtime_pay\",\"confidence\":1,\"reason\":\"Overtime hours and rate payment\"},{\"index\":5,\"category\":\"deduction_accommodation\",\"confidence\":0.95,\"reason\":\"Accommodation deduction is housing charge\"},{\"index\":6,\"category\":\"deduction_amenities\",\"confidence\":0.85,\"reason\":\"Utilities are services the worker accepted\"},{\"index\":7,\"category\":\"deduction_absence\",\"confidence\":1,\"reason\":\"No-pay leave for one day not worked\"}]}",
+  "json": {
+    "lines": [
+      {
+        "index": 0,
+        "category": "basic_salary",
+        "confidence": 1,
+        "reason": "Labelled basic salary payment"
+      },
+      {
+        "index": 1,
+        "category": "fixed_allowance",
+        "confidence": 0.8,
+        "reason": "Recurring site allowance, a fixed allowance payment"
+      },
+      {
+        "index": 2,
+        "category": "fixed_allowance",
+        "confidence": 0.7,
+        "reason": "Meal allowance is a fixed allowance payment"
+      },
+      {
+        "index": 3,
+        "category": "rest_day_pay",
+        "confidence": 0.9,
+        "reason": "Sunday work is rest day work payment"
+      },
+      {
+        "index": 4,
+        "category": "overtime_pay",
+        "confidence": 1,
+        "reason": "Overtime hours and rate payment"
+      },
+      {
+        "index": 5,
+        "category": "deduction_accommodation",
+        "confidence": 0.95,
+        "reason": "Accommodation deduction is housing charge"
+      },
+      {
+        "index": 6,
+        "category": "deduction_amenities",
+        "confidence": 0.85,
+        "reason": "Utilities are services the worker accepted"
+      },
+      {
+        "index": 7,
+        "category": "deduction_absence",
+        "confidence": 1,
+        "reason": "No-pay leave for one day not worked"
+      }
+    ]
+  },
+  "usage": {
+    "inputTokens": 1542,
+    "outputTokens": 368
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T04:54:25.733Z"
+}

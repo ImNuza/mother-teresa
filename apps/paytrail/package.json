@@ -16,6 +16,8 @@
     "@fontsource/noto-sans-myanmar": "^5.3.1",
     "@fontsource/noto-sans-tamil": "^5.3.1",
     "@mt/llm": "workspace:*",
+    "@mt/pay-rules": "workspace:*",
+    "@mt/sample-docs": "workspace:*",
     "@mt/schemas": "workspace:*",
     "next": "^16.5.1",
     "react": "^19.3.1",

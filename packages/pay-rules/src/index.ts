@@ -21,6 +21,8 @@ export {
   MAX_DAY_HOURS,
   MAX_MONTH_OVERTIME,
   WEEK_NORMAL_HOURS,
+  MAX_CLEAR_DAY_HOURS,
+  estimateWorkingDays,
   type MonthInput,
   type MonthResult,
   type DayEntry,

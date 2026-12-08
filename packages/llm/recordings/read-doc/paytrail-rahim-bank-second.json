@@ -1,0 +1,31 @@
+{
+  "task": "read-doc",
+  "model": "claude-sonnet-5-5",
+  "text": "{\"fields\":{\"creditAmount\":{\"value\":700.00,\"confidence\":0.98},\"creditDate\":{\"value\":\"2026-12-16\",\"confidence\":0.97},\"payerName\":{\"value\":\"QUILLBROOK CONSTRUCTION PTE LTD\",\"confidence\":0.96},\"accountLast4\":{\"value\":\"4821\",\"confidence\":0.97}}}",
+  "json": {
+    "fields": {
+      "creditAmount": {
+        "value": 700,
+        "confidence": 0.98
+      },
+      "creditDate": {
+        "value": "2026-12-16",
+        "confidence": 0.97
+      },
+      "payerName": {
+        "value": "QUILLBROOK CONSTRUCTION PTE LTD",
+        "confidence": 0.96
+      },
+      "accountLast4": {
+        "value": "4821",
+        "confidence": 0.97
+      }
+    }
+  },
+  "usage": {
+    "inputTokens": 2279,
+    "outputTokens": 124
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T04:58:38.915Z"
+}

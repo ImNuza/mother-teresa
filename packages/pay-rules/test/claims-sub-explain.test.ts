@@ -37,7 +37,7 @@ describe("claimDeadlines", () => {
 
   it("cites rules on each line", () => {
     const r = claimDeadlines({ salaryDueDate: "2026-12-07", today: "2026-12-08", stillEmployed: true });
-    expect(r.lines.map((l) => l.ruleId)).toEqual(["principal_claim", "tadm_claim"]);
+    expect(r.lines.map((l) => l.ruleId)).toEqual(["principal_claim", "principal_claim", "tadm_claim"]);
   });
 });
 

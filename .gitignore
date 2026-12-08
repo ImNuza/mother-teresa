@@ -20,3 +20,6 @@ build/
 # Generated sample documents (rebuild with: pnpm --filter @mt/sample-docs generate)
 packages/sample-docs/out/docs/
 # Raw model responses of the experiments stay local if large
+
+# Files that next dev writes on its own
+apps/*/AGENTS.md

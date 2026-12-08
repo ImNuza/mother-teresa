@@ -1,0 +1,31 @@
+{
+  "task": "read-doc",
+  "model": "claude-haiku-5-5",
+  "text": "{\"fields\":{\"creditAmount\":{\"value\":912.44,\"confidence\":0.95},\"creditDate\":{\"value\":\"2026-12-07\",\"confidence\":0.9},\"payerName\":{\"value\":\"OAKMERE PROCESS ENGINEERING PTE. LTD.\",\"confidence\":0.92},\"accountLast4\":{\"value\":\"7311\",\"confidence\":0.93}}}",
+  "json": {
+    "fields": {
+      "creditAmount": {
+        "value": 912.44,
+        "confidence": 0.95
+      },
+      "creditDate": {
+        "value": "2026-12-07",
+        "confidence": 0.9
+      },
+      "payerName": {
+        "value": "OAKMERE PROCESS ENGINEERING PTE. LTD.",
+        "confidence": 0.92
+      },
+      "accountLast4": {
+        "value": "7311",
+        "confidence": 0.93
+      }
+    }
+  },
+  "usage": {
+    "inputTokens": 2279,
+    "outputTokens": 127
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T04:54:25.037Z"
+}

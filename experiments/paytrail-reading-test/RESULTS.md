@@ -179,7 +179,9 @@ Notes:
 - The two readings use the same prompt and image, so they are not fully independent. Agreement can hide a shared mistake, as error 1 shows.
 - The calibration split had zero wrong critical values for the mid model, so the threshold rule had nothing to learn from. The gate result rests on very few errors.
 - The verdict-flip step covers 7 test documents, substitutes one document at a time and takes the line classification as perfect.
-- Possible mismatch between the generator and `@mt/pay-rules`, not investigated: on the true inputs (with my mapping of payslip lines to categories), `computeMonth` says `overpaid` for 10 and `underpaid` for 3 of the 39 `paid_correctly` months, and `paid_in_full` for 4 of the 6 `late_payment` months. Details are in `results/summary.json` (`safety.verdictFlips.engineVerdictOnTruthByCaseType`).
+- The engine on the true inputs (with my mapping of payslip lines to categories; the mapping now passes `workingDaysInMonth` = the days of the month that are not rest days): `computeMonth` says `paid_in_full` for 28 and `overpaid` for 11 of the 39 `paid_correctly` months, and none `underpaid`. For the 6 `late_payment` months it says `paid_in_full` for 5 and `underpaid` for 1, and the engine's `paidLate` is true for all 6 (a late month is counted by `paidLate`, not by the verdict). Details are in `results/summary.json` (`safety.verdictFlips.engineVerdictOnTruthByCaseType`, which counts verdicts only).
+  - Remaining cause of the 11 `overpaid` months: the sample generator cuts unpaid absence from basic pay only and rounds the hourly rate to cents first. The engine cuts absence from basic pay plus fixed allowances. So these "paid correctly" sample months are S$1.76 to S$11.21 above what the engine requires. All 11 have unpaid absence and a fixed allowance. The engine is the authority. The generator was not changed, because that would change the test images after the model had read them.
+  - The 1 `underpaid` late month (W035, October 2026) is correct: its dormitory deduction (S$230) is above the 25% cap on its pay (S$222.59).
 
 ## Files
 

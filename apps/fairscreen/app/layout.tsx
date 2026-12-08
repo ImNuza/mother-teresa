@@ -7,6 +7,7 @@ import "@fontsource/ibm-plex-mono/400.css";
 import "@fontsource/ibm-plex-mono/500.css";
 import "./globals.css";
 import { SwRegister } from "@/components/SwRegister";
+import { Header } from "@/components/Header";
 
 export const metadata: Metadata = {
   title: "FairScreen",
@@ -24,6 +25,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <body>
+        <Header />
         {children}
         <SwRegister />
       </body>

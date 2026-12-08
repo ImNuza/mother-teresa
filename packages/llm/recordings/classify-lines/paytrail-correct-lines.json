@@ -1,0 +1,39 @@
+{
+  "task": "classify-lines",
+  "model": "claude-haiku-5-5",
+  "text": "{\"lines\":[{\"index\":0,\"category\":\"basic_salary\",\"confidence\":0.99,\"reason\":\"Labelled basic salary payment\"},{\"index\":1,\"category\":\"fixed_allowance\",\"confidence\":0.95,\"reason\":\"Transport allowance is a fixed recurring allowance\"},{\"index\":2,\"category\":\"overtime_pay\",\"confidence\":0.98,\"reason\":\"Overtime pay payment\"},{\"index\":3,\"category\":\"deduction_accommodation\",\"confidence\":0.95,\"reason\":\"Accommodation deduction is housing charged to worker\"}]}",
+  "json": {
+    "lines": [
+      {
+        "index": 0,
+        "category": "basic_salary",
+        "confidence": 0.99,
+        "reason": "Labelled basic salary payment"
+      },
+      {
+        "index": 1,
+        "category": "fixed_allowance",
+        "confidence": 0.95,
+        "reason": "Transport allowance is a fixed recurring allowance"
+      },
+      {
+        "index": 2,
+        "category": "overtime_pay",
+        "confidence": 0.98,
+        "reason": "Overtime pay payment"
+      },
+      {
+        "index": 3,
+        "category": "deduction_accommodation",
+        "confidence": 0.95,
+        "reason": "Accommodation deduction is housing charged to worker"
+      }
+    ]
+  },
+  "usage": {
+    "inputTokens": 1456,
+    "outputTokens": 190
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T04:56:56.555Z"
+}

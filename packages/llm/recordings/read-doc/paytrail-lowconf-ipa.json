@@ -1,0 +1,47 @@
+{
+  "task": "read-doc",
+  "model": "claude-sonnet-5-5",
+  "text": "{\"fields\":{\"workerName\":{\"value\":\"ZAW THET PAING\",\"confidence\":0.97},\"employerName\":{\"value\":\"TORVANNE STEEL WORKS PTE LTD\",\"confidence\":0.97},\"occupation\":{\"value\":\"Steel rebar worker\",\"confidence\":0.97},\"basicMonthlySalary\":{\"value\":700.00,\"confidence\":0.97},\"fixedMonthlyAllowances\":{\"value\":0.00,\"confidence\":0.96},\"fixedMonthlySalary\":{\"value\":700.00,\"confidence\":0.97},\"housingDeduction\":{\"value\":100.00,\"confidence\":0.97},\"otherMonthlyDeductions\":{\"value\":20.00,\"confidence\":0.96}}}",
+  "json": {
+    "fields": {
+      "workerName": {
+        "value": "ZAW THET PAING",
+        "confidence": 0.97
+      },
+      "employerName": {
+        "value": "TORVANNE STEEL WORKS PTE LTD",
+        "confidence": 0.97
+      },
+      "occupation": {
+        "value": "Steel rebar worker",
+        "confidence": 0.97
+      },
+      "basicMonthlySalary": {
+        "value": 700,
+        "confidence": 0.97
+      },
+      "fixedMonthlyAllowances": {
+        "value": 0,
+        "confidence": 0.96
+      },
+      "fixedMonthlySalary": {
+        "value": 700,
+        "confidence": 0.97
+      },
+      "housingDeduction": {
+        "value": 100,
+        "confidence": 0.97
+      },
+      "otherMonthlyDeductions": {
+        "value": 20,
+        "confidence": 0.96
+      }
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 246
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T04:57:02.063Z"
+}

@@ -1,0 +1,33 @@
+{
+  "task": "classify-lines",
+  "model": "claude-haiku-5-5",
+  "text": "{\"lines\":[{\"index\":0,\"category\":\"basic_salary\",\"confidence\":0.98,\"reason\":\"Labelled basic salary payment, clearly base wages.\"},{\"index\":1,\"category\":\"overtime_pay\",\"confidence\":0.95,\"reason\":\"Labelled overtime pay, a payment for extra hours worked.\"},{\"index\":2,\"category\":\"unclear\",\"confidence\":0.9,\"reason\":\"Vague label 'Deduction for other' hides the actual nature of the deduction.\"}]}",
+  "json": {
+    "lines": [
+      {
+        "index": 0,
+        "category": "basic_salary",
+        "confidence": 0.98,
+        "reason": "Labelled basic salary payment, clearly base wages."
+      },
+      {
+        "index": 1,
+        "category": "overtime_pay",
+        "confidence": 0.95,
+        "reason": "Labelled overtime pay, a payment for extra hours worked."
+      },
+      {
+        "index": 2,
+        "category": "unclear",
+        "confidence": 0.9,
+        "reason": "Vague label 'Deduction for other' hides the actual nature of the deduction."
+      }
+    ]
+  },
+  "usage": {
+    "inputTokens": 1440,
+    "outputTokens": 163
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T04:58:34.937Z"
+}

@@ -38,7 +38,9 @@ export interface HoursTotals {
   restDaysWorkedHalfOrLess?: number; // 1 day's basic pay each
   publicHolidaysWorked: number; // 1 extra day's basic pay each; overtime on that day must be inside overtimeHours
   unpaidAbsenceDays?: number;
-  workingDaysInMonth?: number; // default daysWorked + unpaidAbsenceDays
+  // daysWorked counts work days only: not rest days or public holidays worked.
+  // Default when unpaidAbsenceDays > 0: estimated from the salary period and daysPerWeek (flag working_days_estimated).
+  workingDaysInMonth?: number;
 }
 
 export type PayslipLine = PayLine & { category: PayLineCategory };
@@ -78,7 +80,9 @@ export type FlagCode =
   | "no_payslip"
   | "reimbursement_excluded"
   | "workman_not_covered"
-  | "rule_not_verified";
+  | "rule_not_verified"
+  | "working_days_estimated"
+  | "day_hours_unclear";
 
 export interface Flag {
   code: FlagCode;
@@ -107,6 +111,8 @@ export interface MonthResult {
   requiredGross: number;
   allowedDeductions: number;
   flaggedDeductions: number;
+  // Part of flaggedDeductions that fits under the 50% total cap. Only this part lowers requiredNetIfFlaggedAllowed.
+  flaggedDeductionsWithinCap?: number;
   disallowedDeductions: number;
   requiredNet: number;
   requiredNetIfFlaggedAllowed: number;
@@ -119,6 +125,8 @@ export interface MonthResult {
     salaryDaysLate: number | null; // null = unknown
     overtimeDaysLate: number | null;
   };
+  // true when a payment was received and the salary or the overtime pay came after its deadline. The verdict does not change.
+  paidLate: boolean;
   daysWorked: number;
   normalHours: number | null; // null for totals input
   overtimeHours: number;
@@ -146,7 +154,11 @@ interface HoursSummary {
   unpaidAbsenceDays: number;
   workingDaysInMonth: number;
   longDays: { date: string; hours: number }[];
+  unclearDays: { date: string; hours: number }[];
+  workingDaysEstimated?: { days: number; restWeekdays: string };
 }
+
+export const MAX_CLEAR_DAY_HOURS = 16;
 
 const workedHours = (d: DayEntry): number => {
   if (!d.start || !d.end) return 0;
@@ -170,6 +182,7 @@ const summarizeLog = (log: HoursLog, dpw: number): HoursSummary => {
     unpaidAbsenceDays: 0,
     workingDaysInMonth: 0,
     longDays: [],
+    unclearDays: [],
   };
   const weekNormal = new Map<string, number>();
   let workdayOt = 0;
@@ -177,7 +190,12 @@ const summarizeLog = (log: HoursLog, dpw: number): HoursSummary => {
   let phOt = 0;
   let normal = 0;
   for (const d of log.days) {
-    const h = workedHours(d);
+    let h = workedHours(d);
+    // Same start and end, or more than 16 hours: most likely a misread time. Count 0 hours and ask for a check.
+    if (d.start && d.end && (parseTime(d.start) === parseTime(d.end) || h > MAX_CLEAR_DAY_HOURS)) {
+      s.unclearDays.push({ date: d.date, hours: h });
+      h = 0;
+    }
     if (h > MAX_DAY_HOURS) s.longDays.push({ date: d.date, hours: h });
     if (d.type === "work") {
       s.workingDaysInMonth++;
@@ -222,11 +240,27 @@ const summarizeLog = (log: HoursLog, dpw: number): HoursSummary => {
   return s;
 };
 
-const summarizeTotals = (t: HoursTotals): HoursSummary => {
+// Working days in the salary period from the calendar: Sunday is the rest day for a 6-day week,
+// Saturday and Sunday for a 5-day week, half of Saturday for a 5.5-day week.
+export const estimateWorkingDays = (period: { start: string; end: string }, daysPerWeek: number): { days: number; restWeekdays: string } => {
+  const sunWeight = Math.min(1, Math.max(0, 7 - daysPerWeek));
+  const satWeight = Math.min(1, Math.max(0, 6 - daysPerWeek));
+  const n = daysBetween(period.start, period.end) + 1;
+  let days = 0;
+  for (let i = 0; i < n; i++) {
+    const dow = new Date(`${addDays(period.start, i)}T00:00:00Z`).getUTCDay();
+    days += 1 - (dow === 0 ? sunWeight : dow === 6 ? satWeight : 0);
+  }
+  const restWeekdays = satWeight === 0 ? (sunWeight === 0 ? "none" : "Sunday") : satWeight < 1 ? "Sunday and half of Saturday" : "Saturday and Sunday";
+  return { days: Math.round(days * 100) / 100, restWeekdays };
+};
+
+const summarizeTotals = (t: HoursTotals, period: { start: string; end: string }, dpw: number): HoursSummary => {
   for (const [k, v] of Object.entries(t)) {
     if (k !== "kind" && v !== undefined && (typeof v !== "number" || !Number.isFinite(v) || v < 0)) throw new Error(`Hours total ${k} must be a number of 0 or more.`);
   }
   const absence = t.unpaidAbsenceDays ?? 0;
+  const est = t.workingDaysInMonth === undefined && absence > 0 ? estimateWorkingDays(period, dpw) : undefined;
   return {
     daysWorked: t.daysWorked,
     normalHours: null,
@@ -237,8 +271,10 @@ const summarizeTotals = (t: HoursTotals): HoursSummary => {
     publicHolidaysWorked: t.publicHolidaysWorked,
     extraOvertimeLines: t.overtimeHours > 0 ? [{ label: "Overtime", hours: t.overtimeHours, ruleId: "overtime_rate" }] : [],
     unpaidAbsenceDays: absence,
-    workingDaysInMonth: t.workingDaysInMonth ?? t.daysWorked + absence,
+    workingDaysInMonth: t.workingDaysInMonth ?? est?.days ?? t.daysWorked + absence,
     longDays: [],
+    unclearDays: [],
+    workingDaysEstimated: est,
   };
 };
 
@@ -272,7 +308,7 @@ export const computeMonth = (input: MonthInput): MonthResult => {
       if (d.date < salaryPeriod.start || d.date > salaryPeriod.end) throw new Error(`Day ${d.date} is outside the salary period.`);
     }
   }
-  const h = input.hours.kind === "log" ? summarizeLog(input.hours, dpw) : summarizeTotals(input.hours);
+  const h = input.hours.kind === "log" ? summarizeLog(input.hours, dpw) : summarizeTotals(input.hours, salaryPeriod, dpw);
 
   // 1. Fixed monthly salary, cut for unpaid absence.
   lines.push({ label: "Fixed monthly salary", amount: fixed, formula: `${money(basic)} basic + ${money(ipa.fixedMonthlyAllowances)} fixed allowances`, ruleId: "wp_fixed_salary" });
@@ -285,6 +321,9 @@ export const computeMonth = (input: MonthInput): MonthResult => {
       formula: `-(${money(fixed)} / ${num(wd)} working days x ${num(h.unpaidAbsenceDays)} days)`,
       ruleId: "incomplete_month",
     });
+    if (h.workingDaysEstimated) {
+      flags.push({ code: "working_days_estimated", severity: "warning", message: `The working days in this salary period were estimated from the calendar: ${num(h.workingDaysEstimated.days)} days, with ${h.workingDaysEstimated.restWeekdays} as rest days. Check this number.`, ruleId: "incomplete_month", values: { days: num(h.workingDaysEstimated.days), restDays: h.workingDaysEstimated.restWeekdays } });
+    }
     flags.push({ code: "rule_not_verified", severity: "info", message: "The formula for unpaid absence is not checked against MOM's page. Check it with a case officer.", ruleId: "incomplete_month" });
   }
 
@@ -427,7 +466,12 @@ export const computeMonth = (input: MonthInput): MonthResult => {
     if (d.allowed > 0) lines.push({ label: `Allowed deduction: ${d.label}`, amount: -d.allowed, formula: `-${money(d.allowed)} of ${money(d.amount)} on the payslip`, ruleId: d.ruleId });
   }
   const requiredNet = round2(requiredGross - allowedDeductions);
-  const requiredNetIfFlaggedAllowed = round2(requiredNet - flaggedDeductions);
+  // If the flagged amounts were allowed, the capped categories still stop at the 50% total cap.
+  const cappedFlagged = sum(capped.map((d) => d.flagged));
+  const cappedAllowedNow = sum(capped.map((d) => d.allowed));
+  const capRoom = Math.max(0, limits.total - cappedAllowedNow);
+  const flaggedDeductionsWithinCap = round2(flaggedDeductions - cappedFlagged + Math.min(cappedFlagged, capRoom));
+  const requiredNetIfFlaggedAllowed = round2(requiredNet - flaggedDeductionsWithinCap);
 
   // 7. Paid.
   const reimb = round2(sum(input.payslipLines.filter((l) => l.side === "payment" && l.category === "reimbursement").map((l) => l.amount)));
@@ -453,7 +497,10 @@ export const computeMonth = (input: MonthInput): MonthResult => {
     if (credit.method === "cash" && input.livesInDormitory) flags.push({ code: "cash_in_dormitory", severity: "warning", message: "You live in a dormitory, so your salary must go into your bank account. Cash is not allowed.", ruleId: "payment_method" });
   }
 
+  const paidLate = credit !== null && ((salaryDaysLate ?? 0) > 0 || (overtimeDaysLate ?? 0) > 0);
+
   // 9. Hours limits.
+  for (const d of h.unclearDays) flags.push({ code: "day_hours_unclear", severity: "warning", message: `Check the hours for ${d.date}. The start and end times give ${num(d.hours)} hours, so the day is counted as 0 hours.`, ruleId: "max_hours", values: { date: d.date, hours: num(d.hours) } });
   for (const d of h.longDays) flags.push({ code: "day_over_12_hours", severity: "warning", message: `On ${d.date} you worked ${num(d.hours)} hours. The limit is 12 hours a day.`, ruleId: "max_hours", values: { date: d.date, hours: num(d.hours) } });
   if (h.overtimeHours > MAX_MONTH_OVERTIME) flags.push({ code: "overtime_over_72", severity: "warning", message: `You worked ${num(h.overtimeHours)} overtime hours. The limit is 72 hours a month unless MOM gave an exemption. All hours must still be paid.`, ruleId: "max_hours", values: { hours: num(h.overtimeHours) } });
 
@@ -481,6 +528,7 @@ export const computeMonth = (input: MonthInput): MonthResult => {
     requiredGross,
     allowedDeductions,
     flaggedDeductions,
+    flaggedDeductionsWithinCap,
     disallowedDeductions,
     requiredNet,
     requiredNetIfFlaggedAllowed,
@@ -488,6 +536,7 @@ export const computeMonth = (input: MonthInput): MonthResult => {
     difference,
     differenceIfFlaggedAllowed,
     latePayment: { salaryDueDate: sDue, overtimeDueDate: oDue, salaryDaysLate, overtimeDaysLate },
+    paidLate,
     daysWorked: h.daysWorked,
     normalHours: h.normalHours === null ? null : round2(h.normalHours),
     overtimeHours: round2(h.overtimeHours),

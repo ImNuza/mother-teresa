@@ -1,0 +1,105 @@
+{
+  "task": "read-doc",
+  "model": "claude-haiku-5-5",
+  "text": "{\"fields\":{\"employerName\":{\"value\":\"Oakmere Process Engineering Pte Ltd\",\"confidence\":0.95},\"employeeName\":{\"value\":\"Kamal Mollakhan\",\"confidence\":0.95},\"paymentDate\":{\"value\":\"2026-12-07\",\"confidence\":0.9},\"salaryPeriodStart\":{\"value\":\"2026-11-01\",\"confidence\":0.95},\"salaryPeriodEnd\":{\"value\":\"2026-11-30\",\"confidence\":0.95},\"basicSalary\":{\"value\":770.00,\"confidence\":0.95},\"allowancesTotal\":{\"value\":200.00,\"confidence\":0.95},\"additionalPaymentsTotal\":{\"value\":59.24,\"confidence\":0.95},\"overtimeHours\":{\"value\":38,\"confidence\":0.95},\"overtimePay\":{\"value\":114.00,\"confidence\":0.95},\"deductionsTotal\":{\"value\":230.80,\"confidence\":0.95},\"netPay\":{\"value\":912.44,\"confidence\":0.95}},\"lines\":[{\"label\":\"Basic salary\",\"amount\":770.00,\"side\":\"payment\"},{\"label\":\"Site allowance\",\"amount\":110.00,\"side\":\"payment\"},{\"label\":\"Meal allowance\",\"amount\":90.00,\"side\":\"payment\"},{\"label\":\"Sunday work\",\"amount\":59.24,\"side\":\"payment\"},{\"label\":\"Overtime (Hours: 38, Rate: 3.00)\",\"amount\":114.00,\"side\":\"payment\"},{\"label\":\"Accommodation\",\"amount\":80.00,\"side\":\"deduction\"},{\"label\":\"Utilities\",\"amount\":120.00,\"side\":\"deduction\"},{\"label\":\"No-pay leave (1 day)\",\"amount\":30.80,\"side\":\"deduction\"}]}",
+  "json": {
+    "fields": {
+      "employerName": {
+        "value": "Oakmere Process Engineering Pte Ltd",
+        "confidence": 0.95
+      },
+      "employeeName": {
+        "value": "Kamal Mollakhan",
+        "confidence": 0.95
+      },
+      "paymentDate": {
+        "value": "2026-12-07",
+        "confidence": 0.9
+      },
+      "salaryPeriodStart": {
+        "value": "2026-11-01",
+        "confidence": 0.95
+      },
+      "salaryPeriodEnd": {
+        "value": "2026-11-30",
+        "confidence": 0.95
+      },
+      "basicSalary": {
+        "value": 770,
+        "confidence": 0.95
+      },
+      "allowancesTotal": {
+        "value": 200,
+        "confidence": 0.95
+      },
+      "additionalPaymentsTotal": {
+        "value": 59.24,
+        "confidence": 0.95
+      },
+      "overtimeHours": {
+        "value": 38,
+        "confidence": 0.95
+      },
+      "overtimePay": {
+        "value": 114,
+        "confidence": 0.95
+      },
+      "deductionsTotal": {
+        "value": 230.8,
+        "confidence": 0.95
+      },
+      "netPay": {
+        "value": 912.44,
+        "confidence": 0.95
+      }
+    },
+    "lines": [
+      {
+        "label": "Basic salary",
+        "amount": 770,
+        "side": "payment"
+      },
+      {
+        "label": "Site allowance",
+        "amount": 110,
+        "side": "payment"
+      },
+      {
+        "label": "Meal allowance",
+        "amount": 90,
+        "side": "payment"
+      },
+      {
+        "label": "Sunday work",
+        "amount": 59.24,
+        "side": "payment"
+      },
+      {
+        "label": "Overtime (Hours: 38, Rate: 3.00)",
+        "amount": 114,
+        "side": "payment"
+      },
+      {
+        "label": "Accommodation",
+        "amount": 80,
+        "side": "deduction"
+      },
+      {
+        "label": "Utilities",
+        "amount": 120,
+        "side": "deduction"
+      },
+      {
+        "label": "No-pay leave (1 day)",
+        "amount": 30.8,
+        "side": "deduction"
+      }
+    ]
+  },
+  "usage": {
+    "inputTokens": 4388,
+    "outputTokens": 580
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T04:54:23.166Z"
+}

@@ -1,5 +1,6 @@
 import type { MonthResult } from "./month.ts";
 import type { PayCard } from "./payCard.ts";
+import { RULES } from "./rules.ts";
 import { money, num, rate4 } from "./util.ts";
 
 export interface Sentence {
@@ -38,6 +39,9 @@ export const TEMPLATES = {
   overtime_over_72: "You worked {hours} overtime hours. The legal limit is 72 hours a month.",
   day_over_12_hours: "On {date} you worked {hours} hours. The legal limit is 12 hours a day.",
   cash_in_dormitory: "You live in a dormitory, so your salary must go into your bank account.",
+  rule_not_verified: "One rule in this calculation is not yet checked against the Ministry of Manpower page: {rule}.",
+  working_days_estimated: "The working days in this month are estimated from the calendar: {days} days. Check this number.",
+  day_hours_unclear: "Check the hours for {date}. They are not counted.",
 } as const;
 
 export type SentenceKey = keyof typeof TEMPLATES;
@@ -72,6 +76,7 @@ export const explain = (result: MonthResult, card: PayCard, opts: { month?: stri
   }
 
   // Problems found in the deductions and the dates.
+  const unverified = new Set<string>();
   for (const f of result.flags) {
     const v = f.values ?? {};
     if (f.code === "deduction_banned") out.push(s("deduction_banned", { label: v.label, amount: v.amount }));
@@ -83,6 +88,12 @@ export const explain = (result: MonthResult, card: PayCard, opts: { month?: stri
     else if (f.code === "overtime_over_72") out.push(s("overtime_over_72", { hours: v.hours }));
     else if (f.code === "day_over_12_hours") out.push(s("day_over_12_hours", { date: v.date, hours: v.hours }));
     else if (f.code === "cash_in_dormitory") out.push(s("cash_in_dormitory"));
+    else if (f.code === "working_days_estimated") out.push(s("working_days_estimated", { days: v.days }));
+    else if (f.code === "day_hours_unclear") out.push(s("day_hours_unclear", { date: v.date }));
+    else if (f.code === "rule_not_verified" && !unverified.has(f.ruleId)) {
+      unverified.add(f.ruleId);
+      out.push(s("rule_not_verified", { rule: RULES[f.ruleId]?.title ?? f.ruleId }));
+    }
   }
 
   const received = !result.flags.some((f) => f.code === "not_received");

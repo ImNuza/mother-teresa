@@ -1,0 +1,47 @@
+{
+  "task": "read-doc",
+  "model": "claude-sonnet-5-5",
+  "text": "{\"fields\":{\"workerName\":{\"value\":\"RAHIM UDDIN TALUKMIA\",\"confidence\":0.97},\"employerName\":{\"value\":\"QUILLBROOK CONSTRUCTION PTE LTD\",\"confidence\":0.97},\"occupation\":{\"value\":\"Construction worker\",\"confidence\":0.97},\"basicMonthlySalary\":{\"value\":600.00,\"confidence\":0.97},\"fixedMonthlyAllowances\":{\"value\":0.00,\"confidence\":0.96},\"fixedMonthlySalary\":{\"value\":600.00,\"confidence\":0.97},\"housingDeduction\":{\"value\":0.00,\"confidence\":0.96},\"otherMonthlyDeductions\":{\"value\":0.00,\"confidence\":0.96}}}",
+  "json": {
+    "fields": {
+      "workerName": {
+        "value": "RAHIM UDDIN TALUKMIA",
+        "confidence": 0.97
+      },
+      "employerName": {
+        "value": "QUILLBROOK CONSTRUCTION PTE LTD",
+        "confidence": 0.97
+      },
+      "occupation": {
+        "value": "Construction worker",
+        "confidence": 0.97
+      },
+      "basicMonthlySalary": {
+        "value": 600,
+        "confidence": 0.97
+      },
+      "fixedMonthlyAllowances": {
+        "value": 0,
+        "confidence": 0.96
+      },
+      "fixedMonthlySalary": {
+        "value": 600,
+        "confidence": 0.97
+      },
+      "housingDeduction": {
+        "value": 0,
+        "confidence": 0.96
+      },
+      "otherMonthlyDeductions": {
+        "value": 0,
+        "confidence": 0.96
+      }
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 254
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T04:58:05.985Z"
+}

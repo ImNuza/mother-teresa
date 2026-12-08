@@ -1,0 +1,85 @@
+{
+  "task": "read-doc",
+  "model": "claude-sonnet-5-5",
+  "text": "{\"fields\":{\"employerName\":{\"value\":\"BRINDLEMOOR BUILDERS PTE LTD\",\"confidence\":0.98},\"employeeName\":{\"value\":\"Arun Velmurugar\",\"confidence\":0.97},\"paymentDate\":{\"value\":\"2026-12-05\",\"confidence\":0.97},\"salaryPeriodStart\":{\"value\":\"2026-11-01\",\"confidence\":0.98},\"salaryPeriodEnd\":{\"value\":\"2026-11-30\",\"confidence\":0.98},\"basicSalary\":{\"value\":850.00,\"confidence\":0.98},\"allowancesTotal\":{\"value\":50.00,\"confidence\":0.98},\"additionalPaymentsTotal\":{\"value\":0.00,\"confidence\":0.97},\"overtimeHours\":{\"value\":40,\"confidence\":0.97},\"overtimePay\":{\"value\":267.60,\"confidence\":0.97},\"deductionsTotal\":{\"value\":150.00,\"confidence\":0.98},\"netPay\":{\"value\":1017.60,\"confidence\":0.98}},\"lines\":[{\"label\":\"Basic salary\",\"amount\":850.00,\"side\":\"payment\"},{\"label\":\"Transport allowance\",\"amount\":50.00,\"side\":\"payment\"},{\"label\":\"Overtime pay\",\"amount\":267.60,\"side\":\"payment\"},{\"label\":\"Accommodation\",\"amount\":150.00,\"side\":\"deduction\"}]}",
+  "json": {
+    "fields": {
+      "employerName": {
+        "value": "BRINDLEMOOR BUILDERS PTE LTD",
+        "confidence": 0.98
+      },
+      "employeeName": {
+        "value": "Arun Velmurugar",
+        "confidence": 0.97
+      },
+      "paymentDate": {
+        "value": "2026-12-05",
+        "confidence": 0.97
+      },
+      "salaryPeriodStart": {
+        "value": "2026-11-01",
+        "confidence": 0.98
+      },
+      "salaryPeriodEnd": {
+        "value": "2026-11-30",
+        "confidence": 0.98
+      },
+      "basicSalary": {
+        "value": 850,
+        "confidence": 0.98
+      },
+      "allowancesTotal": {
+        "value": 50,
+        "confidence": 0.98
+      },
+      "additionalPaymentsTotal": {
+        "value": 0,
+        "confidence": 0.97
+      },
+      "overtimeHours": {
+        "value": 40,
+        "confidence": 0.97
+      },
+      "overtimePay": {
+        "value": 267.6,
+        "confidence": 0.97
+      },
+      "deductionsTotal": {
+        "value": 150,
+        "confidence": 0.98
+      },
+      "netPay": {
+        "value": 1017.6,
+        "confidence": 0.98
+      }
+    },
+    "lines": [
+      {
+        "label": "Basic salary",
+        "amount": 850,
+        "side": "payment"
+      },
+      {
+        "label": "Transport allowance",
+        "amount": 50,
+        "side": "payment"
+      },
+      {
+        "label": "Overtime pay",
+        "amount": 267.6,
+        "side": "payment"
+      },
+      {
+        "label": "Accommodation",
+        "amount": 150,
+        "side": "deduction"
+      }
+    ]
+  },
+  "usage": {
+    "inputTokens": 4388,
+    "outputTokens": 458
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T04:56:54.889Z"
+}

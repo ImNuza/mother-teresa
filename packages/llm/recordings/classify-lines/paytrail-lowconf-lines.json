@@ -1,0 +1,45 @@
+{
+  "task": "classify-lines",
+  "model": "claude-haiku-5-5",
+  "text": "{\"lines\":[{\"index\":0,\"category\":\"basic_salary\",\"confidence\":0.99,\"reason\":\"Labelled basic salary payment, clearly base pay.\"},{\"index\":1,\"category\":\"rest_day_pay\",\"confidence\":0.97,\"reason\":\"Labelled rest day pay, matches rest day payment category.\"},{\"index\":2,\"category\":\"overtime_pay\",\"confidence\":0.97,\"reason\":\"Labelled overtime pay, matches overtime category.\"},{\"index\":3,\"category\":\"deduction_accommodation\",\"confidence\":0.95,\"reason\":\"Accommodation deduction is housing or dormitory charge.\"},{\"index\":4,\"category\":\"deduction_amenities\",\"confidence\":0.85,\"reason\":\"Utilities deduction is a utilities service charge, not housing.\"}]}",
+  "json": {
+    "lines": [
+      {
+        "index": 0,
+        "category": "basic_salary",
+        "confidence": 0.99,
+        "reason": "Labelled basic salary payment, clearly base pay."
+      },
+      {
+        "index": 1,
+        "category": "rest_day_pay",
+        "confidence": 0.97,
+        "reason": "Labelled rest day pay, matches rest day payment category."
+      },
+      {
+        "index": 2,
+        "category": "overtime_pay",
+        "confidence": 0.97,
+        "reason": "Labelled overtime pay, matches overtime category."
+      },
+      {
+        "index": 3,
+        "category": "deduction_accommodation",
+        "confidence": 0.95,
+        "reason": "Accommodation deduction is housing or dormitory charge."
+      },
+      {
+        "index": 4,
+        "category": "deduction_amenities",
+        "confidence": 0.85,
+        "reason": "Utilities deduction is a utilities service charge, not housing."
+      }
+    ]
+  },
+  "usage": {
+    "inputTokens": 1472,
+    "outputTokens": 260
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T04:57:06.415Z"
+}

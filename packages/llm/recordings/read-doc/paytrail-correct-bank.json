@@ -1,0 +1,31 @@
+{
+  "task": "read-doc",
+  "model": "claude-sonnet-5-5",
+  "text": "{\"fields\":{\"creditAmount\":{\"value\":1017.60,\"confidence\":0.97},\"creditDate\":{\"value\":\"2026-12-05\",\"confidence\":0.95},\"payerName\":{\"value\":\"BRINDLEMOOR BUILDERS PTE LTD\",\"confidence\":0.97},\"accountLast4\":{\"value\":\"3307\",\"confidence\":0.97}}}",
+  "json": {
+    "fields": {
+      "creditAmount": {
+        "value": 1017.6,
+        "confidence": 0.97
+      },
+      "creditDate": {
+        "value": "2026-12-05",
+        "confidence": 0.95
+      },
+      "payerName": {
+        "value": "BRINDLEMOOR BUILDERS PTE LTD",
+        "confidence": 0.97
+      },
+      "accountLast4": {
+        "value": "3307",
+        "confidence": 0.97
+      }
+    }
+  },
+  "usage": {
+    "inputTokens": 2279,
+    "outputTokens": 124
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T04:56:52.887Z"
+}

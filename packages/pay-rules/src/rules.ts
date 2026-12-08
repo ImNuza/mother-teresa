@@ -9,6 +9,8 @@ export interface Rule {
   url: string;
   // false = not checked against the source in the research. The interface must say "check this rule with MOM's page".
   verified: boolean;
+  // What to check before the rule is relied on. Set when verified is false.
+  note?: string;
 }
 
 const EA = "https://sso.agc.gov.sg/Act/EmA1968";
@@ -205,10 +207,11 @@ const list: Rule[] = [
   {
     id: "tadm_claim",
     title: "Salary claim at TADM",
-    plain: "You can file a salary claim for mediation at the Tripartite Alliance for Dispute Management: within 1 year after the problem started if you still work there, or within 6 months after your last day of work.",
+    plain: "You can file a salary claim for mediation at the Tripartite Alliance for Dispute Management: within 1 year after the problem started if you still work there. If you left, within 6 months after your last day of work, and the engine shows the earlier of that date and 1 year after the salary became due.",
     source: "Tripartite Alliance for Dispute Management: File a claim for mediation",
     url: "https://tal.sg/tadm/eservices/employees-file-employment-claim",
-    verified: true,
+    verified: false,
+    note: "check the TADM page",
   },
 ];
 

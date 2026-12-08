@@ -155,7 +155,7 @@ describe("public holiday", () => {
 
 describe("unpaid absence", () => {
   it("cuts the fixed salary with salary / working days x days absent", () => {
-    const r = computeMonth(clean({ hours: { kind: "totals", daysWorked: 24, overtimeHours: 0, restDaysWorked: 0, publicHolidaysWorked: 0, unpaidAbsenceDays: 2 }, bankCredit: { amount: 553.85, date: "2026-12-05" } }));
+    const r = computeMonth(clean({ hours: { kind: "totals", daysWorked: 24, overtimeHours: 0, restDaysWorked: 0, publicHolidaysWorked: 0, unpaidAbsenceDays: 2, workingDaysInMonth: 26 }, bankCredit: { amount: 553.85, date: "2026-12-05" } }));
     const l = r.lines.find((x) => x.ruleId === "incomplete_month");
     expect(l?.amount).toBe(-46.15);
     expect(l?.formula).toContain("26 working days");
@@ -171,7 +171,7 @@ describe("unpaid absence", () => {
 
   it("does not take a payslip absence line off twice", () => {
     const r = computeMonth(clean({
-      hours: { kind: "totals", daysWorked: 24, overtimeHours: 0, restDaysWorked: 0, publicHolidaysWorked: 0, unpaidAbsenceDays: 2 },
+      hours: { kind: "totals", daysWorked: 24, overtimeHours: 0, restDaysWorked: 0, publicHolidaysWorked: 0, unpaidAbsenceDays: 2, workingDaysInMonth: 26 },
       payslipLines: [pay("Basic", 600, "basic_salary"), ded("No pay leave", 46.15, "deduction_absence")],
       bankCredit: { amount: 553.85, date: "2026-12-05" },
     }));

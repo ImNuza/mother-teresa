@@ -1,0 +1,80 @@
+{
+  "task": "read-doc",
+  "model": "claude-sonnet-5-5",
+  "text": "{\"fields\":{\"employerName\":{\"value\":\"QUILLBROOK CONSTRUCTION PTE LTD\",\"confidence\":0.97},\"employeeName\":{\"value\":\"Rahim Uddin Talukmia\",\"confidence\":0.96},\"paymentDate\":{\"value\":\"2026-12-07\",\"confidence\":0.95},\"salaryPeriodStart\":{\"value\":\"2026-11-01\",\"confidence\":0.96},\"salaryPeriodEnd\":{\"value\":\"2026-11-30\",\"confidence\":0.96},\"basicSalary\":{\"value\":600.00,\"confidence\":0.97},\"allowancesTotal\":{\"value\":0.00,\"confidence\":0.96},\"additionalPaymentsTotal\":{\"value\":0.00,\"confidence\":0.96},\"overtimeHours\":{\"value\":52,\"confidence\":0.96},\"overtimePay\":{\"value\":150.00,\"confidence\":0.96},\"deductionsTotal\":{\"value\":50.00,\"confidence\":0.97},\"netPay\":{\"value\":700.00,\"confidence\":0.97}},\"lines\":[{\"label\":\"Basic salary\",\"amount\":600.00,\"side\":\"payment\"},{\"label\":\"Overtime pay\",\"amount\":150.00,\"side\":\"payment\"},{\"label\":\"Deduction for other\",\"amount\":50.00,\"side\":\"deduction\"}]}",
+  "json": {
+    "fields": {
+      "employerName": {
+        "value": "QUILLBROOK CONSTRUCTION PTE LTD",
+        "confidence": 0.97
+      },
+      "employeeName": {
+        "value": "Rahim Uddin Talukmia",
+        "confidence": 0.96
+      },
+      "paymentDate": {
+        "value": "2026-12-07",
+        "confidence": 0.95
+      },
+      "salaryPeriodStart": {
+        "value": "2026-11-01",
+        "confidence": 0.96
+      },
+      "salaryPeriodEnd": {
+        "value": "2026-11-30",
+        "confidence": 0.96
+      },
+      "basicSalary": {
+        "value": 600,
+        "confidence": 0.97
+      },
+      "allowancesTotal": {
+        "value": 0,
+        "confidence": 0.96
+      },
+      "additionalPaymentsTotal": {
+        "value": 0,
+        "confidence": 0.96
+      },
+      "overtimeHours": {
+        "value": 52,
+        "confidence": 0.96
+      },
+      "overtimePay": {
+        "value": 150,
+        "confidence": 0.96
+      },
+      "deductionsTotal": {
+        "value": 50,
+        "confidence": 0.97
+      },
+      "netPay": {
+        "value": 700,
+        "confidence": 0.97
+      }
+    },
+    "lines": [
+      {
+        "label": "Basic salary",
+        "amount": 600,
+        "side": "payment"
+      },
+      {
+        "label": "Overtime pay",
+        "amount": 150,
+        "side": "payment"
+      },
+      {
+        "label": "Deduction for other",
+        "amount": 50,
+        "side": "deduction"
+      }
+    ]
+  },
+  "usage": {
+    "inputTokens": 4388,
+    "outputTokens": 436
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T04:58:29.245Z"
+}

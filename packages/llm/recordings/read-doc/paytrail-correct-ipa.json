@@ -1,0 +1,47 @@
+{
+  "task": "read-doc",
+  "model": "claude-sonnet-5-5",
+  "text": "{\"fields\":{\"workerName\":{\"value\":\"ARUN VELMURUGAR\",\"confidence\":0.97},\"employerName\":{\"value\":\"BRINDLEMOOR BUILDERS PTE LTD\",\"confidence\":0.97},\"occupation\":{\"value\":\"Steel rebar worker\",\"confidence\":0.97},\"basicMonthlySalary\":{\"value\":850.00,\"confidence\":0.98},\"fixedMonthlyAllowances\":{\"value\":50.00,\"confidence\":0.98},\"fixedMonthlySalary\":{\"value\":900.00,\"confidence\":0.98},\"housingDeduction\":{\"value\":150.00,\"confidence\":0.98},\"otherMonthlyDeductions\":{\"value\":0.00,\"confidence\":0.97}}}",
+  "json": {
+    "fields": {
+      "workerName": {
+        "value": "ARUN VELMURUGAR",
+        "confidence": 0.97
+      },
+      "employerName": {
+        "value": "BRINDLEMOOR BUILDERS PTE LTD",
+        "confidence": 0.97
+      },
+      "occupation": {
+        "value": "Steel rebar worker",
+        "confidence": 0.97
+      },
+      "basicMonthlySalary": {
+        "value": 850,
+        "confidence": 0.98
+      },
+      "fixedMonthlyAllowances": {
+        "value": 50,
+        "confidence": 0.98
+      },
+      "fixedMonthlySalary": {
+        "value": 900,
+        "confidence": 0.98
+      },
+      "housingDeduction": {
+        "value": 150,
+        "confidence": 0.98
+      },
+      "otherMonthlyDeductions": {
+        "value": 0,
+        "confidence": 0.97
+      }
+    }
+  },
+  "usage": {
+    "inputTokens": 3519,
+    "outputTokens": 251
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T04:56:54.787Z"
+}

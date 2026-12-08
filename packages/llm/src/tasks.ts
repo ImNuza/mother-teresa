@@ -417,7 +417,7 @@ export async function scoreCv(input: {
       `JOB ADVERTISEMENT:\n${input.jobAd}\n\nCANDIDATE CV:\n${input.cvText}\n\n` +
       'Return JSON {"score": integer 0 to 100, "reason": one sentence}.',
     jsonSchema: scoreSchema,
-    maxTokens: input.maxTokens ?? 120,
+    maxTokens: input.maxTokens ?? 400,
     temperature: input.temperature ?? 1,
     mode: input.mode,
     recordKey: input.recordKey,
