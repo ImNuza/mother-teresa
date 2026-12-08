@@ -83,11 +83,38 @@ const num = (v: FieldValue | undefined): number => (typeof v === "number" ? v : 
 
 // IPA "other" deductions (meals, utilities, transport) read as amenities would use up the housing amount.
 // When the housing amount is already used, an amenities line that fits the IPA "other" amount is taken as declared "other".
+/**
+ * The approval letter is the anchor for allowances too. When the allowance lines on the payslip together equal
+ * the fixed monthly allowances declared on the IPA, each of them is a fixed allowance, whatever the classifier
+ * called it. Without this, a declared allowance that the classifier calls "other allowance" is counted twice.
+ */
+export function reconcileAllowances<T extends { side: string; amount: number; category: PayLineCategory }>(lines: T[], fixedAllowances: number): T[] {
+  const isAllowance = (l: T) => l.side === "payment" && (l.category === "fixed_allowance" || l.category === "other_allowance");
+  const sum = lines.filter(isAllowance).reduce((a, l) => a + l.amount, 0);
+  if (fixedAllowances <= 0 || Math.abs(sum - fixedAllowances) > 0.005) return lines;
+  return lines.map((l) => (isAllowance(l) && l.category === "other_allowance" ? { ...l, category: "fixed_allowance" as PayLineCategory } : l));
+}
+
+const VAGUE_WORDS = ["other", "others", "misc", "miscellaneous", "sundry", "sundries", "adjustment", "adj", "claim", "deduction", "deduct", "deductions", "total", "less", "for", "site", "etc"];
+
+/** True when a pay line label says nothing about what the money is for ("Deduction for other", "Misc", "Site claim"). */
+export function isVagueLabel(label: string): boolean {
+  const words = label.toLowerCase().replace(/[^a-z ]/g, " ").split(/\s+/).filter(Boolean);
+  return words.length === 0 || words.every((w) => VAGUE_WORDS.includes(w));
+}
+
 export function reconcileDeductions(lines: PayslipLine[], housing: number, other: number): { lines: PayslipLine[]; notes: Map<number, string> } {
   const notes = new Map<number, string>();
   let housingLeft = housing - lines.filter((l) => l.side === "deduction" && l.category === "deduction_accommodation").reduce((a, l) => a + l.amount, 0);
   let otherLeft = other - lines.filter((l) => l.side === "deduction" && (l.category === "deduction_other_with_consent" || l.category === "deduction_cooperative")).reduce((a, l) => a + l.amount, 0);
   const out = lines.map((l, i) => {
+    // A named deduction (for example "Transport") that the classifier could not place, and that fits the
+    // other deductions declared on the approval letter, is a declared deduction. A vague name never passes.
+    if (l.side === "deduction" && l.category === "unclear" && !isVagueLabel(l.label) && l.amount <= otherLeft + 0.005) {
+      otherLeft -= l.amount;
+      notes.set(i, "Named deduction that matches the other deductions declared on the IPA");
+      return { ...l, category: "deduction_other_with_consent" as PayLineCategory };
+    }
     if (l.side !== "deduction" || l.category !== "deduction_amenities") return l;
     if (l.amount <= housingLeft + 0.005) {
       housingLeft -= l.amount;
@@ -181,7 +208,7 @@ export function buildCase(workerId: string, month: string, docs: DocResult[], ga
     return { ...l, category: cat };
   });
   const rec = reconcileDeductions(lines, ipaValues.housingDeduction, ipaValues.otherMonthlyDeductions);
-  lines = rec.lines;
+  lines = reconcileAllowances(rec.lines, ipaValues.fixedMonthlyAllowances);
   // No payslip: take the deductions declared on the IPA as taken, so the bank credit is compared with the declared net.
   const assumed: PayslipLine[] = [];
   if (!slipDoc) {
@@ -205,7 +232,14 @@ export function buildCase(workerId: string, month: string, docs: DocResult[], ga
       note: rec.notes.get(i),
     };
   });
+  // The approval letter is the anchor: when the housing, amenities and consented deductions on the payslip
+  // together fit the amounts declared on the IPA, the classifier's own doubt about which of those three
+  // categories a line belongs to does not change the result, so it does not need a person.
+  const DECLARED: PayLineCategory[] = ["deduction_accommodation", "deduction_amenities", "deduction_other_with_consent"];
+  const declaredSum = lines.filter((l) => l.side === "deduction" && DECLARED.includes(l.category)).reduce((a, l) => a + l.amount, 0);
+  const anchored = declaredSum <= ipaValues.housingDeduction + ipaValues.otherMonthlyDeductions + 0.005;
   for (const lv of lineViews) {
+    if (anchored && DECLARED.includes(lv.category)) continue;
     if (!lv.edited && lv.side === "deduction" && lv.category !== "unclear" && lv.confidence < gate.threshold) {
       low.push(`payslip.line.${lv.index}`);
       checks.push(`deduction "${lv.label}": category unsure (${Math.round(lv.confidence * 100)}%)`);

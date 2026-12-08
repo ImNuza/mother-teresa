@@ -50,6 +50,7 @@ img { display: block; max-width: 100%; }
 .money { font-variant-numeric: tabular-nums; font-weight: 800; letter-spacing: -0.03em; white-space: nowrap; line-height: 1; }
 .money-cur { font-size: 0.42em; font-weight: 700; letter-spacing: 0; margin-right: 0.12em; vertical-align: 0.9em; opacity: 0.75; }
 .money-xl { font-size: var(--num-xl); }
+.money-lg { font-size: 1.75rem; }
 .money-l { font-size: 2.25rem; }
 .money-m { font-size: 1.5rem; }
 .money-sign { margin-right: 0.05em; }
@@ -377,6 +378,21 @@ img { display: block; max-width: 100%; }
 .ev-head .ev-table { background: transparent; }
 .ev-table th, .ev-table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); }
 .ev-head .ev-table th, .ev-head .ev-table td { border-color: rgba(42, 29, 0, 0.2); }
+.ev-kicker { font-weight: 700; font-size: 0.9375rem; }
+.ev-sub { font-size: 0.9375rem; line-height: 1.4; margin-top: 6px; }
+.ev-warn { border-left: 4px solid var(--amber); background: var(--ink-2); border-radius: 0 12px 12px 0; padding: 12px 14px; line-height: 1.45; }
+.ev-card { background: var(--ink-2); border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 12px; }
+.ev-card p { margin: 0; line-height: 1.45; }
+.ev-card .ev-table { background: transparent; }
+.ev-table small, .ev-bar small { opacity: 0.7; font-weight: 400; }
+.ev-two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.ev-cap { font-size: 0.875rem; opacity: 0.8; line-height: 1.3; margin-top: 2px; }
+.ev-bar-top { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+.ev-track { position: relative; height: 14px; border-radius: 7px; background: rgba(255, 255, 255, 0.08); margin: 6px 0 4px; }
+.ev-fill { position: absolute; inset: 0 auto 0 0; border-radius: 7px; background: var(--amber); }
+.ev-ci { position: absolute; top: 5px; height: 4px; background: #fff; border-radius: 2px; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.5); }
+.ev-bar-note { font-size: 0.8125rem; opacity: 0.7; }
+.ev-limits { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; line-height: 1.4; font-size: 0.9375rem; }
 
 /* ---------- desktop: phone column in the centre, tabs as a side panel ---------- */
 @media (min-width: 980px) {

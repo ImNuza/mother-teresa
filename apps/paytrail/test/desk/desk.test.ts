@@ -150,3 +150,40 @@ describe("project seed", () => {
     expect(drift).toEqual(["green", "amber", "red"]);
   });
 });
+
+import { isVagueLabel, reconcileDeductions as reconcileForTest } from "../../lib/desk/compute";
+
+describe("named deductions against the approval letter", () => {
+  it("knows a vague label from a named one", () => {
+    for (const l of ["Deduction for other", "LESS MISC", "Site claim", "Sundry", "Adjustment", "TOTAL DEDUCT", "Others"]) expect(isVagueLabel(l)).toBe(true);
+    for (const l of ["Transport", "LESS TRANSPORT", "Meals", "Utilities"]) expect(isVagueLabel(l)).toBe(false);
+  });
+  it("accepts an unclear named deduction that fits the declared amount, and never a vague one", () => {
+    const lines = [
+      { label: "LESS TRANSPORT", amount: 30, side: "deduction", category: "unclear" },
+      { label: "Misc", amount: 20, side: "deduction", category: "unclear" },
+    ] as never[];
+    const out = reconcileForTest(lines, 0, 60).lines as { category: string }[];
+    expect(out[0].category).toBe("deduction_other_with_consent");
+    expect(out[1].category).toBe("unclear");
+    const tooBig = reconcileForTest(lines, 0, 10).lines as { category: string }[];
+    expect(tooBig[0].category).toBe("unclear");
+  });
+});
+
+import { reconcileAllowances } from "../../lib/desk/compute";
+
+describe("allowances against the approval letter", () => {
+  const lines = [
+    { label: "Transport allowance", amount: 100, side: "payment", category: "fixed_allowance" },
+    { label: "Attendance allowance", amount: 30, side: "payment", category: "other_allowance" },
+  ] as never[];
+  it("treats allowance lines that add up to the declared amount as fixed allowances", () => {
+    const out = reconcileAllowances(lines, 130) as { category: string }[];
+    expect(out.map((l) => l.category)).toEqual(["fixed_allowance", "fixed_allowance"]);
+  });
+  it("leaves the lines alone when they do not add up to the declared amount", () => {
+    const out = reconcileAllowances(lines, 100) as { category: string }[];
+    expect(out[1].category).toBe("other_allowance");
+  });
+});

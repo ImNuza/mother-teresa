@@ -249,6 +249,9 @@ export function DeskApp({ gate }: { gate: Gate }) {
                 <p className="d-fine">
                   True owed amount = the same rules engine applied to the true document values. {honest.wrongFlagged} wrong results were caught by the check. Measured from the recorded run without officer edits{honest.wrongRows.length ? `. Wrong and not flagged: ${honest.wrongRows.join(", ")}` : ""}.
                 </p>
+                <p className="d-fine">
+                  Not an independent test: two rules that match payslip lines to the approval letter were written after a first look at this same sample. Before those rules the numbers were 24 within S$1, 21 sent to a check, 1 wrong and not flagged.
+                </p>
               </div>
             )}
           </section>

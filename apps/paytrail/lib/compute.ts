@@ -17,6 +17,7 @@ import {
 } from "@mt/pay-rules";
 import type { DocType } from "@mt/schemas";
 import type { DocState, State } from "./store";
+import { reconcileAllowances, reconcileDeductions } from "./desk/compute";
 
 const num = (d: DocState | undefined, name: string): number | null => {
   const v = d?.fields?.[name]?.value;
@@ -145,7 +146,12 @@ export function computeAll(s: State): Computed | null {
   const result = computeMonth({
     ipa,
     hours: h.hours,
-    payslipLines: ps?.classified ?? [],
+    // The approval letter is the anchor: payslip lines that match its declared allowances and deductions
+    // count as declared, whatever name the classifier gave them (same rule as the case desk).
+    payslipLines: reconcileAllowances(
+      reconcileDeductions(ps?.classified ?? [], ipa.housingDeduction, ipa.otherMonthlyDeductions).lines as NonNullable<DocState["classified"]>,
+      ipa.fixedMonthlyAllowances,
+    ),
     bankCredit: amount !== null && date ? { amount, date } : null,
     salaryPeriod: { start, end },
     lowConfidenceFields: lowFields,

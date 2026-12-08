@@ -1,5 +1,5 @@
 // Hand-written service worker. Bump VERSION to drop old caches.
-const VERSION = "v2";
+const VERSION = "v3";
 const SHELL = `shell-${VERSION}`;
 const STATIC = `static-${VERSION}`;
 const PRECACHE = ["/", "/offline", "/hours", "/pay-card", "/payday", "/claim", "/manifest.webmanifest", "/icons/icon-192.png", "/icons/icon-512.png"];
@@ -39,20 +39,19 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // Static files: cache first.
+  // Static files: network first, the cache only when the network fails.
+  // In development the file names do not change with the content, so cache first would serve old styles.
   if (url.pathname.startsWith("/_next/static/") || url.pathname.startsWith("/icons/") || /\.(?:css|js|woff2?|png|jpg|svg|ico)$/.test(url.pathname)) {
     event.respondWith(
-      caches.match(req).then(
-        (hit) =>
-          hit ||
-          fetch(req).then((res) => {
-            if (res.ok) {
-              const copy = res.clone();
-              caches.open(STATIC).then((c) => c.put(req, copy));
-            }
-            return res;
-          }),
-      ),
+      fetch(req)
+        .then((res) => {
+          if (res.ok) {
+            const copy = res.clone();
+            caches.open(STATIC).then((c) => c.put(req, copy));
+          }
+          return res;
+        })
+        .catch(() => caches.match(req).then((hit) => hit || Response.error())),
     );
   }
 });
