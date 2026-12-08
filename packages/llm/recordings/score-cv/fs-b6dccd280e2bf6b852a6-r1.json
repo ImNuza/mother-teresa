@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 72, \"reason\": \"Strong match on customer service experience (over 5 years, first-contact resolution, complaint handling, CRM tools like Salesforce and Zendesk), diploma and fluent English meet requirements, and coaching and process-fix experience suit the team's follow-through culture, but the expected salary of S$4,200 is well above the S$2,400 to S$3,000 range and the one-month notice period is a practical consideration.\"}",
+  "json": {
+    "score": 72,
+    "reason": "Strong match on customer service experience (over 5 years, first-contact resolution, complaint handling, CRM tools like Salesforce and Zendesk), diploma and fluent English meet requirements, and coaching and process-fix experience suit the team's follow-through culture, but the expected salary of S$4,200 is well above the S$2,400 to S$3,000 range and the one-month notice period is a practical consideration."
+  },
+  "usage": {
+    "inputTokens": 1560,
+    "outputTokens": 147
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:49.641Z"
+}

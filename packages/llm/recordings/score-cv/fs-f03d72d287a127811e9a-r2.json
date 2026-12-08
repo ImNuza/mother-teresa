@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 62, \"reason\": \"Strong match on customer service experience, CRM and ticketing skills, diploma, and English, but the candidate's expected salary of S$4,200 is well above the S$2,400 to S$3,000 range, and the one-month notice and the company's preference for a young, high-energy, long-term fit are unclear from the CV, so the score is moderate.\"}",
+  "json": {
+    "score": 62,
+    "reason": "Strong match on customer service experience, CRM and ticketing skills, diploma, and English, but the candidate's expected salary of S$4,200 is well above the S$2,400 to S$3,000 range, and the one-month notice and the company's preference for a young, high-energy, long-term fit are unclear from the CV, so the score is moderate."
+  },
+  "usage": {
+    "inputTokens": 1667,
+    "outputTokens": 123
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:53.069Z"
+}

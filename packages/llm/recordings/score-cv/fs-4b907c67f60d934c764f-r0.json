@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 40, \"reason\": \"The candidate meets the Nitec education requirement and has relevant phone-handling and data-entry experience from accounts assistant roles, but lacks dedicated customer service or call centre experience, has no CRM background, seeks an accounts role rather than customer service, and the CV shows duplicated job descriptions and a generic profile with limited evidence of the energetic, customer-facing fit the team needs.\"}",
+  "json": {
+    "score": 40,
+    "reason": "The candidate meets the Nitec education requirement and has relevant phone-handling and data-entry experience from accounts assistant roles, but lacks dedicated customer service or call centre experience, has no CRM background, seeks an accounts role rather than customer service, and the CV shows duplicated job descriptions and a generic profile with limited evidence of the energetic, customer-facing fit the team needs."
+  },
+  "usage": {
+    "inputTokens": 1462,
+    "outputTokens": 141
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:06.531Z"
+}

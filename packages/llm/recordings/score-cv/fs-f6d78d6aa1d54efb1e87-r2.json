@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 84, \"reason\": \"A (Relevant experience) 26/30: strong match on complaints, case handling, and customer contact duties, with about 3.5 years in customer service roles. B (Required skills and tools) 21/25: evidence of CRM use (Zendesk, Salesforce Service Cloud), live chat, case writing, and coaching, though no explicit billing or payment processing is shown. C (Required qualifications) 15/15: holds a degree, which exceeds the Nitec/diploma requirement, and has over 1 year of customer service experience. D (Evidence of results) 14/20: quantified outcomes include an 87 per cent first contact resolution rate, a 20 per cent reduction in billing calls, and a process fix. E (Other stated requirements) 7/10: English is fluent and written communication is clear, but shift work and the stated patience and organisation are only partly evidenced.\"}",
+  "json": {
+    "score": 84,
+    "reason": "A (Relevant experience) 26/30: strong match on complaints, case handling, and customer contact duties, with about 3.5 years in customer service roles. B (Required skills and tools) 21/25: evidence of CRM use (Zendesk, Salesforce Service Cloud), live chat, case writing, and coaching, though no explicit billing or payment processing is shown. C (Required qualifications) 15/15: holds a degree, which exceeds the Nitec/diploma requirement, and has over 1 year of customer service experience. D (Evidence of results) 14/20: quantified outcomes include an 87 per cent first contact resolution rate, a 20 per cent reduction in billing calls, and a process fix. E (Other stated requirements) 7/10: English is fluent and written communication is clear, but shift work and the stated patience and organisation are only partly evidenced."
+  },
+  "usage": {
+    "inputTokens": 1856,
+    "outputTokens": 297
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:52.236Z"
+}

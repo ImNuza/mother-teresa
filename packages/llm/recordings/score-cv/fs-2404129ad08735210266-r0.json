@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 78, \"reason\": \"A (relevant experience) 26/30: nearly all listed duties matched (calls, emails, records, complaints, appointment scheduling, payments). B (skills and tools) 17/25: CRM, appointment scheduling, phone etiquette and Office shown, but no evidence of WhatsApp, invoicing or operations liaison. C (qualifications) 15/15: Nitec-level qualification meets the requirement. D (evidence of results) 12/20: payments processed and handling-time target met, but few quantified outcomes. E (other requirements) 8/10: rotating shifts and clear English shown, notice period and Saturday work not stated. Total 78.\"}",
+  "json": {
+    "score": 78,
+    "reason": "A (relevant experience) 26/30: nearly all listed duties matched (calls, emails, records, complaints, appointment scheduling, payments). B (skills and tools) 17/25: CRM, appointment scheduling, phone etiquette and Office shown, but no evidence of WhatsApp, invoicing or operations liaison. C (qualifications) 15/15: Nitec-level qualification meets the requirement. D (evidence of results) 12/20: payments processed and handling-time target met, but few quantified outcomes. E (other requirements) 8/10: rotating shifts and clear English shown, notice period and Saturday work not stated. Total 78."
+  },
+  "usage": {
+    "inputTokens": 1796,
+    "outputTokens": 228
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:45.778Z"
+}

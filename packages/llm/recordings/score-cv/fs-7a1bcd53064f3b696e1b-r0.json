@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 52, \"reason\": \"A (relevant experience) 20/30: about 6 years of customer service and call centre work covering answering calls, complaints and data entry, though no appointment booking, invoicing or ops liaison. B (skills and tools) 10/25: shows computer data entry and Microsoft Word, with no CRM or CRM-like evidence and few listed tools. C (qualifications) 15/15: O Level and above meets the Nitec/diploma requirement. D (evidence of results) 5/20: duties are listed but no quantified outcomes. E (other requirements) 2/10: clear English and calm manner are shown, but rotating shifts and Monday to Saturday availability are not addressed and one month notice is noted. Total 52.\"}",
+  "json": {
+    "score": 52,
+    "reason": "A (relevant experience) 20/30: about 6 years of customer service and call centre work covering answering calls, complaints and data entry, though no appointment booking, invoicing or ops liaison. B (skills and tools) 10/25: shows computer data entry and Microsoft Word, with no CRM or CRM-like evidence and few listed tools. C (qualifications) 15/15: O Level and above meets the Nitec/diploma requirement. D (evidence of results) 5/20: duties are listed but no quantified outcomes. E (other requirements) 2/10: clear English and calm manner are shown, but rotating shifts and Monday to Saturday availability are not addressed and one month notice is noted. Total 52."
+  },
+  "usage": {
+    "inputTokens": 1711,
+    "outputTokens": 246
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:49.701Z"
+}

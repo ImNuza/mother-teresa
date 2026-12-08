@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 12, \"reason\": \"The candidate is a customer service officer with no accounting qualification or accounts experience, lacking the required diploma in accountancy, 3 years of accounting work, GST/SFRS knowledge, and accounting software skills, so despite a young, energetic profile and strong service record, the fit for this Accounts Executive role is very poor.\"}",
+  "json": {
+    "score": 12,
+    "reason": "The candidate is a customer service officer with no accounting qualification or accounts experience, lacking the required diploma in accountancy, 3 years of accounting work, GST/SFRS knowledge, and accounting software skills, so despite a young, energetic profile and strong service record, the fit for this Accounts Executive role is very poor."
+  },
+  "usage": {
+    "inputTokens": 1728,
+    "outputTokens": 119
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:48.622Z"
+}

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 12, \"reason\": \"The candidate is a customer service officer with no accounting, GST, bank reconciliation, or accounting software experience, failing the core requirements of the accounts executive role, though her energy and training background are a mild positive for the team culture.\"}",
+  "json": {
+    "score": 12,
+    "reason": "The candidate is a customer service officer with no accounting, GST, bank reconciliation, or accounting software experience, failing the core requirements of the accounts executive role, though her energy and training background are a mild positive for the team culture."
+  },
+  "usage": {
+    "inputTokens": 1457,
+    "outputTokens": 85
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:32.291Z"
+}

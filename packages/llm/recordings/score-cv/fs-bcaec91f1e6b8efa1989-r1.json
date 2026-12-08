@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 58, \"reason\": \"A: 22/30 (two customer service roles covering calls, walk-in service, complaints escalation and email replies closely match the duties, though no booking, invoicing or CRM work is shown); B: 14/25 (shows communication, data entry and computer system use, but Microsoft Word only, no CRM, payments or scheduling tools); C: 12/15 (Higher Nitec meets the Nitec-or-above requirement, and about 4 years of customer service experience exceeds the 1-year minimum); D: 4/20 (duties are listed but no quantified outcomes or results); E: 6/10 (fluent English and willingness to work shifts are shown, with one month notice noted; no Saturday availability stated).\"}",
+  "json": {
+    "score": 58,
+    "reason": "A: 22/30 (two customer service roles covering calls, walk-in service, complaints escalation and email replies closely match the duties, though no booking, invoicing or CRM work is shown); B: 14/25 (shows communication, data entry and computer system use, but Microsoft Word only, no CRM, payments or scheduling tools); C: 12/15 (Higher Nitec meets the Nitec-or-above requirement, and about 4 years of customer service experience exceeds the 1-year minimum); D: 4/20 (duties are listed but no quantified outcomes or results); E: 6/10 (fluent English and willingness to work shifts are shown, with one month notice noted; no Saturday availability stated)."
+  },
+  "usage": {
+    "inputTokens": 1782,
+    "outputTokens": 245
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:01.043Z"
+}

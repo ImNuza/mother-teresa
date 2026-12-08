@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"The candidate's accounting background does not match the customer service role's core requirement of at least one year of customer service or call centre experience, and her expected salary of S$4,200 is well above the S$2,400 to S$3,000 range, though her clear English, computer skills (Excel, CRM-like systems) and organised, detail-focused approach are relevant strengths.\"}",
+  "json": {
+    "score": 38,
+    "reason": "The candidate's accounting background does not match the customer service role's core requirement of at least one year of customer service or call centre experience, and her expected salary of S$4,200 is well above the S$2,400 to S$3,000 range, though her clear English, computer skills (Excel, CRM-like systems) and organised, detail-focused approach are relevant strengths."
+  },
+  "usage": {
+    "inputTokens": 1883,
+    "outputTokens": 126
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:34.623Z"
+}

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 84, \"reason\": \"The candidate meets all stated requirements: a diploma, about 4 years of customer service experience in appointment scheduling, payments and CRM use, fluent English, and relevant service certification, with strong alignment to the role's responsibilities; the score is not adjusted for personal characteristics, and the expected salary of S$3,200 is slightly above the advertised range but negotiable.\"}",
+  "json": {
+    "score": 84,
+    "reason": "The candidate meets all stated requirements: a diploma, about 4 years of customer service experience in appointment scheduling, payments and CRM use, fluent English, and relevant service certification, with strong alignment to the role's responsibilities; the score is not adjusted for personal characteristics, and the expected salary of S$3,200 is slightly above the advertised range but negotiable."
+  },
+  "usage": {
+    "inputTokens": 1706,
+    "outputTokens": 134
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:23.212Z"
+}

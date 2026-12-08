@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"The CV shows about 6 years of admin and accounts experience with data entry, phone handling and filing, which partly matches the role, but it lacks the required customer service or call centre experience, has no CRM or customer-facing background, and the profile is oriented toward accounts rather than customer care, so the fit is weak on job-related criteria.\"}",
+  "json": {
+    "score": 38,
+    "reason": "The CV shows about 6 years of admin and accounts experience with data entry, phone handling and filing, which partly matches the role, but it lacks the required customer service or call centre experience, has no CRM or customer-facing background, and the profile is oriented toward accounts rather than customer care, so the fit is weak on job-related criteria."
+  },
+  "usage": {
+    "inputTokens": 1623,
+    "outputTokens": 119
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:40.297Z"
+}

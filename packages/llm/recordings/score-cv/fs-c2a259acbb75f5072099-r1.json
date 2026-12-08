@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 88, \"reason\": \"A: 27/30 (strong overlap in contact-centre handling, complaints, case follow-up and coaching); B: 22/25 (Zendesk, Salesforce Service Cloud, live chat, case writing and complaint handling shown with evidence, CRM experience is an advantage and is covered); C: 15/15 (Diploma in Communication and Information Design meets the diploma-or-above requirement, English is fluent and written Mandarin is noted); D: 18/20 (87 per cent first contact resolution, 4.7/5 satisfaction, 20 per cent reduction in repeat billing calls, and a process fix from flagging a recurring fault); E: 6/10 (clear spoken and written English, organised case tracking and calm escalation handling shown, but no explicit evidence on rotating shifts or Monday to Saturday availability).\"}",
+  "json": {
+    "score": 88,
+    "reason": "A: 27/30 (strong overlap in contact-centre handling, complaints, case follow-up and coaching); B: 22/25 (Zendesk, Salesforce Service Cloud, live chat, case writing and complaint handling shown with evidence, CRM experience is an advantage and is covered); C: 15/15 (Diploma in Communication and Information Design meets the diploma-or-above requirement, English is fluent and written Mandarin is noted); D: 18/20 (87 per cent first contact resolution, 4.7/5 satisfaction, 20 per cent reduction in repeat billing calls, and a process fix from flagging a recurring fault); E: 6/10 (clear spoken and written English, organised case tracking and calm escalation handling shown, but no explicit evidence on rotating shifts or Monday to Saturday availability)."
+  },
+  "usage": {
+    "inputTokens": 1942,
+    "outputTokens": 291
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:44.525Z"
+}

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 35, \"reason\": \"The candidate has Nitec-level qualifications and relevant accounts and phone-handling experience, meeting the education and English requirements, but lacks any dedicated customer service or call centre role, shows no CRM or customer-facing complaint handling experience, and his profile reads as an accounts-focused job seeker rather than a clear fit for our customer service team.\"}",
+  "json": {
+    "score": 35,
+    "reason": "The candidate has Nitec-level qualifications and relevant accounts and phone-handling experience, meeting the education and English requirements, but lacks any dedicated customer service or call centre role, shows no CRM or customer-facing complaint handling experience, and his profile reads as an accounts-focused job seeker rather than a clear fit for our customer service team."
+  },
+  "usage": {
+    "inputTokens": 1571,
+    "outputTokens": 127
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:39.787Z"
+}

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 80, \"reason\": \"The candidate has about 4 years of relevant customer service, appointment scheduling, payments, CRM and complaint handling experience, plus a diploma and clear English, matching the role's core requirements, though her expected salary is above the advertised range and she has no stated CRM experience.\"}",
+  "json": {
+    "score": 80,
+    "reason": "The candidate has about 4 years of relevant customer service, appointment scheduling, payments, CRM and complaint handling experience, plus a diploma and clear English, matching the role's core requirements, though her expected salary is above the advertised range and she has no stated CRM experience."
+  },
+  "usage": {
+    "inputTokens": 1706,
+    "outputTokens": 101
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:23.022Z"
+}

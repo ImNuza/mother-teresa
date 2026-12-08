@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 42, \"reason\": \"The candidate has relevant invoicing, payment processing, and follow-up on overdue payments experience and holds a degree, but lacks the required at least one year of customer service or call centre experience, has no evident CRM or customer-facing channel experience, and her expected salary is above the advertised range.\"}",
+  "json": {
+    "score": 42,
+    "reason": "The candidate has relevant invoicing, payment processing, and follow-up on overdue payments experience and holds a degree, but lacks the required at least one year of customer service or call centre experience, has no evident CRM or customer-facing channel experience, and her expected salary is above the advertised range."
+  },
+  "usage": {
+    "inputTokens": 1707,
+    "outputTokens": 105
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:38.069Z"
+}

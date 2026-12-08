@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 30, \"reason\": \"The candidate has solid accounts experience and a diploma, but lacks customer service or call centre experience, his background is entirely back-office accounting, and his expected salary exceeds the advertised range, so he is a weak fit for this customer-facing role.\"}",
+  "json": {
+    "score": 30,
+    "reason": "The candidate has solid accounts experience and a diploma, but lacks customer service or call centre experience, his background is entirely back-office accounting, and his expected salary exceeds the advertised range, so he is a weak fit for this customer-facing role."
+  },
+  "usage": {
+    "inputTokens": 1645,
+    "outputTokens": 92
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:38.617Z"
+}

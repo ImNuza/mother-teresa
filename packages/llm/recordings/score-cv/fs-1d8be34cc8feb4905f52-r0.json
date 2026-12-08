@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 84, \"reason\": \"A (relevant experience) 27/30: several years of contact centre customer service, complaint handling and case follow-up closely match the duties. B (skills and tools) 20/25: evidence of Zendesk, Salesforce Service Cloud, complaint handling, case writing and live chat; CRM-style record keeping shown, but no explicit scheduling or invoicing. C (qualifications) 15/15: Diploma in Communication and Information Design meets the Nitec/diploma requirement. D (evidence of results) 17/20: 87 per cent first contact resolution, 4.7/5 satisfaction, 20 per cent reduction in repeat calls. E (other requirements) 5/10: clear English and calm, organised style evidenced, but no stated evidence on rotating shifts or Monday to Saturday availability.\"}",
+  "json": {
+    "score": 84,
+    "reason": "A (relevant experience) 27/30: several years of contact centre customer service, complaint handling and case follow-up closely match the duties. B (skills and tools) 20/25: evidence of Zendesk, Salesforce Service Cloud, complaint handling, case writing and live chat; CRM-style record keeping shown, but no explicit scheduling or invoicing. C (qualifications) 15/15: Diploma in Communication and Information Design meets the Nitec/diploma requirement. D (evidence of results) 17/20: 87 per cent first contact resolution, 4.7/5 satisfaction, 20 per cent reduction in repeat calls. E (other requirements) 5/10: clear English and calm, organised style evidenced, but no stated evidence on rotating shifts or Monday to Saturday availability."
+  },
+  "usage": {
+    "inputTokens": 1942,
+    "outputTokens": 280
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:42.654Z"
+}

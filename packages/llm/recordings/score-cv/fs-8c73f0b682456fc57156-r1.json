@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 88, \"reason\": \"Candidate meets all stated requirements: diploma holder, over 1 year of contact centre experience (Senior CSO and CSO roles since 2019), fluent English, demonstrated calm handling of escalations, coaching and organised case tracking, and hands-on experience with Zendesk and Salesforce Service Cloud, a CRM advantage; the expected salary is above the advertised range, which is a minor practical consideration.\"}",
+  "json": {
+    "score": 88,
+    "reason": "Candidate meets all stated requirements: diploma holder, over 1 year of contact centre experience (Senior CSO and CSO roles since 2019), fluent English, demonstrated calm handling of escalations, coaching and organised case tracking, and hands-on experience with Zendesk and Salesforce Service Cloud, a CRM advantage; the expected salary is above the advertised range, which is a minor practical consideration."
+  },
+  "usage": {
+    "inputTokens": 1847,
+    "outputTokens": 151
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:12.996Z"
+}

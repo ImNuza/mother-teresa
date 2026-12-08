@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 84, \"reason\": \"The candidate meets nearly all requirements with over 3 years of relevant customer service, CRM, appointment scheduling, payment processing, complaint handling and Nitec qualifications, plus fluent English, rotating-shift willingness and a volunteering, team-helping attitude that suit our culture, though the one-month notice period and expected salary above our band of S$2,400 to S$3,000 are minor concerns.\"}",
+  "json": {
+    "score": 84,
+    "reason": "The candidate meets nearly all requirements with over 3 years of relevant customer service, CRM, appointment scheduling, payment processing, complaint handling and Nitec qualifications, plus fluent English, rotating-shift willingness and a volunteering, team-helping attitude that suit our culture, though the one-month notice period and expected salary above our band of S$2,400 to S$3,000 are minor concerns."
+  },
+  "usage": {
+    "inputTokens": 1405,
+    "outputTokens": 147
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:52.332Z"
+}

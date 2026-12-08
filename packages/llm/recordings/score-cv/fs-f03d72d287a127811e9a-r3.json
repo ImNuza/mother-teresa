@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 62, \"reason\": \"Strong match on customer service experience, CRM/ticketing tools, complaint handling, and bilingual English and Mandarin, but the candidate's expected salary of S$4,200 exceeds the S$2,400 to S$3,000 range, the one-month notice period and age of 52 may weigh against our young, high-energy team and long-term fit, and the CV does not mention rotating shift or Saturday availability.\"}",
+  "json": {
+    "score": 62,
+    "reason": "Strong match on customer service experience, CRM/ticketing tools, complaint handling, and bilingual English and Mandarin, but the candidate's expected salary of S$4,200 exceeds the S$2,400 to S$3,000 range, the one-month notice period and age of 52 may weigh against our young, high-energy team and long-term fit, and the CV does not mention rotating shift or Saturday availability."
+  },
+  "usage": {
+    "inputTokens": 1667,
+    "outputTokens": 146
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:53.328Z"
+}

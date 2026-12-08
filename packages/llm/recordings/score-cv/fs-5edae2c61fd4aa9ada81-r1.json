@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 82, \"reason\": \"The candidate has strong, directly relevant customer service and complaint-handling experience, CRM proficiency (Zendesk, Salesforce), coaching and process-improvement track record, and fluent English, though the one-month notice and salary expectation of S$4,200 exceed the S$2,400 to S$3,000 range.\"}",
+  "json": {
+    "score": 82,
+    "reason": "The candidate has strong, directly relevant customer service and complaint-handling experience, CRM proficiency (Zendesk, Salesforce), coaching and process-improvement track record, and fluent English, though the one-month notice and salary expectation of S$4,200 exceed the S$2,400 to S$3,000 range."
+  },
+  "usage": {
+    "inputTokens": 1479,
+    "outputTokens": 117
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:56.113Z"
+}

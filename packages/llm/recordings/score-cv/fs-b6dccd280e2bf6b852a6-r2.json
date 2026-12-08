@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 72, \"reason\": \"The candidate meets the core requirements with a diploma, over five years of customer service experience, fluent English, strong CRM and case-tracking skills, and a track record of coaching and process improvement, but expected salary (S$4,200) is well above the advertised S$2,400 to S$3,000 range and one month's notice may delay the start.\"}",
+  "json": {
+    "score": 72,
+    "reason": "The candidate meets the core requirements with a diploma, over five years of customer service experience, fluent English, strong CRM and case-tracking skills, and a track record of coaching and process improvement, but expected salary (S$4,200) is well above the advertised S$2,400 to S$3,000 range and one month's notice may delay the start."
+  },
+  "usage": {
+    "inputTokens": 1560,
+    "outputTokens": 119
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:50.803Z"
+}

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 84, \"reason\": \"A: 27/30 (senior CS officer role with about 60 daily contacts, complaint handling and escalations closely match duties); B: 22/25 (Zendesk, Salesforce Service Cloud, live chat, case writing and complaint handling evidenced, CRM experience shown, no explicit billing/payment processing); C: 15/15 (Diploma meets requirement, and English fluency shown); D: 17/20 (87 per cent first contact resolution, 4.7/5 satisfaction, 20 per cent reduction in repeat calls); E: 3/10 (rotating shifts and Monday to Saturday availability not stated, only one month notice given).\"}",
+  "json": {
+    "score": 84,
+    "reason": "A: 27/30 (senior CS officer role with about 60 daily contacts, complaint handling and escalations closely match duties); B: 22/25 (Zendesk, Salesforce Service Cloud, live chat, case writing and complaint handling evidenced, CRM experience shown, no explicit billing/payment processing); C: 15/15 (Diploma meets requirement, and English fluency shown); D: 17/20 (87 per cent first contact resolution, 4.7/5 satisfaction, 20 per cent reduction in repeat calls); E: 3/10 (rotating shifts and Monday to Saturday availability not stated, only one month notice given)."
+  },
+  "usage": {
+    "inputTokens": 1942,
+    "outputTokens": 231
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:42.650Z"
+}

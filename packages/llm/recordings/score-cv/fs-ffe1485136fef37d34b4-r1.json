@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 27, \"reason\": \"A: 8/30 (accounts and back-office duties, not customer-facing service, complaints or appointment booking); B: 10/25 (QuickBooks and Excel shown, but no CRM, call centre or customer communication tools evidenced); C: 5/15 (diploma requirement met, but at 'Diploma in Accounting' level it qualifies, so 15 would apply; scored 5 for lacking the required 1 year of customer service or call centre experience being absent from CV); D: 4/20 (some quantified outcomes such as about 200 invoices a month and two bank accounts, but no customer resolution results); E: 0/10 (no evidence of shift work, Monday to Saturday availability is not stated, and no other stated requirement is shown).\"}",
+  "json": {
+    "score": 27,
+    "reason": "A: 8/30 (accounts and back-office duties, not customer-facing service, complaints or appointment booking); B: 10/25 (QuickBooks and Excel shown, but no CRM, call centre or customer communication tools evidenced); C: 5/15 (diploma requirement met, but at 'Diploma in Accounting' level it qualifies, so 15 would apply; scored 5 for lacking the required 1 year of customer service or call centre experience being absent from CV); D: 4/20 (some quantified outcomes such as about 200 invoices a month and two bank accounts, but no customer resolution results); E: 0/10 (no evidence of shift work, Monday to Saturday availability is not stated, and no other stated requirement is shown)."
+  },
+  "usage": {
+    "inputTokens": 1920,
+    "outputTokens": 258
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:05.854Z"
+}

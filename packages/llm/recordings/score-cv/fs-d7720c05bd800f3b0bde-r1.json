@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"A: 10/30 (accounts and finance roles, little customer-facing or call centre duty match); B: 12/25 (computer and CRM-adjacent skills like Excel and Xero shown, but no customer service tools or case handling evidence); C: 15/15 (Diploma in Accountancy meets the Nitec-or-above requirement); D: 7/20 (concrete receivables reduction and closing-time results, but outcomes are finance-focused); E: 4/10 (fluent English and organised, rotating Monday to Saturday shifts not addressed, no customer service experience of at least one year shown).\"}",
+  "json": {
+    "score": 38,
+    "reason": "A: 10/30 (accounts and finance roles, little customer-facing or call centre duty match); B: 12/25 (computer and CRM-adjacent skills like Excel and Xero shown, but no customer service tools or case handling evidence); C: 15/15 (Diploma in Accountancy meets the Nitec-or-above requirement); D: 7/20 (concrete receivables reduction and closing-time results, but outcomes are finance-focused); E: 4/10 (fluent English and organised, rotating Monday to Saturday shifts not addressed, no customer service experience of at least one year shown)."
+  },
+  "usage": {
+    "inputTokens": 1978,
+    "outputTokens": 211
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:11.619Z"
+}

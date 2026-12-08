@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"The candidate has a Nitec and relevant phone, invoice and data-entry experience, but no customer service or call centre role is listed, the CV targets an accounts role rather than this one, no CRM experience is shown, and the role's rotating shift and Saturday availability are not addressed.\"}",
+  "json": {
+    "score": 38,
+    "reason": "The candidate has a Nitec and relevant phone, invoice and data-entry experience, but no customer service or call centre role is listed, the CV targets an accounts role rather than this one, no CRM experience is shown, and the role's rotating shift and Saturday availability are not addressed."
+  },
+  "usage": {
+    "inputTokens": 1751,
+    "outputTokens": 104
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:33.356Z"
+}

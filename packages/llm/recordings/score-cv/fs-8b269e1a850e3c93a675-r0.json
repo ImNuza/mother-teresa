@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 78, \"reason\": \"A: 24/30 (customer calls, emails, records, complaints and appointment scheduling closely match the duties); B: 19/25 (CRM, scheduling, phone etiquette and payments shown, but no invoicing or recurring-problem work evidenced); C: 15/15 (Nitec and Higher Nitec meet the requirement); D: 13/20 (handling time target met and payments processed, but few quantified outcomes); E: 7/10 (rotating shift availability stated, Monday to Saturday not explicitly confirmed, one month notice noted).\"}",
+  "json": {
+    "score": 78,
+    "reason": "A: 24/30 (customer calls, emails, records, complaints and appointment scheduling closely match the duties); B: 19/25 (CRM, scheduling, phone etiquette and payments shown, but no invoicing or recurring-problem work evidenced); C: 15/15 (Nitec and Higher Nitec meet the requirement); D: 13/20 (handling time target met and payments processed, but few quantified outcomes); E: 7/10 (rotating shift availability stated, Monday to Saturday not explicitly confirmed, one month notice noted)."
+  },
+  "usage": {
+    "inputTokens": 1796,
+    "outputTokens": 198
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:44.767Z"
+}

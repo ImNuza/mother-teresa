@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 22, \"reason\": \"The candidate is a strong accounts professional with no customer service or call centre experience, a one-month notice period, and an expected salary of S$4,200 well above the S$2,400 to S$3,000 range, making poor fit for this customer-facing, fast-paced, entry-to-mid level role despite good English and CRM-adjacent software skills.\"}",
+  "json": {
+    "score": 22,
+    "reason": "The candidate is a strong accounts professional with no customer service or call centre experience, a one-month notice period, and an expected salary of S$4,200 well above the S$2,400 to S$3,000 range, making poor fit for this customer-facing, fast-paced, entry-to-mid level role despite good English and CRM-adjacent software skills."
+  },
+  "usage": {
+    "inputTokens": 1519,
+    "outputTokens": 123
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:02.444Z"
+}

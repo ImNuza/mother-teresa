@@ -111,3 +111,13 @@ describe("chat flow: a time card that could not be read", () => {
     expect(nextToAsk(s as unknown as State)).toBe("payslip");
   });
 });
+
+import { restDaysFromRows } from "../../lib/compute";
+
+describe("rest days from the day rows of a time card", () => {
+  const month = (worked: number[]) => Array.from({ length: 30 }, (_, i) => ({ day: i + 1, restDay: (i + 1) % 7 === 1, timeIn: (i + 1) % 7 !== 1 || worked.includes(i + 1) ? "08:00" : null }));
+  it("counts 0 when no rest day has a time in", () => expect(restDaysFromRows(month([]))).toBe(0));
+  it("counts the rest days that have a time in", () => expect(restDaysFromRows(month([1, 15]))).toBe(2));
+  it("gives null when the rows are not a full month", () => expect(restDaysFromRows(month([]).slice(0, 10))).toBeNull());
+  it("gives null with no rows", () => expect(restDaysFromRows(undefined)).toBeNull());
+});

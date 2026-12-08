@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 84, \"reason\": \"The candidate meets all stated requirements: a diploma, about 4 years of customer service experience (over the 1-year minimum), fluent English, CRM and scheduling experience, WSQ customer service certification, and relevant work on appointments, complaints, payments and records, though her expected salary sits slightly above the advertised range.\"}",
+  "json": {
+    "score": 84,
+    "reason": "The candidate meets all stated requirements: a diploma, about 4 years of customer service experience (over the 1-year minimum), fluent English, CRM and scheduling experience, WSQ customer service certification, and relevant work on appointments, complaints, payments and records, though her expected salary sits slightly above the advertised range."
+  },
+  "usage": {
+    "inputTokens": 1706,
+    "outputTokens": 117
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:23.096Z"
+}

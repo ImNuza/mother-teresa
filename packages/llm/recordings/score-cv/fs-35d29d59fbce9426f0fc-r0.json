@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 72, \"reason\": \"Candidate meets the Higher Nitec requirement and has about 3.5 years of customer service experience covering calls, emails and walk-in counters, with good English and Microsoft Word skills, though the CV shows no CRM or payment-processing experience, no complaint-to-resolution follow-through beyond escalation, and only a one-month notice period.\"}",
+  "json": {
+    "score": 72,
+    "reason": "Candidate meets the Higher Nitec requirement and has about 3.5 years of customer service experience covering calls, emails and walk-in counters, with good English and Microsoft Word skills, though the CV shows no CRM or payment-processing experience, no complaint-to-resolution follow-through beyond escalation, and only a one-month notice period."
+  },
+  "usage": {
+    "inputTokens": 1687,
+    "outputTokens": 125
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:25.111Z"
+}

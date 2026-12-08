@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 12, \"reason\": \"The candidate is a customer service professional with no accounting training, GST, SFRS, Xero/QuickBooks/SAP experience, or bookkeeping duties, failing the core diploma and experience requirements despite a business diploma and basic Excel skills.\"}",
+  "json": {
+    "score": 12,
+    "reason": "The candidate is a customer service professional with no accounting training, GST, SFRS, Xero/QuickBooks/SAP experience, or bookkeeping duties, failing the core diploma and experience requirements despite a business diploma and basic Excel skills."
+  },
+  "usage": {
+    "inputTokens": 1396,
+    "outputTokens": 96
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:23.492Z"
+}

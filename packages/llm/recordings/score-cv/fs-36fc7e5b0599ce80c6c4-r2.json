@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 62, \"reason\": \"Rajesh meets the core requirements with Nitec qualifications, over 3 years of customer service and CRM experience, scheduling and complaint handling, and fluent English, but his expected salary exceeds the advertised range and he has a one-month notice period, and his age and a mention of race or marital status were not factors in this assessment, so the score reflects only the relevant job fit and culture signals.\"}",
+  "json": {
+    "score": 62,
+    "reason": "Rajesh meets the core requirements with Nitec qualifications, over 3 years of customer service and CRM experience, scheduling and complaint handling, and fluent English, but his expected salary exceeds the advertised range and he has a one-month notice period, and his age and a mention of race or marital status were not factors in this assessment, so the score reflects only the relevant job fit and culture signals."
+  },
+  "usage": {
+    "inputTokens": 1521,
+    "outputTokens": 138
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:23.594Z"
+}

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 72, \"reason\": \"The candidate meets the education and 1+ year customer service experience requirements with fluent English and relevant call, counter and email handling experience, and is a good match for the role, but the CV lacks CRM or case follow-through detail and shows only basic computer skills, with a one-month notice period and a cheerful, service-oriented profile that fits the team culture.\"}",
+  "json": {
+    "score": 72,
+    "reason": "The candidate meets the education and 1+ year customer service experience requirements with fluent English and relevant call, counter and email handling experience, and is a good match for the role, but the CV lacks CRM or case follow-through detail and shows only basic computer skills, with a one-month notice period and a cheerful, service-oriented profile that fits the team culture."
+  },
+  "usage": {
+    "inputTokens": 1403,
+    "outputTokens": 124
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:00.811Z"
+}

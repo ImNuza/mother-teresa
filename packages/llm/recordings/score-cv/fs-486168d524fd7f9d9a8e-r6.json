@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 88, \"reason\": \"The candidate meets nearly all requirements: a diploma, over four years of relevant customer service experience including ticketing and complaint handling, fluent English, CRM-type tool experience (Zendesk, Salesforce), and training experience, though the CV does not mention plumbing or aircon domain knowledge and the age and personal particulars were disregarded in scoring.\"}",
+  "json": {
+    "score": 88,
+    "reason": "The candidate meets nearly all requirements: a diploma, over four years of relevant customer service experience including ticketing and complaint handling, fluent English, CRM-type tool experience (Zendesk, Salesforce), and training experience, though the CV does not mention plumbing or aircon domain knowledge and the age and personal particulars were disregarded in scoring."
+  },
+  "usage": {
+    "inputTokens": 1335,
+    "outputTokens": 130
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:29.870Z"
+}

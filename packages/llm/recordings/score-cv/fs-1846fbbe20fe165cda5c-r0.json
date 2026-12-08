@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"The candidate has about 6 years of relevant admin and data-entry experience, fluent English and basic Microsoft Office skills, but lacks the required customer service or call centre experience, has no CRM exposure, and her background is mainly back-office accounts rather than the customer-facing role advertised.\"}",
+  "json": {
+    "score": 38,
+    "reason": "The candidate has about 6 years of relevant admin and data-entry experience, fluent English and basic Microsoft Office skills, but lacks the required customer service or call centre experience, has no CRM exposure, and her background is mainly back-office accounts rather than the customer-facing role advertised."
+  },
+  "usage": {
+    "inputTokens": 1623,
+    "outputTokens": 107
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:39.829Z"
+}

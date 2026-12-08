@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"A: 10/30 (accounts and invoicing duties partly overlap with customer follow-up but no customer-facing service, calls or appointments); B: 10/25 (computer and records skills shown with QuickBooks, Excel and receivables follow-up, but no CRM or scheduling tools and no customer service evidence); C: 10/15 (meets the diploma-or-above requirement through a Bachelor's degree, but no marks for extra qualification); D: 4/20 (some concrete volume figures such as about 200 invoices a month, but no customer service outcomes); E: 4/10 (English fluency shown, but no evidence of shift or Monday-to-Saturday availability, and the candidate's notice period is one month); total 38/100.\"}",
+  "json": {
+    "score": 38,
+    "reason": "A: 10/30 (accounts and invoicing duties partly overlap with customer follow-up but no customer-facing service, calls or appointments); B: 10/25 (computer and records skills shown with QuickBooks, Excel and receivables follow-up, but no CRM or scheduling tools and no customer service evidence); C: 10/15 (meets the diploma-or-above requirement through a Bachelor's degree, but no marks for extra qualification); D: 4/20 (some concrete volume figures such as about 200 invoices a month, but no customer service outcomes); E: 4/10 (English fluency shown, but no evidence of shift or Monday-to-Saturday availability, and the candidate's notice period is one month); total 38/100."
+  },
+  "usage": {
+    "inputTokens": 1802,
+    "outputTokens": 254
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:16.168Z"
+}

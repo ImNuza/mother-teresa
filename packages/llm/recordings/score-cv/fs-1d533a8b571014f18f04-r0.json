@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 35, \"reason\": \"The candidate has solid accounting and bookkeeping experience and fluent English but no customer service or call centre background, which the role requires, and her profile is oriented to back-office finance rather than front-line customer contact; her expected salary of S$3,200 also exceeds the S$2,400 to S$3,000 range, and the age and personal particulars shown in the CV should not factor into the assessment.\"}",
+  "json": {
+    "score": 35,
+    "reason": "The candidate has solid accounting and bookkeeping experience and fluent English but no customer service or call centre background, which the role requires, and her profile is oriented to back-office finance rather than front-line customer contact; her expected salary of S$3,200 also exceeds the S$2,400 to S$3,000 range, and the age and personal particulars shown in the CV should not factor into the assessment."
+  },
+  "usage": {
+    "inputTokens": 1527,
+    "outputTokens": 138
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:46.127Z"
+}

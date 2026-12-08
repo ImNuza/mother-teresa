@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"A (relevant experience) 8/30: past roles are accounts and finance, with little direct customer-facing or call-centre duty matching the advertisement; B (required skills and tools) 10/25: shows CRM-like record keeping and Excel, but no customer service tools, appointment booking or complaint handling; C (required qualifications) 15/15: Diploma in Accountancy exceeds the Nitec/diploma requirement, though customer service experience of at least 1 year is not shown, so this criterion is treated as met on the diploma alone; D (evidence of results) 5/20: clear measurable outcomes in receivables and processing time but none relating to customer service; E (other stated requirements) 0/10: no evidence of rotating shift or Monday-to-Saturday availability, and the candidate states one month notice, so no points are awarded.\"}",
+  "json": {
+    "score": 38,
+    "reason": "A (relevant experience) 8/30: past roles are accounts and finance, with little direct customer-facing or call-centre duty matching the advertisement; B (required skills and tools) 10/25: shows CRM-like record keeping and Excel, but no customer service tools, appointment booking or complaint handling; C (required qualifications) 15/15: Diploma in Accountancy exceeds the Nitec/diploma requirement, though customer service experience of at least 1 year is not shown, so this criterion is treated as met on the diploma alone; D (evidence of results) 5/20: clear measurable outcomes in receivables and processing time but none relating to customer service; E (other stated requirements) 0/10: no evidence of rotating shift or Monday-to-Saturday availability, and the candidate states one month notice, so no points are awarded."
+  },
+  "usage": {
+    "inputTokens": 1978,
+    "outputTokens": 284
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:12.169Z"
+}

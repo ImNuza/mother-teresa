@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 82, \"reason\": \"The candidate meets nearly all requirements with strong customer service, complaint handling, CRM (Zendesk and Salesforce) and coaching experience, a clear write-up record, and a relevant aircon services background, though the one-month notice and expected salary of S$4,200 sit above the advertised S$2,400 to S$3,000 range.\"}",
+  "json": {
+    "score": 82,
+    "reason": "The candidate meets nearly all requirements with strong customer service, complaint handling, CRM (Zendesk and Salesforce) and coaching experience, a clear write-up record, and a relevant aircon services background, though the one-month notice and expected salary of S$4,200 sit above the advertised S$2,400 to S$3,000 range."
+  },
+  "usage": {
+    "inputTokens": 1479,
+    "outputTokens": 123
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:56.010Z"
+}

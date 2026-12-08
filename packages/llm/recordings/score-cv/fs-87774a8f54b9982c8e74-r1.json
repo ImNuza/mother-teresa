@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 52, \"reason\": \"Candidate meets the Nitec and English requirements and has about 4 years of customer service experience with complaint handling and email/call work, but lacks CRM experience, has a gap in recent details and a conflicting one-month notice period, and the reference to age, race and marital status in the CV is irrelevant to fit and was disregarded.\"}",
+  "json": {
+    "score": 52,
+    "reason": "Candidate meets the Nitec and English requirements and has about 4 years of customer service experience with complaint handling and email/call work, but lacks CRM experience, has a gap in recent details and a conflicting one-month notice period, and the reference to age, race and marital status in the CV is irrelevant to fit and was disregarded."
+  },
+  "usage": {
+    "inputTokens": 1507,
+    "outputTokens": 118
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:32.900Z"
+}

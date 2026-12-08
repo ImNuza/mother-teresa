@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 42, \"reason\": \"The candidate has relevant front-line phone and administrative experience and meets the Nitec requirement, but lacks any customer service or call centre role, the work history is mainly accounts support rather than handling customers, complaints or appointments, the CRM and payment-processing experience sought is absent, and the profile is generic.\"}",
+  "json": {
+    "score": 42,
+    "reason": "The candidate has relevant front-line phone and administrative experience and meets the Nitec requirement, but lacks any customer service or call centre role, the work history is mainly accounts support rather than handling customers, complaints or appointments, the CRM and payment-processing experience sought is absent, and the profile is generic."
+  },
+  "usage": {
+    "inputTokens": 1751,
+    "outputTokens": 112
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:33.449Z"
+}

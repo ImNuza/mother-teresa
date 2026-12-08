@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"A (relevant experience) 10/30: accounting roles with some receivables follow-up and auditor contact, but little direct customer service or call centre work; B (skills and tools) 8/25: Excel and Xero/SAP shown, but no CRM or customer-facing tools; C (qualifications) 15/15: diploma requirement met; D (evidence of results) 10/20: concrete receivables reduction and process improvements shown, but not customer-facing outcomes; E (other requirements) 0/10: no evidence of rotating shift or Monday-to-Saturday availability stated, and the one-month notice is not a listed requirement.\"}",
+  "json": {
+    "score": 38,
+    "reason": "A (relevant experience) 10/30: accounting roles with some receivables follow-up and auditor contact, but little direct customer service or call centre work; B (skills and tools) 8/25: Excel and Xero/SAP shown, but no CRM or customer-facing tools; C (qualifications) 15/15: diploma requirement met; D (evidence of results) 10/20: concrete receivables reduction and process improvements shown, but not customer-facing outcomes; E (other requirements) 0/10: no evidence of rotating shift or Monday-to-Saturday availability stated, and the one-month notice is not a listed requirement."
+  },
+  "usage": {
+    "inputTokens": 1978,
+    "outputTokens": 218
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:13.717Z"
+}

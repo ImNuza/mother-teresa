@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"The candidate has relevant accounts and data-entry experience with QuickBooks and invoice follow-up, but lacks the required customer service or call centre experience, has no CRM or direct customer-facing role, and his expected salary sits above the advertised range.\"}",
+  "json": {
+    "score": 38,
+    "reason": "The candidate has relevant accounts and data-entry experience with QuickBooks and invoice follow-up, but lacks the required customer service or call centre experience, has no CRM or direct customer-facing role, and his expected salary sits above the advertised range."
+  },
+  "usage": {
+    "inputTokens": 1825,
+    "outputTokens": 94
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:31.578Z"
+}

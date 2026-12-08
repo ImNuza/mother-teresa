@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 12, \"reason\": \"Candidate is a customer service officer with no accounting qualification, no GST, SFRS, accounts software (Xero, QuickBooks, SAP) or bank reconciliation experience, and no trading-company background, though the energetic, coaching-oriented profile and treasurer volunteering show some transferable traits.\"}",
+  "json": {
+    "score": 12,
+    "reason": "Candidate is a customer service officer with no accounting qualification, no GST, SFRS, accounts software (Xero, QuickBooks, SAP) or bank reconciliation experience, and no trading-company background, though the energetic, coaching-oriented profile and treasurer volunteering show some transferable traits."
+  },
+  "usage": {
+    "inputTokens": 1728,
+    "outputTokens": 114
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:46.566Z"
+}

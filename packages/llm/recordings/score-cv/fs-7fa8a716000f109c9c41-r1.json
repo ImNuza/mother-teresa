@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 88, \"reason\": \"Strong match: diploma holder with over four years of customer service and call centre experience, clear English, proven first-contact resolution and complaint handling, and Zendesk/Salesforce CRM skills, though she lacks aircon/plumbing domain knowledge and the CV has no mention of payments or invoicing; age, sex, race, and marital status were disregarded as irrelevant to the role.\"}",
+  "json": {
+    "score": 88,
+    "reason": "Strong match: diploma holder with over four years of customer service and call centre experience, clear English, proven first-contact resolution and complaint handling, and Zendesk/Salesforce CRM skills, though she lacks aircon/plumbing domain knowledge and the CV has no mention of payments or invoicing; age, sex, race, and marital status were disregarded as irrelevant to the role."
+  },
+  "usage": {
+    "inputTokens": 1335,
+    "outputTokens": 139
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:26.267Z"
+}

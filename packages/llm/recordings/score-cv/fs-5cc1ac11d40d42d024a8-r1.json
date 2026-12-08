@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"The candidate has strong accounting and Excel skills and a diploma, but lacks direct customer service or call centre experience required for the role, her salary expectation (S$4,200) exceeds the S$2,400 to S$3,000 range, and her profile points toward a full-set accounts role rather than a customer-facing position.\"}",
+  "json": {
+    "score": 38,
+    "reason": "The candidate has strong accounting and Excel skills and a diploma, but lacks direct customer service or call centre experience required for the role, her salary expectation (S$4,200) exceeds the S$2,400 to S$3,000 range, and her profile points toward a full-set accounts role rather than a customer-facing position."
+  },
+  "usage": {
+    "inputTokens": 1703,
+    "outputTokens": 115
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:42.808Z"
+}

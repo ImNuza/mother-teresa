@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 82, \"reason\": \"The candidate meets all stated requirements: over 1 year of relevant customer service experience (about 4.5 years), CRM and appointment scheduling skills, fluent English, complaint handling, a relevant WSQ certification and a Nitec-level qualification, though his expected salary of S$3,200 sits above the advertised range and his one-month notice period may delay start.\"}",
+  "json": {
+    "score": 82,
+    "reason": "The candidate meets all stated requirements: over 1 year of relevant customer service experience (about 4.5 years), CRM and appointment scheduling skills, fluent English, complaint handling, a relevant WSQ certification and a Nitec-level qualification, though his expected salary of S$3,200 sits above the advertised range and his one-month notice period may delay start."
+  },
+  "usage": {
+    "inputTokens": 1701,
+    "outputTokens": 131
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:16.383Z"
+}

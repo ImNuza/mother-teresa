@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 84, \"reason\": \"The candidate meets the stated requirements: a diploma, over one year of customer service and appointment scheduling experience, CRM skills, fluent English, and a WSQ service certification, with a record of record-keeping and complaint handling that fits the role; the score is not adjusted for age, sex, race, marital status or any other protected characteristic, and the modest gap is her expected salary above the advertised range.\"}",
+  "json": {
+    "score": 84,
+    "reason": "The candidate meets the stated requirements: a diploma, over one year of customer service and appointment scheduling experience, CRM skills, fluent English, and a WSQ service certification, with a record of record-keeping and complaint handling that fits the role; the score is not adjusted for age, sex, race, marital status or any other protected characteristic, and the modest gap is her expected salary above the advertised range."
+  },
+  "usage": {
+    "inputTokens": 1706,
+    "outputTokens": 140
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:26.006Z"
+}

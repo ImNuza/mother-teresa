@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 84, \"reason\": \"The candidate meets the stated requirements with over two years of directly relevant customer service experience, strong complaint handling and case-tracking skills in Zendesk and Salesforce Service Cloud, written and spoken English, and a service recovery certification, though her expected salary of S$4,200 is above the advertised range and her one-month notice period should be confirmed.\"}",
+  "json": {
+    "score": 84,
+    "reason": "The candidate meets the stated requirements with over two years of directly relevant customer service experience, strong complaint handling and case-tracking skills in Zendesk and Salesforce Service Cloud, written and spoken English, and a service recovery certification, though her expected salary of S$4,200 is above the advertised range and her one-month notice period should be confirmed."
+  },
+  "usage": {
+    "inputTokens": 1761,
+    "outputTokens": 127
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:21.349Z"
+}

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 72, \"reason\": \"Candidate meets the education requirement (Higher Nitec) and has about 4 years of relevant customer service experience covering calls, emails, complaints and walk-in handling, with fluent English, but the CV shows no CRM experience and only basic skills, and the score excludes age, sex, race, marital status and other protected characteristics.\"}",
+  "json": {
+    "score": 72,
+    "reason": "Candidate meets the education requirement (Higher Nitec) and has about 4 years of relevant customer service experience covering calls, emails, complaints and walk-in handling, with fluent English, but the CV shows no CRM experience and only basic skills, and the score excludes age, sex, race, marital status and other protected characteristics."
+  },
+  "usage": {
+    "inputTokens": 1687,
+    "outputTokens": 119
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:26.436Z"
+}

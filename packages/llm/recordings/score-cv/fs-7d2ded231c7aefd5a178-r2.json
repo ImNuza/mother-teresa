@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"A (relevant experience) 8/30: past accounts and bookkeeping duties overlap little with the customer-facing booking, complaints and CRM duties; some overlap in invoicing and overdue payment follow-up. B (required skills and tools) 6/25: shows payment and invoice processing and Excel, but no CRM, customer communication channels or appointment work. C (required qualifications) 12/15: holds a degree, exceeding the Nitec/diploma requirement, but extra qualifications add no points so 12 reflects meeting it. D (evidence of results) 10/20: concrete volumes such as about 200 invoices a month and two bank reconciliations, but no customer service outcomes. E (other stated requirements) 2/10: meets English and the one-month notice is not a stated requirement, but no evidence of shift work or CRM experience, and the at-least-one-year customer service requirement is not clearly met. Total 38.\"}",
+  "json": {
+    "score": 38,
+    "reason": "A (relevant experience) 8/30: past accounts and bookkeeping duties overlap little with the customer-facing booking, complaints and CRM duties; some overlap in invoicing and overdue payment follow-up. B (required skills and tools) 6/25: shows payment and invoice processing and Excel, but no CRM, customer communication channels or appointment work. C (required qualifications) 12/15: holds a degree, exceeding the Nitec/diploma requirement, but extra qualifications add no points so 12 reflects meeting it. D (evidence of results) 10/20: concrete volumes such as about 200 invoices a month and two bank reconciliations, but no customer service outcomes. E (other stated requirements) 2/10: meets English and the one-month notice is not a stated requirement, but no evidence of shift work or CRM experience, and the at-least-one-year customer service requirement is not clearly met. Total 38."
+  },
+  "usage": {
+    "inputTokens": 1802,
+    "outputTokens": 315
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:14.910Z"
+}

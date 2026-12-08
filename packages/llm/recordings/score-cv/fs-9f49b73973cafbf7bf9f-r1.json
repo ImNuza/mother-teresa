@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 18, \"reason\": \"The candidate's background is in customer service rather than accounting, with no accountancy qualification, GST, SFRS, or accounting software experience, and her CV lists Excel only generally, so she does not meet the core requirements; the scoring also must not weigh her age, sex, race, or marital status, which are irrelevant to job fit.\"}",
+  "json": {
+    "score": 18,
+    "reason": "The candidate's background is in customer service rather than accounting, with no accountancy qualification, GST, SFRS, or accounting software experience, and her CV lists Excel only generally, so she does not meet the core requirements; the scoring also must not weigh her age, sex, race, or marital status, which are irrelevant to job fit."
+  },
+  "usage": {
+    "inputTokens": 1457,
+    "outputTokens": 118
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:32.198Z"
+}

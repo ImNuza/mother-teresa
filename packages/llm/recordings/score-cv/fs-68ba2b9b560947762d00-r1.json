@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 42, \"reason\": \"The candidate has relevant accounts experience with invoicing, payment follow-up, and record keeping, which partly matches the role, but he lacks direct customer service or call centre experience, has no CRM background, and his expected salary sits above the advertised range, so he is only a moderate fit for this customer-facing role.\"}",
+  "json": {
+    "score": 42,
+    "reason": "The candidate has relevant accounts experience with invoicing, payment follow-up, and record keeping, which partly matches the role, but he lacks direct customer service or call centre experience, has no CRM background, and his expected salary sits above the advertised range, so he is only a moderate fit for this customer-facing role."
+  },
+  "usage": {
+    "inputTokens": 1825,
+    "outputTokens": 112
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:30.461Z"
+}

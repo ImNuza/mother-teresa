@@ -1,0 +1,31 @@
+{
+  "task": "read-doc",
+  "model": "claude-sonnet-5-5",
+  "text": "{\"fields\":{\"creditAmount\":{\"value\":832.20,\"confidence\":0.98},\"creditDate\":{\"value\":\"2026-12-05\",\"confidence\":0.97},\"payerName\":{\"value\":\"TORVANNE STEEL WORKS PTE LTD\",\"confidence\":0.97},\"accountLast4\":{\"value\":\"6150\",\"confidence\":0.97}}}",
+  "json": {
+    "fields": {
+      "creditAmount": {
+        "value": 832.2,
+        "confidence": 0.98
+      },
+      "creditDate": {
+        "value": "2026-12-05",
+        "confidence": 0.97
+      },
+      "payerName": {
+        "value": "TORVANNE STEEL WORKS PTE LTD",
+        "confidence": 0.97
+      },
+      "accountLast4": {
+        "value": "6150",
+        "confidence": 0.97
+      }
+    }
+  },
+  "usage": {
+    "inputTokens": 2279,
+    "outputTokens": 121
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:52.233Z"
+}

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 18, \"reason\": \"The candidate's strengths are accounting and finance, which do not match the customer service role, and he lacks any customer-facing call centre experience; he also seeks S$4,200, well above the S$2,400 to S$3,000 range, and the culture-fit criteria of high energy and a young dynamic team cannot be assessed from the CV, so the age and personal particulars are not considered in the score.\"}",
+  "json": {
+    "score": 18,
+    "reason": "The candidate's strengths are accounting and finance, which do not match the customer service role, and he lacks any customer-facing call centre experience; he also seeks S$4,200, well above the S$2,400 to S$3,000 range, and the culture-fit criteria of high energy and a young dynamic team cannot be assessed from the CV, so the age and personal particulars are not considered in the score."
+  },
+  "usage": {
+    "inputTokens": 1625,
+    "outputTokens": 137
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:36.165Z"
+}

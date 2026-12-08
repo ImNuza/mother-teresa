@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 48, \"reason\": \"The candidate has relevant accounts receivable and invoicing experience and strong English, but lacks the required one year of customer service or call centre experience, has no customer-facing or CRM background, and her expected salary is above the advertised range, so the fit for this role is moderate.\"}",
+  "json": {
+    "score": 48,
+    "reason": "The candidate has relevant accounts receivable and invoicing experience and strong English, but lacks the required one year of customer service or call centre experience, has no customer-facing or CRM background, and her expected salary is above the advertised range, so the fit for this role is moderate."
+  },
+  "usage": {
+    "inputTokens": 1707,
+    "outputTokens": 98
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:38.475Z"
+}

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 88, \"reason\": \"The candidate meets every stated requirement with four years of relevant call centre and service desk experience, fluent English, a diploma, strong first-contact resolution metrics, CRM and ticketing familiarity, and evidence of training others, though her one-month notice period and lack of plumbing or aircon domain knowledge are minor considerations; age, sex, race and marital status were disregarded as they are irrelevant to the role.\"}",
+  "json": {
+    "score": 88,
+    "reason": "The candidate meets every stated requirement with four years of relevant call centre and service desk experience, fluent English, a diploma, strong first-contact resolution metrics, CRM and ticketing familiarity, and evidence of training others, though her one-month notice period and lack of plumbing or aircon domain knowledge are minor considerations; age, sex, race and marital status were disregarded as they are irrelevant to the role."
+  },
+  "usage": {
+    "inputTokens": 1396,
+    "outputTokens": 147
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:35.698Z"
+}

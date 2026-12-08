@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 85, \"reason\": \"The candidate meets the stated requirements with a diploma, about five years of customer service experience including appointment scheduling, payments and CRM use, and fluent English, though her expected salary is slightly above the advertised range and her notice period is one month.\"}",
+  "json": {
+    "score": 85,
+    "reason": "The candidate meets the stated requirements with a diploma, about five years of customer service experience including appointment scheduling, payments and CRM use, and fluent English, though her expected salary is slightly above the advertised range and her notice period is one month."
+  },
+  "usage": {
+    "inputTokens": 1706,
+    "outputTokens": 89
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:24.133Z"
+}

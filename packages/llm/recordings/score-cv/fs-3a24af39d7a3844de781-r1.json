@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 62, \"reason\": \"The candidate meets the minimum requirements with Nitec-level customer service training, about 4 years of customer service assistant experience including handling calls, complaints and CRM-style data entry, and fluent English, but the CV is generic with no CRM or payment/invoicing experience mentioned and limited evidence of follow-through on complaint resolution.\"}",
+  "json": {
+    "score": 62,
+    "reason": "The candidate meets the minimum requirements with Nitec-level customer service training, about 4 years of customer service assistant experience including handling calls, complaints and CRM-style data entry, and fluent English, but the CV is generic with no CRM or payment/invoicing experience mentioned and limited evidence of follow-through on complaint resolution."
+  },
+  "usage": {
+    "inputTokens": 1687,
+    "outputTokens": 123
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:26.766Z"
+}

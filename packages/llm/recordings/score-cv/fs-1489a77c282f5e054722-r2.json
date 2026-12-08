@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 88, \"reason\": \"Strong job-related fit: over three years of customer service experience including escalated complaints, CRM and case tracking tools (Zendesk, Salesforce Service Cloud), relevant service recovery certification, clear English, and a demonstrated record of process improvement; her expected salary is above the advertised range, which is a practical consideration but not a fit criterion.\"}",
+  "json": {
+    "score": 88,
+    "reason": "Strong job-related fit: over three years of customer service experience including escalated complaints, CRM and case tracking tools (Zendesk, Salesforce Service Cloud), relevant service recovery certification, clear English, and a demonstrated record of process improvement; her expected salary is above the advertised range, which is a practical consideration but not a fit criterion."
+  },
+  "usage": {
+    "inputTokens": 1761,
+    "outputTokens": 127
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:19.937Z"
+}

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 62, \"reason\": \"A: 22/30 (customer service duties match closely, but no CRM, scheduling or invoicing experience shown); B: 10/25 (only communication and Microsoft Word shown, no CRM or payment tools); C: 15/15 (Higher Nitec meets the requirement); D: 5/20 (duties listed but no quantified outcomes or results); E: 10/10 (states willingness to work shifts and English fluency meets the language requirement); total 62.\"}",
+  "json": {
+    "score": 62,
+    "reason": "A: 22/30 (customer service duties match closely, but no CRM, scheduling or invoicing experience shown); B: 10/25 (only communication and Microsoft Word shown, no CRM or payment tools); C: 15/15 (Higher Nitec meets the requirement); D: 5/20 (duties listed but no quantified outcomes or results); E: 10/10 (states willingness to work shifts and English fluency meets the language requirement); total 62."
+  },
+  "usage": {
+    "inputTokens": 1782,
+    "outputTokens": 163
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:57.496Z"
+}

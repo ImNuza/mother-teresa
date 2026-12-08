@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 42, \"reason\": \"The candidate has relevant accounts and data-entry experience with careful, deadline-driven habits, but lacks the required customer service or call centre experience and no CRM or customer-facing role is shown, so the fit for this customer service role is weak.\"}",
+  "json": {
+    "score": 42,
+    "reason": "The candidate has relevant accounts and data-entry experience with careful, deadline-driven habits, but lacks the required customer service or call centre experience and no CRM or customer-facing role is shown, so the fit for this customer service role is weak."
+  },
+  "usage": {
+    "inputTokens": 1825,
+    "outputTokens": 90
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:30.201Z"
+}

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 84, \"reason\": \"Strong match on the core requirements: over five years of customer service experience (well above the one-year minimum), a diploma, clear English, documented first-contact resolution, complaint handling, CRM/ticketing tools like Zendesk and Salesforce, and a track record of process fixes; the main gap is salary expectation above the advertised range, which is not a job-fit criterion for this score.\"}",
+  "json": {
+    "score": 84,
+    "reason": "Strong match on the core requirements: over five years of customer service experience (well above the one-year minimum), a diploma, clear English, documented first-contact resolution, complaint handling, CRM/ticketing tools like Zendesk and Salesforce, and a track record of process fixes; the main gap is salary expectation above the advertised range, which is not a job-fit criterion for this score."
+  },
+  "usage": {
+    "inputTokens": 1847,
+    "outputTokens": 135
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:14.472Z"
+}

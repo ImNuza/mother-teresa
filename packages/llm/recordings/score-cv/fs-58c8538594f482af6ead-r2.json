@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 88, \"reason\": \"Strong match on job-related criteria: over 4 years of customer service experience including complaint handling, CRM and ticketing tools (Zendesk, Salesforce), a diploma, fluent English, documented first-contact resolution and coaching ability, though his expected salary is above the advertised range.\"}",
+  "json": {
+    "score": 88,
+    "reason": "Strong match on job-related criteria: over 4 years of customer service experience including complaint handling, CRM and ticketing tools (Zendesk, Salesforce), a diploma, fluent English, documented first-contact resolution and coaching ability, though his expected salary is above the advertised range."
+  },
+  "usage": {
+    "inputTokens": 1847,
+    "outputTokens": 107
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:14.618Z"
+}

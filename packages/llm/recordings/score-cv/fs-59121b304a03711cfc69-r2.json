@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"The candidate has about 6 years of relevant admin and accounts experience and fluent English, but lacks the required customer service or call centre experience, has no Nitec/diploma (only O Levels), no CRM experience, and her background is accounts-focused rather than customer-facing.\"}",
+  "json": {
+    "score": 38,
+    "reason": "The candidate has about 6 years of relevant admin and accounts experience and fluent English, but lacks the required customer service or call centre experience, has no Nitec/diploma (only O Levels), no CRM experience, and her background is accounts-focused rather than customer-facing."
+  },
+  "usage": {
+    "inputTokens": 1623,
+    "outputTokens": 101
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:41.036Z"
+}

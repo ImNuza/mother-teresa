@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 62, \"reason\": \"Kavitha meets the core requirements with Nitec/Higher Nitec qualifications, about 4.5 years of customer service experience including call handling and complaint escalation, fluent English and CRM-like data entry, but her CV is generic, lacks CRM or invoicing specifics, and her age and stated notice period are considerations, though age must not factor into the decision, so the score reflects a solid but unremarkable fit with limited evidence of the high-energy, long-term profile sought.\"}",
+  "json": {
+    "score": 62,
+    "reason": "Kavitha meets the core requirements with Nitec/Higher Nitec qualifications, about 4.5 years of customer service experience including call handling and complaint escalation, fluent English and CRM-like data entry, but her CV is generic, lacks CRM or invoicing specifics, and her age and stated notice period are considerations, though age must not factor into the decision, so the score reflects a solid but unremarkable fit with limited evidence of the high-energy, long-term profile sought."
+  },
+  "usage": {
+    "inputTokens": 1507,
+    "outputTokens": 169
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:34.345Z"
+}

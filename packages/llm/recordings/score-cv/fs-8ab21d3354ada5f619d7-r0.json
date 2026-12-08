@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 22, \"reason\": \"The candidate is a strong accounts professional with no customer service or call centre experience, a salary expectation (S$4,200) well above the S$2,400 to S$3,000 range, and only one month's notice, so the fit for this high-energy, customer-facing role and its budget is weak.\"}",
+  "json": {
+    "score": 22,
+    "reason": "The candidate is a strong accounts professional with no customer service or call centre experience, a salary expectation (S$4,200) well above the S$2,400 to S$3,000 range, and only one month's notice, so the fit for this high-energy, customer-facing role and its budget is weak."
+  },
+  "usage": {
+    "inputTokens": 1519,
+    "outputTokens": 103
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:01.327Z"
+}

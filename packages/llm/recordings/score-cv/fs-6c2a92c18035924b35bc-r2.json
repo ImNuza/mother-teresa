@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 68, \"reason\": \"Candidate has over six years of relevant customer service and call centre experience, clear English, and data entry skills that match the role, but lacks any formal qualification beyond O Levels (no Nitec or diploma), has no CRM experience, and the CV gives little evidence of follow-through on complaints or invoicing work.\"}",
+  "json": {
+    "score": 68,
+    "reason": "Candidate has over six years of relevant customer service and call centre experience, clear English, and data entry skills that match the role, but lacks any formal qualification beyond O Levels (no Nitec or diploma), has no CRM experience, and the CV gives little evidence of follow-through on complaints or invoicing work."
+  },
+  "usage": {
+    "inputTokens": 1616,
+    "outputTokens": 113
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:18.143Z"
+}

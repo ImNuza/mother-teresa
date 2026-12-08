@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 62, \"reason\": \"Rajesh meets the core requirements with over 1 year of relevant customer service, CRM, scheduling, complaint handling and Nitec qualifications, and his listed experience aligns well with the role, though his expected salary exceeds the S$2,400 to S$3,000 range, his one-month notice and CRM/scheduling experience are neutral-to-positive, and the CV does not indicate the high energy or dynamic, fast-growing team fit we seek; the candidate's age and personal particulars were disregarded in scoring, as they are not relevant to job performance.\"}",
+  "json": {
+    "score": 62,
+    "reason": "Rajesh meets the core requirements with over 1 year of relevant customer service, CRM, scheduling, complaint handling and Nitec qualifications, and his listed experience aligns well with the role, though his expected salary exceeds the S$2,400 to S$3,000 range, his one-month notice and CRM/scheduling experience are neutral-to-positive, and the CV does not indicate the high energy or dynamic, fast-growing team fit we seek; the candidate's age and personal particulars were disregarded in scoring, as they are not relevant to job performance."
+  },
+  "usage": {
+    "inputTokens": 1521,
+    "outputTokens": 196
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:23.975Z"
+}

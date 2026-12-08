@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 85, \"reason\": \"The candidate meets all stated requirements: over 1 year of customer service experience (about 4.5 years), Nitec-level qualifications, fluent written and spoken English, CRM and scheduling experience, complaint handling, payment processing and rotating-shift availability, so he fits the role well; the score is not based on age, race, sex, marital status, nationality or National Service status.\"}",
+  "json": {
+    "score": 85,
+    "reason": "The candidate meets all stated requirements: over 1 year of customer service experience (about 4.5 years), Nitec-level qualifications, fluent written and spoken English, CRM and scheduling experience, complaint handling, payment processing and rotating-shift availability, so he fits the role well; the score is not based on age, race, sex, marital status, nationality or National Service status."
+  },
+  "usage": {
+    "inputTokens": 1701,
+    "outputTokens": 133
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:16.393Z"
+}

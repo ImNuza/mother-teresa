@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 82, \"reason\": \"Rajesh meets the requirements well with Nitec-level education, about 4 years of relevant customer service and CRM experience, scheduling and payment handling, and fluent English, and his profile suggests a patient, dependable fit for the team, though his one-month notice period and expected salary above the S$3,000 ceiling are minor considerations.\"}",
+  "json": {
+    "score": 82,
+    "reason": "Rajesh meets the requirements well with Nitec-level education, about 4 years of relevant customer service and CRM experience, scheduling and payment handling, and fluent English, and his profile suggests a patient, dependable fit for the team, though his one-month notice period and expected salary above the S$3,000 ceiling are minor considerations."
+  },
+  "usage": {
+    "inputTokens": 1521,
+    "outputTokens": 122
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:21.993Z"
+}

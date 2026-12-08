@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 22, \"reason\": \"The candidate has Nitec-level qualifications and some accounts-assistant admin experience, but lacks the required customer service or call centre experience, is aiming for an accounts role rather than customer service, shows no CRM or customer-facing track record, and the profile is generic and mostly describes back-office tasks.\"}",
+  "json": {
+    "score": 22,
+    "reason": "The candidate has Nitec-level qualifications and some accounts-assistant admin experience, but lacks the required customer service or call centre experience, is aiming for an accounts role rather than customer service, shows no CRM or customer-facing track record, and the profile is generic and mostly describes back-office tasks."
+  },
+  "usage": {
+    "inputTokens": 1571,
+    "outputTokens": 111
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:41.003Z"
+}

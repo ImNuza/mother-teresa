@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 82, \"reason\": \"The candidate meets the core requirements with a diploma, over three years of customer service and call centre experience, CRM and appointment scheduling skills, fluent English, and a track record of stable roles, though the one-month notice and expected salary above the S$2,400 to S$3,000 range are minor concerns.\"}",
+  "json": {
+    "score": 82,
+    "reason": "The candidate meets the core requirements with a diploma, over three years of customer service and call centre experience, CRM and appointment scheduling skills, fluent English, and a track record of stable roles, though the one-month notice and expected salary above the S$2,400 to S$3,000 range are minor concerns."
+  },
+  "usage": {
+    "inputTokens": 1432,
+    "outputTokens": 109
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:57.940Z"
+}

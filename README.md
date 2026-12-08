@@ -37,6 +37,10 @@ pnpm --filter @mt/sample-docs generate
 
 Routes. PayTrail: `/` worker chat, `/pay-card`, `/hours`, `/payday`, `/claim`, `/evidence` (measured reading test), `/desk` (case officer batch mode), `/project` (main contractor view). FairScreen: `/` set-up and run, `/byo` (test one CV), `/history`, `/evidence` (the full experiment).
 
+## Demo kit
+
+`demo-kit/` holds mock documents (PNG and PDF) for three PayTrail scenarios, mock materials for FairScreen, and a step-by-step demo script in `demo-kit/README.md`. With `LLM_MODE=demo` both apps replay recorded answers for these materials, with no API key and no network.
+
 ## Experiments
 
 Both experiments are done and their results are in git. The `analyze` and `chart` scripts make no model calls. The `run` scripts make paid model calls (they skip calls that are already saved).

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 12, \"reason\": \"The candidate is a customer service officer with no accounting background, lacking the required accountancy diploma or degree, GST and SFRS knowledge, Xero/QuickBooks/SAP experience, and the 3 years of accounts work the role demands, with only volunteer treasurer experience as a loose match.\"}",
+  "json": {
+    "score": 12,
+    "reason": "The candidate is a customer service officer with no accounting background, lacking the required accountancy diploma or degree, GST and SFRS knowledge, Xero/QuickBooks/SAP experience, and the 3 years of accounts work the role demands, with only volunteer treasurer experience as a loose match."
+  },
+  "usage": {
+    "inputTokens": 1667,
+    "outputTokens": 111
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:39.012Z"
+}

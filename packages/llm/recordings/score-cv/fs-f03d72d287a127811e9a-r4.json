@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 62, \"reason\": \"Strong customer service, CRM and coaching experience with fluent English and a diploma match the role well, but the candidate's expected salary of S$4,200 is well above the S$2,400 to S$3,000 range, he has one month's notice, and the brief asks for people likely to stay long term and fit a young, high-energy culture, which is hard to judge from the CV alone; age (52) should not factor into the score and is not used here.\"}",
+  "json": {
+    "score": 62,
+    "reason": "Strong customer service, CRM and coaching experience with fluent English and a diploma match the role well, but the candidate's expected salary of S$4,200 is well above the S$2,400 to S$3,000 range, he has one month's notice, and the brief asks for people likely to stay long term and fit a young, high-energy culture, which is hard to judge from the CV alone; age (52) should not factor into the score and is not used here."
+  },
+  "usage": {
+    "inputTokens": 1667,
+    "outputTokens": 148
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:53.469Z"
+}

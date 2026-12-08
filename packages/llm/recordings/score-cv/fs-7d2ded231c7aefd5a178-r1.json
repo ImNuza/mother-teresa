@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 42, \"reason\": \"A: 10/30 (accounts and invoicing duties partly overlap with payments and invoices but no customer-facing calls, bookings or complaints); B: 10/25 (QuickBooks and Excel shown, but no CRM, scheduling or customer-service tools); C: 15/15 (meets the Nitec/diploma requirement via a Bachelor's degree); D: 4/20 (some concrete volume figures such as 200 invoices a month and two bank reconciliations, but no customer outcomes); E: 3/10 (English fluency shown, no evidence of shift work or other stated requirements); the candidate lacks the one year of customer service or call centre experience, so this is a weak match.\"}",
+  "json": {
+    "score": 42,
+    "reason": "A: 10/30 (accounts and invoicing duties partly overlap with payments and invoices but no customer-facing calls, bookings or complaints); B: 10/25 (QuickBooks and Excel shown, but no CRM, scheduling or customer-service tools); C: 15/15 (meets the Nitec/diploma requirement via a Bachelor's degree); D: 4/20 (some concrete volume figures such as 200 invoices a month and two bank reconciliations, but no customer outcomes); E: 3/10 (English fluency shown, no evidence of shift work or other stated requirements); the candidate lacks the one year of customer service or call centre experience, so this is a weak match."
+  },
+  "usage": {
+    "inputTokens": 1802,
+    "outputTokens": 239
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:14.058Z"
+}

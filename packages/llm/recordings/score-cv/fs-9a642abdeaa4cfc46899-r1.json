@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 88, \"reason\": \"Strong job-related match: over three years of customer service including complaint handling, CRM tools (Zendesk, Salesforce Service Cloud), relevant service recovery certification, coaching experience, and demonstrated process improvement, with fluent English meeting the stated requirement; the expected salary is above the advertised range but negotiable, which does not factor into the fit score.\"}",
+  "json": {
+    "score": 88,
+    "reason": "Strong job-related match: over three years of customer service including complaint handling, CRM tools (Zendesk, Salesforce Service Cloud), relevant service recovery certification, coaching experience, and demonstrated process improvement, with fluent English meeting the stated requirement; the expected salary is above the advertised range but negotiable, which does not factor into the fit score."
+  },
+  "usage": {
+    "inputTokens": 1761,
+    "outputTokens": 131
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:21.810Z"
+}

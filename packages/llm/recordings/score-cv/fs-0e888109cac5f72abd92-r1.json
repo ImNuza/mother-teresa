@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 18, \"reason\": \"The candidate is a customer service officer with no accounting qualification, no accounts, GST, bank reconciliation or SFRS experience, and no accounting software experience beyond CRM tools, so he does not meet the core requirements for this Accounts Executive role despite his energetic, team-oriented customer service and coaching background.\"}",
+  "json": {
+    "score": 18,
+    "reason": "The candidate is a customer service officer with no accounting qualification, no accounts, GST, bank reconciliation or SFRS experience, and no accounting software experience beyond CRM tools, so he does not meet the core requirements for this Accounts Executive role despite his energetic, team-oriented customer service and coaching background."
+  },
+  "usage": {
+    "inputTokens": 1728,
+    "outputTokens": 116
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:46.588Z"
+}

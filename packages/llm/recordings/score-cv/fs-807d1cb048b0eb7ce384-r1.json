@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 35, \"reason\": \"The CV shows strong bookkeeping, invoicing and payment-processing experience and fluent English, but it lacks the required one year of customer service or call centre experience, has no customer-facing role or CRM mention, and the expected salary sits above the advertised range.\"}",
+  "json": {
+    "score": 35,
+    "reason": "The CV shows strong bookkeeping, invoicing and payment-processing experience and fluent English, but it lacks the required one year of customer service or call centre experience, has no customer-facing role or CRM mention, and the expected salary sits above the advertised range."
+  },
+  "usage": {
+    "inputTokens": 1707,
+    "outputTokens": 96
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:37.547Z"
+}

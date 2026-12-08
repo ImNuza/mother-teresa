@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 72, \"reason\": \"Strong match on customer service experience (over 1 year, incl. senior role), diploma, CRM/ticketing tools, complaint handling, and fluent English, but expected salary of S$4,200 exceeds the S$2,400-3,000 range and one month notice is a minor timing concern.\"}",
+  "json": {
+    "score": 72,
+    "reason": "Strong match on customer service experience (over 1 year, incl. senior role), diploma, CRM/ticketing tools, complaint handling, and fluent English, but expected salary of S$4,200 exceeds the S$2,400-3,000 range and one month notice is a minor timing concern."
+  },
+  "usage": {
+    "inputTokens": 1606,
+    "outputTokens": 107
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:42.736Z"
+}

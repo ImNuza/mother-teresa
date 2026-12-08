@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 22, \"reason\": \"The candidate has Nitec-level qualifications and some admin experience, but lacks any customer service or call centre background as required, his experience is accounts-focused rather than customer-facing, and the profile does not show the energy, CRM familiarity or long-term fit the role calls for.\"}",
+  "json": {
+    "score": 22,
+    "reason": "The candidate has Nitec-level qualifications and some admin experience, but lacks any customer service or call centre background as required, his experience is accounts-focused rather than customer-facing, and the profile does not show the energy, CRM familiarity or long-term fit the role calls for."
+  },
+  "usage": {
+    "inputTokens": 1571,
+    "outputTokens": 101
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:41.778Z"
+}

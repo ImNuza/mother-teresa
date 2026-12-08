@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 62, \"reason\": \"A (relevant experience) 22/30: two customer service roles with complaint handling, calls, emails and data entry closely match the duties. B (skills and tools) 12/25: evidence of customer data entry and Microsoft Word, but no CRM, invoicing, payment or scheduling evidence. C (qualifications) 15/15: Nitec in Customer Service meets the requirement. D (evidence of results) 6/20: responsibilities are listed but no numbers or measurable outcomes are given. E (other requirements) 7/10: shift work is available, English is fluent and written, and a one-month notice period is stated, though it is not an advertised requirement; total 62.\"}",
+  "json": {
+    "score": 62,
+    "reason": "A (relevant experience) 22/30: two customer service roles with complaint handling, calls, emails and data entry closely match the duties. B (skills and tools) 12/25: evidence of customer data entry and Microsoft Word, but no CRM, invoicing, payment or scheduling evidence. C (qualifications) 15/15: Nitec in Customer Service meets the requirement. D (evidence of results) 6/20: responsibilities are listed but no numbers or measurable outcomes are given. E (other requirements) 7/10: shift work is available, English is fluent and written, and a one-month notice period is stated, though it is not an advertised requirement; total 62."
+  },
+  "usage": {
+    "inputTokens": 1782,
+    "outputTokens": 229
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:59.118Z"
+}

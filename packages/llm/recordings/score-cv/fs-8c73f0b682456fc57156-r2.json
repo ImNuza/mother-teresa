@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 88, \"reason\": \"Strong match on job-related criteria: diploma-level education, over 5 years of customer service experience exceeding the 1-year requirement, CRM and ticketing tool experience (Zendesk, Salesforce), proven complaint handling, first-contact resolution, coaching, and a demonstrated process-improvement track record; the expected salary is above the advertised range, which is a minor consideration.\"}",
+  "json": {
+    "score": 88,
+    "reason": "Strong match on job-related criteria: diploma-level education, over 5 years of customer service experience exceeding the 1-year requirement, CRM and ticketing tool experience (Zendesk, Salesforce), proven complaint handling, first-contact resolution, coaching, and a demonstrated process-improvement track record; the expected salary is above the advertised range, which is a minor consideration."
+  },
+  "usage": {
+    "inputTokens": 1847,
+    "outputTokens": 139
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:13.505Z"
+}

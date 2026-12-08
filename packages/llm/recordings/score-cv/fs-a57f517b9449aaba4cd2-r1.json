@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 12, \"reason\": \"The candidate is a customer service officer with no accounting experience, lacking the required accountancy diploma or degree, GST and SFRS knowledge, accounting software experience (Xero, QuickBooks, SAP), and the 3 years of relevant accounting experience, with only basic Excel skills, so she does not meet the core requirements for this Accounts Executive role.\"}",
+  "json": {
+    "score": 12,
+    "reason": "The candidate is a customer service officer with no accounting experience, lacking the required accountancy diploma or degree, GST and SFRS knowledge, accounting software experience (Xero, QuickBooks, SAP), and the 3 years of relevant accounting experience, with only basic Excel skills, so she does not meet the core requirements for this Accounts Executive role."
+  },
+  "usage": {
+    "inputTokens": 1396,
+    "outputTokens": 131
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:23.573Z"
+}

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"A: 10/30 (accounts and invoicing duties partly overlap with payment processing and follow-up on overdue payments, but no customer-facing calls, bookings or complaint handling); B: 8/25 (evidence of CRM-like record updates and clear English/Mandarin, but no customer service systems or scheduling tools shown); C: 15/15 (holds a Bachelor's degree, which exceeds the Nitec/diploma requirement, though extra qualifications add no points beyond meeting it); D: 3/20 (responsibilities are listed with volume figures such as about 200 invoices a month, but no customer-service outcomes); E: 2/10 (no evidence of Monday to Saturday rotating shifts; availability is one month notice); total 38, with the candidate lacking the required one year of customer service or call centre experience.\"}",
+  "json": {
+    "score": 38,
+    "reason": "A: 10/30 (accounts and invoicing duties partly overlap with payment processing and follow-up on overdue payments, but no customer-facing calls, bookings or complaint handling); B: 8/25 (evidence of CRM-like record updates and clear English/Mandarin, but no customer service systems or scheduling tools shown); C: 15/15 (holds a Bachelor's degree, which exceeds the Nitec/diploma requirement, though extra qualifications add no points beyond meeting it); D: 3/20 (responsibilities are listed with volume figures such as about 200 invoices a month, but no customer-service outcomes); E: 2/10 (no evidence of Monday to Saturday rotating shifts; availability is one month notice); total 38, with the candidate lacking the required one year of customer service or call centre experience."
+  },
+  "usage": {
+    "inputTokens": 1802,
+    "outputTokens": 285
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:15.910Z"
+}

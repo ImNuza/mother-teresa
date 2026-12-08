@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 62, \"reason\": \"A: 22/30 (customer service and call handling match most duties, but no complaint follow-through to closure, booking, or invoicing shown); B: 14/25 (CRM-like data entry and customer systems shown, Microsoft Word listed, no CRM or payment processing evidence); C: 10/15 (O Levels meet the Nitec-or-above requirement, with no extra qualifications); D: 8/20 (responsibilities described but no quantified outcomes); E: 8/10 (Monday to Saturday rotating shifts not addressed, but availability and English fluency meet stated needs); total 62.\"}",
+  "json": {
+    "score": 62,
+    "reason": "A: 22/30 (customer service and call handling match most duties, but no complaint follow-through to closure, booking, or invoicing shown); B: 14/25 (CRM-like data entry and customer systems shown, Microsoft Word listed, no CRM or payment processing evidence); C: 10/15 (O Levels meet the Nitec-or-above requirement, with no extra qualifications); D: 8/20 (responsibilities described but no quantified outcomes); E: 8/10 (Monday to Saturday rotating shifts not addressed, but availability and English fluency meet stated needs); total 62."
+  },
+  "usage": {
+    "inputTokens": 1711,
+    "outputTokens": 211
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:48.816Z"
+}

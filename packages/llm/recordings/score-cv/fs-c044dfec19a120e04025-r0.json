@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"The candidate has about 6 years of relevant admin and phone-handling experience and fluent English, but lacks the required customer service or call centre experience, has no Nitec or diploma (only O Levels), and her background is mainly accounts and filing rather than customer-facing support, so the fit is partial.\"}",
+  "json": {
+    "score": 38,
+    "reason": "The candidate has about 6 years of relevant admin and phone-handling experience and fluent English, but lacks the required customer service or call centre experience, has no Nitec or diploma (only O Levels), and her background is mainly accounts and filing rather than customer-facing support, so the fit is partial."
+  },
+  "usage": {
+    "inputTokens": 1623,
+    "outputTokens": 108
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:38.765Z"
+}

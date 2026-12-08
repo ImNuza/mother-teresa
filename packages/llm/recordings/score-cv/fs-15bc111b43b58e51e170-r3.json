@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 12, \"reason\": \"The candidate is a customer service officer with no accounting experience, lacks the required accountancy diploma or degree, GST and SFRS knowledge, and Xero/QuickBooks/SAP experience, and her Excel skills are only listed generically without evidence of pivot tables or lookups.\"}",
+  "json": {
+    "score": 12,
+    "reason": "The candidate is a customer service officer with no accounting experience, lacks the required accountancy diploma or degree, GST and SFRS knowledge, and Xero/QuickBooks/SAP experience, and her Excel skills are only listed generically without evidence of pivot tables or lookups."
+  },
+  "usage": {
+    "inputTokens": 1396,
+    "outputTokens": 107
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:24.854Z"
+}

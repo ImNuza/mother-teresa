@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 22, \"reason\": \"The candidate is a strong accountant with solid finance and Excel skills, but the role is a customer service position needing call centre or customer service experience, which he lacks; his expected salary of S$4,200 is well above the S$2,400 to S$3,000 range, and his profile does not show the high-energy, customer-facing fit the team wants. The job also mentions the company wants people who stay long term and fit a young, dynamic culture, which this profile does not clearly show.\"}",
+  "json": {
+    "score": 22,
+    "reason": "The candidate is a strong accountant with solid finance and Excel skills, but the role is a customer service position needing call centre or customer service experience, which he lacks; his expected salary of S$4,200 is well above the S$2,400 to S$3,000 range, and his profile does not show the high-energy, customer-facing fit the team wants. The job also mentions the company wants people who stay long term and fit a young, dynamic culture, which this profile does not clearly show."
+  },
+  "usage": {
+    "inputTokens": 1625,
+    "outputTokens": 160
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:36.114Z"
+}

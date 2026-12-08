@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 72, \"reason\": \"Strong match on customer service experience (over 5 years), CRM and ticketing tools, diploma, fluent English, complaint handling and coaching, though his expected salary of S$4,200 is well above the S$2,400 to S$3,000 range and his one-month notice and lack of stated Ubi-area ties are minor considerations.\"}",
+  "json": {
+    "score": 72,
+    "reason": "Strong match on customer service experience (over 5 years), CRM and ticketing tools, diploma, fluent English, complaint handling and coaching, though his expected salary of S$4,200 is well above the S$2,400 to S$3,000 range and his one-month notice and lack of stated Ubi-area ties are minor considerations."
+  },
+  "usage": {
+    "inputTokens": 1667,
+    "outputTokens": 120
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:51.714Z"
+}

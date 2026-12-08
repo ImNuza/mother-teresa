@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 12, \"reason\": \"The candidate is a customer service officer with no accounting, GST, financial reporting, Xero/QuickBooks/SAP, or accounts experience, and her Diploma in Business and Excel skills do not meet the accountancy-specific requirements of this Accounts Executive role.\"}",
+  "json": {
+    "score": 12,
+    "reason": "The candidate is a customer service officer with no accounting, GST, financial reporting, Xero/QuickBooks/SAP, or accounts experience, and her Diploma in Business and Excel skills do not meet the accountancy-specific requirements of this Accounts Executive role."
+  },
+  "usage": {
+    "inputTokens": 1396,
+    "outputTokens": 103
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:23.520Z"
+}

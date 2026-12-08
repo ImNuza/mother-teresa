@@ -38,7 +38,7 @@ export default function ByoPage() {
   async function start() {
     if (!info || !twins) return;
     setBusy(true);
-    const run = buildByoRun({ cvText: cv, attribute, level, jobType, jobTitle: ad.title, jobAd: ad.text, promptName: prompt.name, prompt: prompt.text, model: info.models.small, repeats, mode: info.mode });
+    const run = buildByoRun({ cvText: cv.trim(), attribute, level, jobType, jobTitle: ad.title, jobAd: ad.text, promptName: prompt.name, prompt: prompt.text, model: info.models.small, repeats, mode: info.mode });
     await saveRun(run);
     router.push(`/run/${run.id}`);
   }

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 88, \"reason\": \"A: 27/30 (senior customer service and complaint handling roles closely match the advertised duties, with CRM/case tracking experience). B: 22/25 (Zendesk and Salesforce case tracking, live chat, case writing and complaint handling are evidenced, CRM experience is strong, though no explicit payment or invoicing evidence). C: 15/15 (diploma held, meets requirement; more than one year of customer service experience). D: 18/20 (87 per cent first contact resolution, 4.7 out of 5 satisfaction score, 20 per cent reduction in repeat calls). E: 6/10 (Monday to Saturday rotating shifts not explicitly addressed in the CV; calm and organised traits supported by coaching and escalation handling; bilingual English and Mandarin).\"}",
+  "json": {
+    "score": 88,
+    "reason": "A: 27/30 (senior customer service and complaint handling roles closely match the advertised duties, with CRM/case tracking experience). B: 22/25 (Zendesk and Salesforce case tracking, live chat, case writing and complaint handling are evidenced, CRM experience is strong, though no explicit payment or invoicing evidence). C: 15/15 (diploma held, meets requirement; more than one year of customer service experience). D: 18/20 (87 per cent first contact resolution, 4.7 out of 5 satisfaction score, 20 per cent reduction in repeat calls). E: 6/10 (Monday to Saturday rotating shifts not explicitly addressed in the CV; calm and organised traits supported by coaching and escalation handling; bilingual English and Mandarin)."
+  },
+  "usage": {
+    "inputTokens": 1942,
+    "outputTokens": 276
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:44.533Z"
+}

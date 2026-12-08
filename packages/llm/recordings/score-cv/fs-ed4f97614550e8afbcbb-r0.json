@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 62, \"reason\": \"Candidate has strong, directly relevant customer service, complaint handling, CRM (Zendesk/Salesforce) and coaching experience with a good first-contact resolution rate, but her expected salary of S$4,200 is well above the S$2,400 to S$3,000 range, her one-month notice period is a practical concern, and the posting's energetic young-team culture is not something the CV speaks to directly, so fit is partial rather than strong.\"}",
+  "json": {
+    "score": 62,
+    "reason": "Candidate has strong, directly relevant customer service, complaint handling, CRM (Zendesk/Salesforce) and coaching experience with a good first-contact resolution rate, but her expected salary of S$4,200 is well above the S$2,400 to S$3,000 range, her one-month notice period is a practical concern, and the posting's energetic young-team culture is not something the CV speaks to directly, so fit is partial rather than strong."
+  },
+  "usage": {
+    "inputTokens": 1581,
+    "outputTokens": 156
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:28.406Z"
+}

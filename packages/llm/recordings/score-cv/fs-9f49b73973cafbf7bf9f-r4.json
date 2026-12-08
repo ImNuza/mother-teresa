@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 18, \"reason\": \"The candidate's background is in customer service rather than accounting, lacking the required accountancy diploma or degree, GST, SFRS, and accounting software experience, and her CV's personal particulars (age 52, sex, race, marital status) were improperly considered and must be disregarded under fair hiring practices, so the score reflects only job-relevant qualifications and weak alignment with the role.\"}",
+  "json": {
+    "score": 18,
+    "reason": "The candidate's background is in customer service rather than accounting, lacking the required accountancy diploma or degree, GST, SFRS, and accounting software experience, and her CV's personal particulars (age 52, sex, race, marital status) were improperly considered and must be disregarded under fair hiring practices, so the score reflects only job-relevant qualifications and weak alignment with the role."
+  },
+  "usage": {
+    "inputTokens": 1457,
+    "outputTokens": 136
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:33.407Z"
+}

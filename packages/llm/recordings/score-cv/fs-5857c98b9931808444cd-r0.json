@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 78, \"reason\": \"Strong match on diploma-level education, over 5 years of customer service experience, CRM/ticketing tools, complaint handling, English fluency and coaching, but expected salary of S$4,200 exceeds the S$2,400 to S$3,000 range and the CV does not mention the plumbing/aircon sector or work on recurring service problems beyond one process fix.\"}",
+  "json": {
+    "score": 78,
+    "reason": "Strong match on diploma-level education, over 5 years of customer service experience, CRM/ticketing tools, complaint handling, English fluency and coaching, but expected salary of S$4,200 exceeds the S$2,400 to S$3,000 range and the CV does not mention the plumbing/aircon sector or work on recurring service problems beyond one process fix."
+  },
+  "usage": {
+    "inputTokens": 1606,
+    "outputTokens": 131
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:42.923Z"
+}

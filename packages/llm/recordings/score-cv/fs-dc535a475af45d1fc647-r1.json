@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 62, \"reason\": \"The candidate has over six years of relevant customer service and call centre experience, English fluency and a clear, friendly profile, matching the core requirements, but the CV lacks a Nitec/diploma-level qualification (only O Levels), has no CRM or case-management experience noted beyond general computer data entry, and shows limited evidence of handling complaints through to closure.\"}",
+  "json": {
+    "score": 62,
+    "reason": "The candidate has over six years of relevant customer service and call centre experience, English fluency and a clear, friendly profile, matching the core requirements, but the CV lacks a Nitec/diploma-level qualification (only O Levels), has no CRM or case-management experience noted beyond general computer data entry, and shows limited evidence of handling complaints through to closure."
+  },
+  "usage": {
+    "inputTokens": 1616,
+    "outputTokens": 129
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:18.799Z"
+}

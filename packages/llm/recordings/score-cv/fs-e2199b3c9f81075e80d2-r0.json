@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"The candidate's accounting and reporting experience is strong but has little direct overlap with the front-line customer service, appointment booking and complaint handling this role centres on, and the CV shows no customer-facing or call centre experience as the job requires, while the expected salary of S$4,200 sits well above the S$2,400 to S$3,000 range offered.\"}",
+  "json": {
+    "score": 38,
+    "reason": "The candidate's accounting and reporting experience is strong but has little direct overlap with the front-line customer service, appointment booking and complaint handling this role centres on, and the CV shows no customer-facing or call centre experience as the job requires, while the expected salary of S$4,200 sits well above the S$2,400 to S$3,000 range offered."
+  },
+  "usage": {
+    "inputTokens": 1805,
+    "outputTokens": 124
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:27.483Z"
+}

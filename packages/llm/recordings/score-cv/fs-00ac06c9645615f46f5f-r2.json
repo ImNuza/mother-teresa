@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 62, \"reason\": \"A (Relevant experience) 22/30: two years of customer service roles covering calls, emails, complaints and data entry closely match the advertised duties, but no booking, billing or CRM work is shown. B (Required skills and tools) 10/25: evidence of Microsoft Word and computer data entry, but no CRM, appointment scheduling or invoicing tools shown. C (Required qualifications) 15/15: Higher Nitec in Customer Service meets the requirement. D (Evidence of results) 8/20: responsibilities are listed but no quantified outcomes or resolution results are given. E (Other stated requirements) 7/10: willing to work shifts and can start with one month notice, though Monday to Saturday availability is not explicitly confirmed.\"}",
+  "json": {
+    "score": 62,
+    "reason": "A (Relevant experience) 22/30: two years of customer service roles covering calls, emails, complaints and data entry closely match the advertised duties, but no booking, billing or CRM work is shown. B (Required skills and tools) 10/25: evidence of Microsoft Word and computer data entry, but no CRM, appointment scheduling or invoicing tools shown. C (Required qualifications) 15/15: Higher Nitec in Customer Service meets the requirement. D (Evidence of results) 8/20: responsibilities are listed but no quantified outcomes or resolution results are given. E (Other stated requirements) 7/10: willing to work shifts and can start with one month notice, though Monday to Saturday availability is not explicitly confirmed."
+  },
+  "usage": {
+    "inputTokens": 1782,
+    "outputTokens": 259
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:59.632Z"
+}

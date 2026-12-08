@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"The candidate has about 2 years of accounts experience with invoicing, payment processing, follow-up on overdue payments and QuickBooks, which partly overlaps with the billing duties, but she lacks the required 1 year of customer service or call centre experience, has no evidence of handling customer calls or complaints, and her expected salary is above the advertised range.\"}",
+  "json": {
+    "score": 38,
+    "reason": "The candidate has about 2 years of accounts experience with invoicing, payment processing, follow-up on overdue payments and QuickBooks, which partly overlaps with the billing duties, but she lacks the required 1 year of customer service or call centre experience, has no evidence of handling customer calls or complaints, and her expected salary is above the advertised range."
+  },
+  "usage": {
+    "inputTokens": 1707,
+    "outputTokens": 126
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:36.595Z"
+}

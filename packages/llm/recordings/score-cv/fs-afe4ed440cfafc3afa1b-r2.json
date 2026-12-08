@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 22, \"reason\": \"The candidate is an experienced accountant whose skills and background (full-set accounts, GST, audit liaison) do not match the Customer Service Officer role's frontline, call-centre and customer-facing requirements, he expects S$4,200 well above the S$2,400 to S$3,000 range, and his profile does not signal the young, high-energy culture the company seeks, though his reliability and organisation are strengths.\"}",
+  "json": {
+    "score": 22,
+    "reason": "The candidate is an experienced accountant whose skills and background (full-set accounts, GST, audit liaison) do not match the Customer Service Officer role's frontline, call-centre and customer-facing requirements, he expects S$4,200 well above the S$2,400 to S$3,000 range, and his profile does not signal the young, high-energy culture the company seeks, though his reliability and organisation are strengths."
+  },
+  "usage": {
+    "inputTokens": 1625,
+    "outputTokens": 145
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:36.181Z"
+}

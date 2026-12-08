@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 88, \"reason\": \"The candidate meets every stated requirement (diploma, over four years of customer service experience, fluent English, Zendesk and Salesforce CRM skills), shows strong patience and organisation through her high first-contact resolution rate, record-keeping and training of new joiners, and her one-month notice period is workable; personal particulars such as age, sex, race and marital status were disregarded as they are not job-relevant.\"}",
+  "json": {
+    "score": 88,
+    "reason": "The candidate meets every stated requirement (diploma, over four years of customer service experience, fluent English, Zendesk and Salesforce CRM skills), shows strong patience and organisation through her high first-contact resolution rate, record-keeping and training of new joiners, and her one-month notice period is workable; personal particulars such as age, sex, race and marital status were disregarded as they are not job-relevant."
+  },
+  "usage": {
+    "inputTokens": 1396,
+    "outputTokens": 143
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:35.340Z"
+}

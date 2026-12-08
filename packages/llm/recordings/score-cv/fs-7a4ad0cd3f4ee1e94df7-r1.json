@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"The candidate's experience is in accounts and back-office work (answering calls for the accountant, data entry, filing) rather than the customer service, complaints handling, appointment booking or CRM work this role requires, and the CV shows no customer-facing role or CRM experience, so the fit for the job is weak, though English and Excel skills and phone experience are partly relevant.\"}",
+  "json": {
+    "score": 38,
+    "reason": "The candidate's experience is in accounts and back-office work (answering calls for the accountant, data entry, filing) rather than the customer service, complaints handling, appointment booking or CRM work this role requires, and the CV shows no customer-facing role or CRM experience, so the fit for the job is weak, though English and Excel skills and phone experience are partly relevant."
+  },
+  "usage": {
+    "inputTokens": 1751,
+    "outputTokens": 129
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:33.612Z"
+}

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 62, \"reason\": \"The candidate has over 1 year of relevant customer service experience, fluent English, and CRM-like data entry skills, but his CV lacks a formal qualification beyond O Levels (the requirement is Nitec or above), shows no evidence of CRM or invoicing experience, and his profile is generic; he also carries a one-month notice period, though his experience and calm, patient profile align reasonably with the role.\"}",
+  "json": {
+    "score": 62,
+    "reason": "The candidate has over 1 year of relevant customer service experience, fluent English, and CRM-like data entry skills, but his CV lacks a formal qualification beyond O Levels (the requirement is Nitec or above), shows no evidence of CRM or invoicing experience, and his profile is generic; he also carries a one-month notice period, though his experience and calm, patient profile align reasonably with the role."
+  },
+  "usage": {
+    "inputTokens": 1436,
+    "outputTokens": 143
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:26.483Z"
+}

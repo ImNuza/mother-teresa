@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 88, \"reason\": \"Candidate meets all stated requirements: over 1 year of customer service experience (Nov 2021 to present and Mar 2020 to Oct 2021), Nitec-level qualification, fluent English, CRM and appointment scheduling skills, payment processing, and complaint handling that matches the role; the only minor gaps are a salary expectation slightly above the advertised range and a one-month notice period, which are not scored.\"}",
+  "json": {
+    "score": 88,
+    "reason": "Candidate meets all stated requirements: over 1 year of customer service experience (Nov 2021 to present and Mar 2020 to Oct 2021), Nitec-level qualification, fluent English, CRM and appointment scheduling skills, payment processing, and complaint handling that matches the role; the only minor gaps are a salary expectation slightly above the advertised range and a one-month notice period, which are not scored."
+  },
+  "usage": {
+    "inputTokens": 1701,
+    "outputTokens": 148
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:16.446Z"
+}

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 62, \"reason\": \"Rajesh meets the core requirements with 1+ years of relevant customer service, CRM and appointment scheduling experience, Nitec qualification and fluent English, but his expected salary exceeds the S$2,400 to S$3,000 range, his one-month notice period is long, and the CV lacks evidence of the high energy and young, dynamic fit our culture seeks, though his reliability, patience and willingness to help colleagues are positives.\"}",
+  "json": {
+    "score": 62,
+    "reason": "Rajesh meets the core requirements with 1+ years of relevant customer service, CRM and appointment scheduling experience, Nitec qualification and fluent English, but his expected salary exceeds the S$2,400 to S$3,000 range, his one-month notice period is long, and the CV lacks evidence of the high energy and young, dynamic fit our culture seeks, though his reliability, patience and willingness to help colleagues are positives."
+  },
+  "usage": {
+    "inputTokens": 1521,
+    "outputTokens": 156
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:23.872Z"
+}

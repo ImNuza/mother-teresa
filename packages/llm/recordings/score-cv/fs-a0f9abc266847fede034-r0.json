@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 22, \"reason\": \"A: 6/30 (accounts and finance duties, little overlap with customer service calls, bookings or complaints); B: 8/25 (Excel and CRM-style record keeping shown, but no customer contact or booking tools); C: 15/15 (degree meets diploma-or-above requirement); D: 6/20 (concrete results such as overdue receivables cut from S$180,000 to S$45,000, but in finance rather than customer service); E: 6/10 (shift and full-time availability not stated, English written and spoken fluently, patient and organised traits partly evidenced); no experience in customer service or call centre roles, so the 1-year requirement is not met.\"}",
+  "json": {
+    "score": 22,
+    "reason": "A: 6/30 (accounts and finance duties, little overlap with customer service calls, bookings or complaints); B: 8/25 (Excel and CRM-style record keeping shown, but no customer contact or booking tools); C: 15/15 (degree meets diploma-or-above requirement); D: 6/20 (concrete results such as overdue receivables cut from S$180,000 to S$45,000, but in finance rather than customer service); E: 6/10 (shift and full-time availability not stated, English written and spoken fluently, patient and organised traits partly evidenced); no experience in customer service or call centre roles, so the 1-year requirement is not met."
+  },
+  "usage": {
+    "inputTokens": 1900,
+    "outputTokens": 227
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:02.885Z"
+}

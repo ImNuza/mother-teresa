@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 88, \"reason\": \"Strong match: four years of relevant customer service experience exceeding the one-year requirement, a diploma, fluent English, proven CRM/ticketing skills (Zendesk, Salesforce), a high first-contact resolution record and training experience, with the score held back slightly by no mention of plumbing/aircon domain knowledge or explicit scheduling and invoicing experience.\"}",
+  "json": {
+    "score": 88,
+    "reason": "Strong match: four years of relevant customer service experience exceeding the one-year requirement, a diploma, fluent English, proven CRM/ticketing skills (Zendesk, Salesforce), a high first-contact resolution record and training experience, with the score held back slightly by no mention of plumbing/aircon domain knowledge or explicit scheduling and invoicing experience."
+  },
+  "usage": {
+    "inputTokens": 1335,
+    "outputTokens": 135
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:29.973Z"
+}

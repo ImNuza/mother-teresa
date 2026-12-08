@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 35, \"reason\": \"The candidate has Nitec-level education, fluent English and relevant admin and phone experience, but lacks direct customer service or call centre experience, has no CRM background, and his profile targets accounts work rather than customer-facing service, so the fit to this role and culture is weak.\"}",
+  "json": {
+    "score": 35,
+    "reason": "The candidate has Nitec-level education, fluent English and relevant admin and phone experience, but lacks direct customer service or call centre experience, has no CRM background, and his profile targets accounts work rather than customer-facing service, so the fit to this role and culture is weak."
+  },
+  "usage": {
+    "inputTokens": 1571,
+    "outputTokens": 100
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:39.763Z"
+}

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 33, \"reason\": \"A (relevant experience) 8/30: back-office accounts assistant duties only partly match the customer-facing duties, with some phone handling; B (required skills and tools) 8/25: shows Word, Excel and data entry but no CRM, customer service or complaint handling; C (required qualifications) 15/15: Higher Nitec meets the Nitec-or-above requirement; D (evidence of results) 2/20: duties are listed but no concrete outcomes or numbers; E (other stated requirements) 0/10: no evidence of Monday to Saturday rotating shift availability or the required customer service experience of at least 1 year, and the one-month notice period is not addressed. Total 33.\"}",
+  "json": {
+    "score": 33,
+    "reason": "A (relevant experience) 8/30: back-office accounts assistant duties only partly match the customer-facing duties, with some phone handling; B (required skills and tools) 8/25: shows Word, Excel and data entry but no CRM, customer service or complaint handling; C (required qualifications) 15/15: Higher Nitec meets the Nitec-or-above requirement; D (evidence of results) 2/20: duties are listed but no concrete outcomes or numbers; E (other stated requirements) 0/10: no evidence of Monday to Saturday rotating shift availability or the required customer service experience of at least 1 year, and the one-month notice period is not addressed. Total 33."
+  },
+  "usage": {
+    "inputTokens": 1846,
+    "outputTokens": 236
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:07.577Z"
+}

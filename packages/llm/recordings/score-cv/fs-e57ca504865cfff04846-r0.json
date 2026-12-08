@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 22, \"reason\": \"The candidate's background is in accounts rather than customer service, with no call centre or customer-facing complaint handling experience, and no CRM experience, though he has Nitec qualifications, fluent English, and some phone and admin exposure; his profile is also framed around accounts work and lacks the energetic, customer-first focus the role and team culture require.\"}",
+  "json": {
+    "score": 22,
+    "reason": "The candidate's background is in accounts rather than customer service, with no call centre or customer-facing complaint handling experience, and no CRM experience, though he has Nitec qualifications, fluent English, and some phone and admin exposure; his profile is also framed around accounts work and lacks the energetic, customer-first focus the role and team culture require."
+  },
+  "usage": {
+    "inputTokens": 1571,
+    "outputTokens": 122
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:41.686Z"
+}

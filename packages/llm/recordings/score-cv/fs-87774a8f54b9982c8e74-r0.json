@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 55, \"reason\": \"Candidate meets the Nitec and 1-year customer service requirements with fluent English and relevant front-line experience, but lacks CRM and the required computer systems background, and the CV shows an apparent gap in the work history.\"}",
+  "json": {
+    "score": 55,
+    "reason": "Candidate meets the Nitec and 1-year customer service requirements with fluent English and relevant front-line experience, but lacks CRM and the required computer systems background, and the CV shows an apparent gap in the work history."
+  },
+  "usage": {
+    "inputTokens": 1507,
+    "outputTokens": 84
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:32.775Z"
+}

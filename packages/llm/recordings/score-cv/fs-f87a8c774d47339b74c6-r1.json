@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"The candidate has about 8 years of admin and accounts experience and fluent English, but she lacks the required customer service or call centre experience, has no formal qualification beyond O Levels, is seeking an accounts role rather than customer service, and the CV does not show the energy or CRM experience the role values, though her punctuality and calm, organised approach are positives.\"}",
+  "json": {
+    "score": 38,
+    "reason": "The candidate has about 8 years of admin and accounts experience and fluent English, but she lacks the required customer service or call centre experience, has no formal qualification beyond O Levels, is seeking an accounts role rather than customer service, and the CV does not show the energy or CRM experience the role values, though her punctuality and calm, organised approach are positives."
+  },
+  "usage": {
+    "inputTokens": 1443,
+    "outputTokens": 125
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:48.103Z"
+}

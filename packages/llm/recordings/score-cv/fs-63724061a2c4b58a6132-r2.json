@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"The candidate has strong numerical, audit and process skills, but she lacks the 1 year of customer service or call centre experience required by the role, has no stated CRM experience, and her expected salary of S$4,200 is well above the S$2,400 to S$3,000 range, so she is a weak fit for this customer-facing position.\"}",
+  "json": {
+    "score": 38,
+    "reason": "The candidate has strong numerical, audit and process skills, but she lacks the 1 year of customer service or call centre experience required by the role, has no stated CRM experience, and her expected salary of S$4,200 is well above the S$2,400 to S$3,000 range, so she is a weak fit for this customer-facing position."
+  },
+  "usage": {
+    "inputTokens": 1883,
+    "outputTokens": 116
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:36.593Z"
+}

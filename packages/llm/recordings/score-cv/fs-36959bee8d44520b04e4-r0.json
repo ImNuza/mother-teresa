@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 35, \"reason\": \"The candidate has solid accounts and data-entry experience with a relevant diploma and fluent English, but lacks the customer service and call centre experience required, has no evident CRM background, and their accounting focus and stated wish to learn full accounts do not match this front-line, high-energy customer role; their expected salary also exceeds the advertised range.\"}",
+  "json": {
+    "score": 35,
+    "reason": "The candidate has solid accounts and data-entry experience with a relevant diploma and fluent English, but lacks the customer service and call centre experience required, has no evident CRM background, and their accounting focus and stated wish to learn full accounts do not match this front-line, high-energy customer role; their expected salary also exceeds the advertised range."
+  },
+  "usage": {
+    "inputTokens": 1645,
+    "outputTokens": 121
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:40.638Z"
+}

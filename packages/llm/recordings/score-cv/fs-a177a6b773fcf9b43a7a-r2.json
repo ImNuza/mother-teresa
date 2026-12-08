@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"A (relevant experience) 8/30: accounts background with some invoice follow-up and customer-facing payment chasing, but no customer service or call centre role; B (required skills and tools) 8/25: shows CRM-adjacent and computer skills but no CRM, no customer service or case handling evidence; C (required qualifications) 15/15: Diploma in Accounting and Finance exceeds the Nitec/diploma requirement; D (evidence of results) 5/20: some concrete volume figures like 200 invoices a month and two bank reconciliations, but no customer outcomes; E (other stated requirements) 2/10: fluent English and Monday to Saturday rotating shift availability not stated, with one month notice noted.\"}",
+  "json": {
+    "score": 38,
+    "reason": "A (relevant experience) 8/30: accounts background with some invoice follow-up and customer-facing payment chasing, but no customer service or call centre role; B (required skills and tools) 8/25: shows CRM-adjacent and computer skills but no CRM, no customer service or case handling evidence; C (required qualifications) 15/15: Diploma in Accounting and Finance exceeds the Nitec/diploma requirement; D (evidence of results) 5/20: some concrete volume figures like 200 invoices a month and two bank reconciliations, but no customer outcomes; E (other stated requirements) 2/10: fluent English and Monday to Saturday rotating shift availability not stated, with one month notice noted."
+  },
+  "usage": {
+    "inputTokens": 1920,
+    "outputTokens": 248
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:05.859Z"
+}

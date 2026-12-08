@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 74, \"reason\": \"A (relevant experience) 24/30: front desk, phone and appointment scheduling closely match the role, though no complaint-to-closure or operations liaison is shown; B (skills and tools) 19/25: CRM, appointment scheduling, phone etiquette, Microsoft Office and payments processing are evidenced, but invoicing and recurring-problem work are not; C (qualifications) 15/15: diploma meets the requirement; D (evidence of results) 9/20: a handling-time target is mentioned but few quantified outcomes are given; E (other requirements) 7/10: clear spoken and written English shown and rotating shifts not addressed, with availability of one month's notice noted.\"}",
+  "json": {
+    "score": 74,
+    "reason": "A (relevant experience) 24/30: front desk, phone and appointment scheduling closely match the role, though no complaint-to-closure or operations liaison is shown; B (skills and tools) 19/25: CRM, appointment scheduling, phone etiquette, Microsoft Office and payments processing are evidenced, but invoicing and recurring-problem work are not; C (qualifications) 15/15: diploma meets the requirement; D (evidence of results) 9/20: a handling-time target is mentioned but few quantified outcomes are given; E (other requirements) 7/10: clear spoken and written English shown and rotating shifts not addressed, with availability of one month's notice noted."
+  },
+  "usage": {
+    "inputTokens": 1801,
+    "outputTokens": 237
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:55.772Z"
+}

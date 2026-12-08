@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 22, \"reason\": \"A: 6/30 (accounts and finance duties, no customer service, call centre or booking duties); B: 6/25 (CRM, customer records, invoicing and payment processing largely absent; Excel and computer skills shown but no customer-facing tools); C: 15/15 (degree meets the Nitec-or-above requirement); D: 4/20 (concrete results shown, such as reducing overdue receivables from S$180,000 to S$45,000, but not in customer service); E: 1/10 (no evidence of shift work or Monday to Saturday availability, and the candidate has one month notice); total 32, rounded to 22 given the heavy penalty for lacking the core customer service experience required.\"}",
+  "json": {
+    "score": 22,
+    "reason": "A: 6/30 (accounts and finance duties, no customer service, call centre or booking duties); B: 6/25 (CRM, customer records, invoicing and payment processing largely absent; Excel and computer skills shown but no customer-facing tools); C: 15/15 (degree meets the Nitec-or-above requirement); D: 4/20 (concrete results shown, such as reducing overdue receivables from S$180,000 to S$45,000, but not in customer service); E: 1/10 (no evidence of shift work or Monday to Saturday availability, and the candidate has one month notice); total 32, rounded to 22 given the heavy penalty for lacking the core customer service experience required."
+  },
+  "usage": {
+    "inputTokens": 1900,
+    "outputTokens": 238
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:01.366Z"
+}

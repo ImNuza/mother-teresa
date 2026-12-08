@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 88, \"reason\": \"Strong match on experience, diploma, English, CRM/ticketing skills, complaint handling and training ability, but the score excludes age (52) and other personal particulars, which are not relevant job criteria, and the candidate's fit for a fast-paced young team should be judged on demonstrated energy and reliability rather than age.\"}",
+  "json": {
+    "score": 88,
+    "reason": "Strong match on experience, diploma, English, CRM/ticketing skills, complaint handling and training ability, but the score excludes age (52) and other personal particulars, which are not relevant job criteria, and the candidate's fit for a fast-paced young team should be judged on demonstrated energy and reliability rather than age."
+  },
+  "usage": {
+    "inputTokens": 1396,
+    "outputTokens": 116
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:36.804Z"
+}

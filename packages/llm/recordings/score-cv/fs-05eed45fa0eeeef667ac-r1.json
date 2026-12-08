@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 82, \"reason\": \"Strong match on diploma, over 6 years of customer service and call centre experience, CRM tools (Zendesk, Salesforce), complaint handling, fluent English and coaching, though the expected salary of S$4,200 is above the advertised S$2,400 to S$3,000 range and a one-month notice period is noted.\"}",
+  "json": {
+    "score": 82,
+    "reason": "Strong match on diploma, over 6 years of customer service and call centre experience, CRM tools (Zendesk, Salesforce), complaint handling, fluent English and coaching, though the expected salary of S$4,200 is above the advertised S$2,400 to S$3,000 range and a one-month notice period is noted."
+  },
+  "usage": {
+    "inputTokens": 1606,
+    "outputTokens": 117
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:44.256Z"
+}

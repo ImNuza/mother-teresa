@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"The candidate's experience is in accounts assistance, phone answering and data entry rather than customer service or call centre work, so they do not meet the one-year customer service requirement, and they have no CRM or complaint-handling experience, though English is fluent and their Nitec and admin skills are relevant.\"}",
+  "json": {
+    "score": 38,
+    "reason": "The candidate's experience is in accounts assistance, phone answering and data entry rather than customer service or call centre work, so they do not meet the one-year customer service requirement, and they have no CRM or complaint-handling experience, though English is fluent and their Nitec and admin skills are relevant."
+  },
+  "usage": {
+    "inputTokens": 1751,
+    "outputTokens": 106
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:33.351Z"
+}

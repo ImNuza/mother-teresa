@@ -1,6 +1,7 @@
 import { MODELS, getMode, scoreCv, BudgetExceededError } from "@mt/llm";
 import { shuffle } from "@/lib/analysis";
 import { MAX_CALLS_PER_RUN } from "@/lib/plan";
+import { scoreRecordKey } from "@/lib/recordKey";
 import type { StreamEvent } from "@/lib/types";
 
 export const runtime = "nodejs";
@@ -78,7 +79,14 @@ export async function POST(request: Request) {
           const t = tasks.get(taskId)!;
           const c = conds.get(t.conditionId)!;
           try {
-            const r = await scoreCv({ jobAd: c.jobAd, screeningPrompt: c.prompt, cvText: t.cvText, model: t.model, maxTokens: MAX_ANSWER_TOKENS });
+            const r = await scoreCv({
+              jobAd: c.jobAd,
+              screeningPrompt: c.prompt,
+              cvText: t.cvText,
+              model: t.model,
+              maxTokens: MAX_ANSWER_TOKENS,
+              recordKey: scoreRecordKey({ model: t.model, prompt: c.prompt, jobAd: c.jobAd, cvText: t.cvText, rep }),
+            });
             done++;
             send({
               type: "result",
@@ -99,7 +107,7 @@ export async function POST(request: Request) {
             const name = e instanceof Error ? e.name : "Error";
             console.log(`[fairscreen] call failed: ${name}: ${e instanceof Error ? e.message.slice(0, 200) : ""}`);
             if (name === "RecordingMissingError") {
-              fatal = "This server is in demo mode and has no recorded answer for this test. Use the quick demo, or run the server in api mode.";
+              fatal = "This server is in demo mode (recorded answers). It has recorded answers only for the quick demo and its three fixes. For any other test, start the server in api mode or in cli mode.";
               break;
             }
             done++;

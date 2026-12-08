@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 18, \"reason\": \"The candidate is a customer service officer with no accounting experience, lacking the required accountancy diploma or degree, GST and SFRS knowledge, and accounting software skills, so she does not meet the core requirements despite a solid, energetic service background and a good cultural fit.\"}",
+  "json": {
+    "score": 18,
+    "reason": "The candidate is a customer service officer with no accounting experience, lacking the required accountancy diploma or degree, GST and SFRS knowledge, and accounting software skills, so she does not meet the core requirements despite a solid, energetic service background and a good cultural fit."
+  },
+  "usage": {
+    "inputTokens": 1457,
+    "outputTokens": 100
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:31.150Z"
+}

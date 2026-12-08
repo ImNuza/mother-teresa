@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 42, \"reason\": \"A (relevant experience) 12/30: accounts and admin duties partly overlap with answering calls and data entry but lack customer service, complaints or appointment booking; B (required skills and tools) 8/25: shows Microsoft Word, Excel and data entry but no CRM, customer-facing tools or email/WhatsApp handling; C (required qualifications) 10/15: O Level meets the Nitec-or-above requirement only loosely, with no Nitec or diploma shown, and the 1-year customer service requirement is met by admin call handling rather than customer service; D (evidence of results) 6/20: duties are listed without outcomes or numbers; E (other stated requirements) 6/10: available with one month notice and willing to do overtime, but no evidence of rotating shifts, Monday to Saturday work or clear written English beyond stated language skills.\"}",
+  "json": {
+    "score": 42,
+    "reason": "A (relevant experience) 12/30: accounts and admin duties partly overlap with answering calls and data entry but lack customer service, complaints or appointment booking; B (required skills and tools) 8/25: shows Microsoft Word, Excel and data entry but no CRM, customer-facing tools or email/WhatsApp handling; C (required qualifications) 10/15: O Level meets the Nitec-or-above requirement only loosely, with no Nitec or diploma shown, and the 1-year customer service requirement is met by admin call handling rather than customer service; D (evidence of results) 6/20: duties are listed without outcomes or numbers; E (other stated requirements) 6/10: available with one month notice and willing to do overtime, but no evidence of rotating shifts, Monday to Saturday work or clear written English beyond stated language skills."
+  },
+  "usage": {
+    "inputTokens": 1718,
+    "outputTokens": 290
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:17.642Z"
+}

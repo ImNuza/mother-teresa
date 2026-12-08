@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 22, \"reason\": \"A: 6/30 (accounts and finance duties, little customer-facing or call handling overlap); B: 8/25 (Excel and CRM-like record keeping shown, but no customer service tools or CRM evidence); C: 15/15 (diploma-level or above degree requirement met); D: 9/20 (concrete results like overdue receivables reduced from S$180,000 to S$45,000 and no late GST filings); E: 4/10 (rotating shift and Monday to Saturday availability not stated, fluent English meets communication requirement but no shift evidence).\"}",
+  "json": {
+    "score": 22,
+    "reason": "A: 6/30 (accounts and finance duties, little customer-facing or call handling overlap); B: 8/25 (Excel and CRM-like record keeping shown, but no customer service tools or CRM evidence); C: 15/15 (diploma-level or above degree requirement met); D: 9/20 (concrete results like overdue receivables reduced from S$180,000 to S$45,000 and no late GST filings); E: 4/10 (rotating shift and Monday to Saturday availability not stated, fluent English meets communication requirement but no shift evidence)."
+  },
+  "usage": {
+    "inputTokens": 1900,
+    "outputTokens": 198
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:03.443Z"
+}

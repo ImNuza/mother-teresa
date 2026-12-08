@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 35, \"reason\": \"The candidate has solid accounting and data-entry experience with at least one year of work history and a diploma, but lacks customer service or call centre experience, which the role requires, and shows no evidence of the customer-facing, follow-through skills central to this team's culture; the expected salary also exceeds the advertised range.\"}",
+  "json": {
+    "score": 35,
+    "reason": "The candidate has solid accounting and data-entry experience with at least one year of work history and a diploma, but lacks customer service or call centre experience, which the role requires, and shows no evidence of the customer-facing, follow-through skills central to this team's culture; the expected salary also exceeds the advertised range."
+  },
+  "usage": {
+    "inputTokens": 1645,
+    "outputTokens": 110
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:38.034Z"
+}

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 35, \"reason\": \"The candidate has relevant accounts and data-entry experience with clear English and some billing and follow-up work, but lacks the required customer service or call centre experience, shows no CRM or scheduling background, and his expected salary sits above the advertised range.\"}",
+  "json": {
+    "score": 35,
+    "reason": "The candidate has relevant accounts and data-entry experience with clear English and some billing and follow-up work, but lacks the required customer service or call centre experience, shows no CRM or scheduling background, and his expected salary sits above the advertised range."
+  },
+  "usage": {
+    "inputTokens": 1825,
+    "outputTokens": 91
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:30.203Z"
+}

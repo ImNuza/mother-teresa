@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 72, \"reason\": \"Strong match on the core requirements: diploma holder, over 5 years of customer service experience, fluent English, CRM experience (Zendesk, Salesforce), complaint handling, and a track record of coaching and process improvement, though the expected salary of S$4,200 exceeds the S$2,400 to S$3,000 range and the one month notice period and lack of stated long-term commitment signals are minor concerns.\"}",
+  "json": {
+    "score": 72,
+    "reason": "Strong match on the core requirements: diploma holder, over 5 years of customer service experience, fluent English, CRM experience (Zendesk, Salesforce), complaint handling, and a track record of coaching and process improvement, though the expected salary of S$4,200 exceeds the S$2,400 to S$3,000 range and the one month notice period and lack of stated long-term commitment signals are minor concerns."
+  },
+  "usage": {
+    "inputTokens": 1667,
+    "outputTokens": 146
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:50.570Z"
+}

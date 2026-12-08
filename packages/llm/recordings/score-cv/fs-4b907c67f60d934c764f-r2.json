@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 42, \"reason\": \"The candidate meets the Nitec education requirement and has relevant phone and admin experience, but the role requires dedicated customer service or call centre experience, which the CV does not show, and the profile targets an accounts job rather than customer service, with a one-month notice period and no CRM experience.\"}",
+  "json": {
+    "score": 42,
+    "reason": "The candidate meets the Nitec education requirement and has relevant phone and admin experience, but the role requires dedicated customer service or call centre experience, which the CV does not show, and the profile targets an accounts job rather than customer service, with a one-month notice period and no CRM experience."
+  },
+  "usage": {
+    "inputTokens": 1462,
+    "outputTokens": 103
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:06.096Z"
+}

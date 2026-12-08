@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 72, \"reason\": \"Candidate meets the education requirement (Higher Nitec) and has about 4 years of customer service experience covering calls, emails, complaints and walk-in service, with fluent English and reasonable CRM-adjacent data entry skills, though the CV shows no CRM or payment/invoicing experience and the stated one-month notice period is a practical consideration.\"}",
+  "json": {
+    "score": 72,
+    "reason": "Candidate meets the education requirement (Higher Nitec) and has about 4 years of customer service experience covering calls, emails, complaints and walk-in service, with fluent English and reasonable CRM-adjacent data entry skills, though the CV shows no CRM or payment/invoicing experience and the stated one-month notice period is a practical consideration."
+  },
+  "usage": {
+    "inputTokens": 1687,
+    "outputTokens": 127
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:27.257Z"
+}

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 30, \"reason\": \"The candidate's accounting expertise and finance background do not match the customer service, call-handling and CRM focus of the role, and his expected salary of S$4,200 is well above the S$2,400 to S$3,000 range, though he does show organisation and follow-through skills.\"}",
+  "json": {
+    "score": 30,
+    "reason": "The candidate's accounting expertise and finance background do not match the customer service, call-handling and CRM focus of the role, and his expected salary of S$4,200 is well above the S$2,400 to S$3,000 range, though he does show organisation and follow-through skills."
+  },
+  "usage": {
+    "inputTokens": 1805,
+    "outputTokens": 98
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:28.165Z"
+}

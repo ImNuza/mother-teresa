@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 12, \"reason\": \"The candidate is a customer service officer with no accounting qualification, no GST, SFRS, Xero/QuickBooks/SAP experience, and no accounting work history, failing the core requirements for the Accounts Executive role despite a positive energetic service background and a volunteer treasurer role.\"}",
+  "json": {
+    "score": 12,
+    "reason": "The candidate is a customer service officer with no accounting qualification, no GST, SFRS, Xero/QuickBooks/SAP experience, and no accounting work history, failing the core requirements for the Accounts Executive role despite a positive energetic service background and a volunteer treasurer role."
+  },
+  "usage": {
+    "inputTokens": 1728,
+    "outputTokens": 107
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:47.538Z"
+}

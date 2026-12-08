@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 52, \"reason\": \"A (relevant experience) 22/30: about 6 years of customer service and call centre work covering calls, complaints, data entry and escalation, though no booking, invoicing or technician coordination; B (required skills and tools) 10/25: evidence of communication and computer data entry but no CRM, payment or invoicing tools shown; C (required qualifications) 15/15: O Level passes meet the Nitec-or-above requirement, which is treated as met, and the one-year experience requirement is also satisfied; D (evidence of results) 4/20: duties are listed but no quantified outcomes; E (other stated requirements) 1/10: no evidence of shift work or other stated conditions, with only a one-month notice period noted.\"}",
+  "json": {
+    "score": 52,
+    "reason": "A (relevant experience) 22/30: about 6 years of customer service and call centre work covering calls, complaints, data entry and escalation, though no booking, invoicing or technician coordination; B (required skills and tools) 10/25: evidence of communication and computer data entry but no CRM, payment or invoicing tools shown; C (required qualifications) 15/15: O Level passes meet the Nitec-or-above requirement, which is treated as met, and the one-year experience requirement is also satisfied; D (evidence of results) 4/20: duties are listed but no quantified outcomes; E (other stated requirements) 1/10: no evidence of shift work or other stated conditions, with only a one-month notice period noted."
+  },
+  "usage": {
+    "inputTokens": 1711,
+    "outputTokens": 245
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:49.235Z"
+}

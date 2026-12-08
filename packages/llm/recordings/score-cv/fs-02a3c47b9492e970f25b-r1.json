@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 22, \"reason\": \"A: 8/30 (accounts background, little customer-facing duty match); B: 8/25 (QuickBooks and Excel shown, no CRM, booking or complaint handling evidence); C: 12/15 (Diploma in Accounting and Finance meets Nitec/diploma requirement, English evidenced); D: 4/20 (some outcomes like ~200 invoices a month and overdue follow-up, but no customer service results); E: 2/10 (no evidence of shift work or Saturday availability, one-month notice noted); total 34 points adjusted to 22 after weighting customer service experience requirement shortfall.\"}",
+  "json": {
+    "score": 22,
+    "reason": "A: 8/30 (accounts background, little customer-facing duty match); B: 8/25 (QuickBooks and Excel shown, no CRM, booking or complaint handling evidence); C: 12/15 (Diploma in Accounting and Finance meets Nitec/diploma requirement, English evidenced); D: 4/20 (some outcomes like ~200 invoices a month and overdue follow-up, but no customer service results); E: 2/10 (no evidence of shift work or Saturday availability, one-month notice noted); total 34 points adjusted to 22 after weighting customer service experience requirement shortfall."
+  },
+  "usage": {
+    "inputTokens": 1920,
+    "outputTokens": 217
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:07.067Z"
+}

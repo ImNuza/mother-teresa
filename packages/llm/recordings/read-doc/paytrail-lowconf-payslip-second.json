@@ -1,0 +1,90 @@
+{
+  "task": "read-doc",
+  "model": "claude-sonnet-5-5",
+  "text": "{\"fields\":{\"employerName\":{\"value\":\"TORVANNE STEEL WORKS PTE LTD\",\"confidence\":0.97},\"employeeName\":{\"value\":\"Zaw Thet Paing\",\"confidence\":0.97},\"paymentDate\":{\"value\":\"2026-12-05\",\"confidence\":0.96},\"salaryPeriodStart\":{\"value\":\"2026-11-01\",\"confidence\":0.97},\"salaryPeriodEnd\":{\"value\":\"2026-11-30\",\"confidence\":0.97},\"basicSalary\":{\"value\":700.00,\"confidence\":0.97},\"allowancesTotal\":{\"value\":0.00,\"confidence\":0.95},\"additionalPaymentsTotal\":{\"value\":53.84,\"confidence\":0.96},\"overtimeHours\":{\"value\":36,\"confidence\":0.96},\"overtimePay\":{\"value\":198.36,\"confidence\":0.96},\"deductionsTotal\":{\"value\":120.00,\"confidence\":0.97},\"netPay\":{\"value\":832.20,\"confidence\":0.97}},\"lines\":[{\"label\":\"Basic salary\",\"amount\":700.00,\"side\":\"payment\"},{\"label\":\"Rest day pay\",\"amount\":53.84,\"side\":\"payment\"},{\"label\":\"Accommodation\",\"amount\":100.00,\"side\":\"deduction\"},{\"label\":\"Utilities\",\"amount\":20.00,\"side\":\"deduction\"},{\"label\":\"Overtime pay\",\"amount\":198.36,\"side\":\"payment\"}]}",
+  "json": {
+    "fields": {
+      "employerName": {
+        "value": "TORVANNE STEEL WORKS PTE LTD",
+        "confidence": 0.97
+      },
+      "employeeName": {
+        "value": "Zaw Thet Paing",
+        "confidence": 0.97
+      },
+      "paymentDate": {
+        "value": "2026-12-05",
+        "confidence": 0.96
+      },
+      "salaryPeriodStart": {
+        "value": "2026-11-01",
+        "confidence": 0.97
+      },
+      "salaryPeriodEnd": {
+        "value": "2026-11-30",
+        "confidence": 0.97
+      },
+      "basicSalary": {
+        "value": 700,
+        "confidence": 0.97
+      },
+      "allowancesTotal": {
+        "value": 0,
+        "confidence": 0.95
+      },
+      "additionalPaymentsTotal": {
+        "value": 53.84,
+        "confidence": 0.96
+      },
+      "overtimeHours": {
+        "value": 36,
+        "confidence": 0.96
+      },
+      "overtimePay": {
+        "value": 198.36,
+        "confidence": 0.96
+      },
+      "deductionsTotal": {
+        "value": 120,
+        "confidence": 0.97
+      },
+      "netPay": {
+        "value": 832.2,
+        "confidence": 0.97
+      }
+    },
+    "lines": [
+      {
+        "label": "Basic salary",
+        "amount": 700,
+        "side": "payment"
+      },
+      {
+        "label": "Rest day pay",
+        "amount": 53.84,
+        "side": "payment"
+      },
+      {
+        "label": "Accommodation",
+        "amount": 100,
+        "side": "deduction"
+      },
+      {
+        "label": "Utilities",
+        "amount": 20,
+        "side": "deduction"
+      },
+      {
+        "label": "Overtime pay",
+        "amount": 198.36,
+        "side": "payment"
+      }
+    ]
+  },
+  "usage": {
+    "inputTokens": 4388,
+    "outputTokens": 482
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:53.760Z"
+}

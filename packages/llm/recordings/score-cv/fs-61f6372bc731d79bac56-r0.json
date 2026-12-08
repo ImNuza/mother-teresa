@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 22, \"reason\": \"The candidate is a detail-minded accountant with strong finance and audit skills but no customer service or call centre experience, which the role requires, and their expected salary (S$4,200) is well above the S$2,400 to S$3,000 range, with a one-month notice period and a career focus on full set accounts rather than front-line customer work.\"}",
+  "json": {
+    "score": 22,
+    "reason": "The candidate is a detail-minded accountant with strong finance and audit skills but no customer service or call centre experience, which the role requires, and their expected salary (S$4,200) is well above the S$2,400 to S$3,000 range, with a one-month notice period and a career focus on full set accounts rather than front-line customer work."
+  },
+  "usage": {
+    "inputTokens": 1596,
+    "outputTokens": 117
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:08.047Z"
+}

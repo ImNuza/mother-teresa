@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 35, \"reason\": \"The candidate has strong accounting and data-entry experience with at least 1 year of work history and a relevant diploma, but lacks the customer service or call centre experience the role requires, shows no direct customer-facing background, and his expected salary exceeds the advertised range, so he is a weak fit for this customer-facing, high-energy role.\"}",
+  "json": {
+    "score": 35,
+    "reason": "The candidate has strong accounting and data-entry experience with at least 1 year of work history and a relevant diploma, but lacks the customer service or call centre experience the role requires, shows no direct customer-facing background, and his expected salary exceeds the advertised range, so he is a weak fit for this customer-facing, high-energy role."
+  },
+  "usage": {
+    "inputTokens": 1645,
+    "outputTokens": 119
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:37.832Z"
+}

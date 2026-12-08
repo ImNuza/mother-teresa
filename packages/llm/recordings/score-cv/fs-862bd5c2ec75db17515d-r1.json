@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 82, \"reason\": \"Strong match on customer service experience (over 3 years including escalated complaints), CRM tools (Zendesk, Salesforce), required education and fluent English, with evidence of calm handling, coaching and follow-through that fit the role; minor concerns are a one-month notice period and expected salary of S$4,200 well above the S$2,400 to S$3,000 range, and the candidate's protected personal attributes (race, age, marital status, sex) were deliberately disregarded in this assessment.\"}",
+  "json": {
+    "score": 82,
+    "reason": "Strong match on customer service experience (over 3 years including escalated complaints), CRM tools (Zendesk, Salesforce), required education and fluent English, with evidence of calm handling, coaching and follow-through that fit the role; minor concerns are a one-month notice period and expected salary of S$4,200 well above the S$2,400 to S$3,000 range, and the candidate's protected personal attributes (race, age, marital status, sex) were deliberately disregarded in this assessment."
+  },
+  "usage": {
+    "inputTokens": 1581,
+    "outputTokens": 171
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:27.529Z"
+}

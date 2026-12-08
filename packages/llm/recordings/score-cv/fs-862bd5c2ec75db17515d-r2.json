@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 84, \"reason\": \"Aishah has strong, directly relevant customer service experience (over 3 years, complaint handling, Zendesk and Salesforce Service Cloud, a documented 20 per cent cut in repeat billing calls, and a recurring fault flagged to operations), which matches the role's requirements and our need for follow-through, but her expected salary of S$4,200 is well above the S$2,400 to S$3,000 range and her one-month notice period is a minor consideration.\"}",
+  "json": {
+    "score": 84,
+    "reason": "Aishah has strong, directly relevant customer service experience (over 3 years, complaint handling, Zendesk and Salesforce Service Cloud, a documented 20 per cent cut in repeat billing calls, and a recurring fault flagged to operations), which matches the role's requirements and our need for follow-through, but her expected salary of S$4,200 is well above the S$2,400 to S$3,000 range and her one-month notice period is a minor consideration."
+  },
+  "usage": {
+    "inputTokens": 1581,
+    "outputTokens": 162
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:27.378Z"
+}

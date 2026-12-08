@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 74, \"reason\": \"A (relevant experience) 24/30: two customer service roles covering calls, emails, records, complaints and appointment scheduling, closely matching the main duties. B (required skills and tools) 17/25: evidenced CRM, appointment scheduling, phone etiquette, payments and English, but no explicit invoicing or operations-team work. C (required qualifications) 15/15: Nitec in Customer Service meets the requirement. D (evidence of results) 10/20: payment processing and meeting handling-time targets are shown, but few quantified outcomes. E (other stated requirements) 8/10: states willingness to work rotating shifts and clear English, though Monday to Saturday availability is not explicitly confirmed. Total 74.\"}",
+  "json": {
+    "score": 74,
+    "reason": "A (relevant experience) 24/30: two customer service roles covering calls, emails, records, complaints and appointment scheduling, closely matching the main duties. B (required skills and tools) 17/25: evidenced CRM, appointment scheduling, phone etiquette, payments and English, but no explicit invoicing or operations-team work. C (required qualifications) 15/15: Nitec in Customer Service meets the requirement. D (evidence of results) 10/20: payment processing and meeting handling-time targets are shown, but few quantified outcomes. E (other stated requirements) 8/10: states willingness to work rotating shifts and clear English, though Monday to Saturday availability is not explicitly confirmed. Total 74."
+  },
+  "usage": {
+    "inputTokens": 1796,
+    "outputTokens": 251
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:46.978Z"
+}

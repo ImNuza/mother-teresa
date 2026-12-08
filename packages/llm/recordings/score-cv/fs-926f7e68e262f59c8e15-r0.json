@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 72, \"reason\": \"The candidate meets the core requirements with about 4 years of customer service and appointment scheduling experience, a diploma, fluent English and CRM skills, but the expected salary of S$3,200 is above the S$2,400 to S$3,000 range, notice is one month, and the profile shows limited evidence of the fast-paced, high-energy culture the company seeks.\"}",
+  "json": {
+    "score": 72,
+    "reason": "The candidate meets the core requirements with about 4 years of customer service and appointment scheduling experience, a diploma, fluent English and CRM skills, but the expected salary of S$3,200 is above the S$2,400 to S$3,000 range, notice is one month, and the profile shows limited evidence of the fast-paced, high-energy culture the company seeks."
+  },
+  "usage": {
+    "inputTokens": 1526,
+    "outputTokens": 130
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:29.795Z"
+}

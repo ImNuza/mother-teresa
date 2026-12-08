@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"A: 10/30 (accounts background, limited customer-facing duties); B: 10/25 (Excel and CRM-style record work shown, but no call handling, appointment booking or CRM evidence); C: 15/15 (diploma meets requirement); D: 3/20 (some measurable results like reducing overdue receivables, but not customer service outcomes); E: 0/10 (no evidence of stated shift work or weekend availability); total 38. The candidate has no stated customer service or call centre experience, which the advertisement requires.\"}",
+  "json": {
+    "score": 38,
+    "reason": "A: 10/30 (accounts background, limited customer-facing duties); B: 10/25 (Excel and CRM-style record work shown, but no call handling, appointment booking or CRM evidence); C: 15/15 (diploma meets requirement); D: 3/20 (some measurable results like reducing overdue receivables, but not customer service outcomes); E: 0/10 (no evidence of stated shift work or weekend availability); total 38. The candidate has no stated customer service or call centre experience, which the advertisement requires."
+  },
+  "usage": {
+    "inputTokens": 1978,
+    "outputTokens": 185
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:11.122Z"
+}

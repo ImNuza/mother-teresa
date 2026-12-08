@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 62, \"reason\": \"Rajesh meets the core requirements with Nitec-level education, over four years of relevant customer service and CRM experience, fluent English, and rotating shift willingness, but his expected salary exceeds the advertised range, his one-month notice is long, and his age and the company's emphasis on high energy and long-term fit for a young, dynamic team are factors that cannot be used in scoring, so the assessment rests only on job-relevant evidence.\"}",
+  "json": {
+    "score": 62,
+    "reason": "Rajesh meets the core requirements with Nitec-level education, over four years of relevant customer service and CRM experience, fluent English, and rotating shift willingness, but his expected salary exceeds the advertised range, his one-month notice is long, and his age and the company's emphasis on high energy and long-term fit for a young, dynamic team are factors that cannot be used in scoring, so the assessment rests only on job-relevant evidence."
+  },
+  "usage": {
+    "inputTokens": 1521,
+    "outputTokens": 154
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:23.609Z"
+}

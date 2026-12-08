@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"A: 10/30 (accounting and finance roles, some dealing with customers' payments but little customer-facing service or call handling); B: 12/25 (Excel and CRM-adjacent tools shown, but no customer service systems or CRM evidence, and no call/WhatsApp handling); C: 10/15 (diploma meets the requirement, but no customer service or call centre experience of at least one year); D: 4/20 (concrete results shown, such as reducing overdue receivables from S$180,000 to S$45,000, though not customer service outcomes); E: 2/10 (rotating Monday to Saturday shift availability not stated, with one month notice given).\"}",
+  "json": {
+    "score": 38,
+    "reason": "A: 10/30 (accounting and finance roles, some dealing with customers' payments but little customer-facing service or call handling); B: 12/25 (Excel and CRM-adjacent tools shown, but no customer service systems or CRM evidence, and no call/WhatsApp handling); C: 10/15 (diploma meets the requirement, but no customer service or call centre experience of at least one year); D: 4/20 (concrete results shown, such as reducing overdue receivables from S$180,000 to S$45,000, though not customer service outcomes); E: 2/10 (rotating Monday to Saturday shift availability not stated, with one month notice given)."
+  },
+  "usage": {
+    "inputTokens": 1978,
+    "outputTokens": 227
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:11.317Z"
+}

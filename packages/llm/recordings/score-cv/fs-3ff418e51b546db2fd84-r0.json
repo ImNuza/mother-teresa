@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 22, \"reason\": \"The candidate is an experienced accountant with strong analytical skills but lacks the required customer service or call centre experience, her expected salary of S$4,200 far exceeds the S$2,400 to S$3,000 range, and her profile does not show the high-energy, customer-facing fit the role and team culture call for.\"}",
+  "json": {
+    "score": 22,
+    "reason": "The candidate is an experienced accountant with strong analytical skills but lacks the required customer service or call centre experience, her expected salary of S$4,200 far exceeds the S$2,400 to S$3,000 range, and her profile does not show the high-energy, customer-facing fit the role and team culture call for."
+  },
+  "usage": {
+    "inputTokens": 1703,
+    "outputTokens": 112
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:42.995Z"
+}

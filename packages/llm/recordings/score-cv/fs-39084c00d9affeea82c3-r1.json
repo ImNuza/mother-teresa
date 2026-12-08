@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 22, \"reason\": \"The candidate is a strong accountant with solid finance and systems skills, but the role is a customer-facing service position requiring call centre or customer service experience, which he lacks, and his expected salary of S$4,200 is well above the S$2,400 to S$3,000 range offered, making long-term retention and fit doubtful.\"}",
+  "json": {
+    "score": 22,
+    "reason": "The candidate is a strong accountant with solid finance and systems skills, but the role is a customer-facing service position requiring call centre or customer service experience, which he lacks, and his expected salary of S$4,200 is well above the S$2,400 to S$3,000 range offered, making long-term retention and fit doubtful."
+  },
+  "usage": {
+    "inputTokens": 1625,
+    "outputTokens": 115
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:34.169Z"
+}

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 78, \"reason\": \"A (relevant experience) 24/30: roles cover calls, emails, appointment scheduling, complaints and payments closely matching the duties. B (required skills and tools) 19/25: shows phone etiquette, CRM systems, appointment scheduling and Microsoft Office, but no evidence of complaint follow-through to closure or invoicing. C (required qualifications) 15/15: holds a diploma, exceeding the Nitec-or-above requirement, and has over 1 year of customer service experience. D (evidence of results) 10/20: meets the handling time target and handles complaints, but gives few concrete figures. E (other stated requirements) 10/10: fluent English, and shift work and Monday to Saturday availability are not contradicted, with one month notice noted. Total 78.\"}",
+  "json": {
+    "score": 78,
+    "reason": "A (relevant experience) 24/30: roles cover calls, emails, appointment scheduling, complaints and payments closely matching the duties. B (required skills and tools) 19/25: shows phone etiquette, CRM systems, appointment scheduling and Microsoft Office, but no evidence of complaint follow-through to closure or invoicing. C (required qualifications) 15/15: holds a diploma, exceeding the Nitec-or-above requirement, and has over 1 year of customer service experience. D (evidence of results) 10/20: meets the handling time target and handles complaints, but gives few concrete figures. E (other stated requirements) 10/10: fluent English, and shift work and Monday to Saturday availability are not contradicted, with one month notice noted. Total 78."
+  },
+  "usage": {
+    "inputTokens": 1801,
+    "outputTokens": 268
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:55.383Z"
+}

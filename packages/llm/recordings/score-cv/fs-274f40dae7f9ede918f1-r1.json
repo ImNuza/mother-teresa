@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 22, \"reason\": \"The candidate is an accounts assistant seeking an accounts role with no customer service or call centre experience, while the job requires at least one year of customer service experience, CRM familiarity, and a customer-facing focus; his accounting background and English fluency offer only partial relevance, and his age and career profile may weaken fit with a young, fast-growing team, though the score rests on job and culture fit rather than age.\"}",
+  "json": {
+    "score": 22,
+    "reason": "The candidate is an accounts assistant seeking an accounts role with no customer service or call centre experience, while the job requires at least one year of customer service experience, CRM familiarity, and a customer-facing focus; his accounting background and English fluency offer only partial relevance, and his age and career profile may weaken fit with a young, fast-growing team, though the score rests on job and culture fit rather than age."
+  },
+  "usage": {
+    "inputTokens": 1571,
+    "outputTokens": 140
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:41.063Z"
+}

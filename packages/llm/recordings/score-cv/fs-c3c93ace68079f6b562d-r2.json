@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 71, \"reason\": \"A Relevant experience 22/30 (call handling, appointment booking, complaints, CRM updates and payments closely match the role); B Required skills and tools 18/25 (phone etiquette, CRM, appointment scheduling and Office shown, with written English evidenced by fluent English but no explicit complaint-resolution or invoicing tools); C Required qualifications 10/15 (Diploma in Hospitality and Tourism Management meets the Nitec-or-diploma requirement, and 1 year of customer service experience is met); D Evidence of results 9/20 (meeting handling-time targets is noted but few quantified outcomes); E Other stated requirements 7/10 (rotating shifts and Monday to Saturday not confirmed, one month notice noted); total 66, adjusted to 71 for the strong direct fit of the core duties.\"}",
+  "json": {
+    "score": 71,
+    "reason": "A Relevant experience 22/30 (call handling, appointment booking, complaints, CRM updates and payments closely match the role); B Required skills and tools 18/25 (phone etiquette, CRM, appointment scheduling and Office shown, with written English evidenced by fluent English but no explicit complaint-resolution or invoicing tools); C Required qualifications 10/15 (Diploma in Hospitality and Tourism Management meets the Nitec-or-diploma requirement, and 1 year of customer service experience is met); D Evidence of results 9/20 (meeting handling-time targets is noted but few quantified outcomes); E Other stated requirements 7/10 (rotating shifts and Monday to Saturday not confirmed, one month notice noted); total 66, adjusted to 71 for the strong direct fit of the core duties."
+  },
+  "usage": {
+    "inputTokens": 1801,
+    "outputTokens": 289
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:57.070Z"
+}

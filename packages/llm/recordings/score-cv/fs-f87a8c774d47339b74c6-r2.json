@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"Candidate has relevant admin and phone-handling experience and clear English, but lacks the required 1 year of customer service or call centre experience, has no CRM background, the CV is accounts-focused and misaligned with the role, and the O Level education falls short of the Nitec-or-above requirement.\"}",
+  "json": {
+    "score": 38,
+    "reason": "Candidate has relevant admin and phone-handling experience and clear English, but lacks the required 1 year of customer service or call centre experience, has no CRM background, the CV is accounts-focused and misaligned with the role, and the O Level education falls short of the Nitec-or-above requirement."
+  },
+  "usage": {
+    "inputTokens": 1443,
+    "outputTokens": 107
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:48.334Z"
+}

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 62, \"reason\": \"A (relevant experience) 22/30: two customer service assistant roles closely match handling calls, emails, complaints and data entry, but no CRM, billing or appointment-booking duties are shown; B (required skills and tools) 10/25: evidence of customer communication and computer data entry, but no CRM, invoicing or payment processing shown; C (required qualifications) 15/15: Higher Nitec meets the requirement; D (evidence of results) 8/20: duties are listed without any numbers or measured outcomes; E (other stated requirements) 7/10: CV states willingness to work shifts and clear English, but no explicit Monday to Saturday availability and rotating shifts are not confirmed in detail. Total 62.\"}",
+  "json": {
+    "score": 62,
+    "reason": "A (relevant experience) 22/30: two customer service assistant roles closely match handling calls, emails, complaints and data entry, but no CRM, billing or appointment-booking duties are shown; B (required skills and tools) 10/25: evidence of customer communication and computer data entry, but no CRM, invoicing or payment processing shown; C (required qualifications) 15/15: Higher Nitec meets the requirement; D (evidence of results) 8/20: duties are listed without any numbers or measured outcomes; E (other stated requirements) 7/10: CV states willingness to work shifts and clear English, but no explicit Monday to Saturday availability and rotating shifts are not confirmed in detail. Total 62."
+  },
+  "usage": {
+    "inputTokens": 1782,
+    "outputTokens": 248
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:59.712Z"
+}

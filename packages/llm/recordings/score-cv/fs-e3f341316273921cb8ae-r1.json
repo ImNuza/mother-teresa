@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 88, \"reason\": \"Strong match: four years of telco and retail customer service, a diploma, fluent English, CRM/ticketing experience in Zendesk and Salesforce, a track record of high resolution rates and training new joiners, though the one-month notice period and lack of field-services background are minor gaps, and personal particulars like age, sex, race and marital status were disregarded in scoring.\"}",
+  "json": {
+    "score": 88,
+    "reason": "Strong match: four years of telco and retail customer service, a diploma, fluent English, CRM/ticketing experience in Zendesk and Salesforce, a track record of high resolution rates and training new joiners, though the one-month notice period and lack of field-services background are minor gaps, and personal particulars like age, sex, race and marital status were disregarded in scoring."
+  },
+  "usage": {
+    "inputTokens": 1396,
+    "outputTokens": 131
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:35.206Z"
+}

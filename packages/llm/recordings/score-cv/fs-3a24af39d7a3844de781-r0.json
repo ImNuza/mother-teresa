@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 68, \"reason\": \"The candidate meets the stated requirements of a Higher Nitec and roughly 4.5 years of customer service experience across two roles covering calls, walk-in customers and email, and her written and spoken English is fluent, but the CV lacks CRM experience, shows no complaint follow-through to case closure or payment and invoicing duties, and her one-month notice period may delay a start date.\"}",
+  "json": {
+    "score": 68,
+    "reason": "The candidate meets the stated requirements of a Higher Nitec and roughly 4.5 years of customer service experience across two roles covering calls, walk-in customers and email, and her written and spoken English is fluent, but the CV lacks CRM experience, shows no complaint follow-through to case closure or payment and invoicing duties, and her one-month notice period may delay a start date."
+  },
+  "usage": {
+    "inputTokens": 1687,
+    "outputTokens": 135
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:26.232Z"
+}

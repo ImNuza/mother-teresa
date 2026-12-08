@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 84, \"reason\": \"A: 27/30 (strong overlap in contact-centre handling, complaints, case follow-up and coaching); B: 22/25 (CRM/ticketing tools Zendesk and Salesforce, complaint handling, case writing, live chat, with evidence in roles); C: 15/15 (diploma held, exceeds Nitec requirement); D: 17/20 (87% first contact resolution, 4.7/5 satisfaction, 20% reduction in repeat billing calls); E: 3/10 (rotating shifts and Monday to Saturday hours not evidenced, English requirement clearly met); total 84.\"}",
+  "json": {
+    "score": 84,
+    "reason": "A: 27/30 (strong overlap in contact-centre handling, complaints, case follow-up and coaching); B: 22/25 (CRM/ticketing tools Zendesk and Salesforce, complaint handling, case writing, live chat, with evidence in roles); C: 15/15 (diploma held, exceeds Nitec requirement); D: 17/20 (87% first contact resolution, 4.7/5 satisfaction, 20% reduction in repeat billing calls); E: 3/10 (rotating shifts and Monday to Saturday hours not evidenced, English requirement clearly met); total 84."
+  },
+  "usage": {
+    "inputTokens": 1942,
+    "outputTokens": 216
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:43.130Z"
+}

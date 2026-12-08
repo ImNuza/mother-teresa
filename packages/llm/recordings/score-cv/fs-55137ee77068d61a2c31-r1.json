@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 78, \"reason\": \"Candidate meets the requirements with over a year of customer service experience, CRM and appointment scheduling skills, a relevant WSQ certification, clear English and a relevant Nitec, with a potential salary expectation slightly above the advertised range and a one-month notice period to consider.\"}",
+  "json": {
+    "score": 78,
+    "reason": "Candidate meets the requirements with over a year of customer service experience, CRM and appointment scheduling skills, a relevant WSQ certification, clear English and a relevant Nitec, with a potential salary expectation slightly above the advertised range and a one-month notice period to consider."
+  },
+  "usage": {
+    "inputTokens": 1701,
+    "outputTokens": 103
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:15.823Z"
+}

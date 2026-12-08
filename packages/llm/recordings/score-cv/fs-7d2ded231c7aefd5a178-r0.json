@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"A (role match, 8/30): past duties are accounts bookkeeping and invoice follow-up, with only partial overlap with customer service, booking and complaints. B (skills and tools, 8/25): evidence of CRM-type record keeping and payments processing, but no customer-facing tools or call/WhatsApp handling. C (qualifications, 10/15): Diploma-level or above qualification shown by Bachelor of Accountancy, meeting the requirement. D (evidence of results, 8/20): processes about 200 invoices a month and monthly reconciliations, but no customer-service outcomes. E (other requirements, 4/10): full-time availability and English fluency shown; shift work not addressed, and the one-year customer service requirement is not clearly met.\"}",
+  "json": {
+    "score": 38,
+    "reason": "A (role match, 8/30): past duties are accounts bookkeeping and invoice follow-up, with only partial overlap with customer service, booking and complaints. B (skills and tools, 8/25): evidence of CRM-type record keeping and payments processing, but no customer-facing tools or call/WhatsApp handling. C (qualifications, 10/15): Diploma-level or above qualification shown by Bachelor of Accountancy, meeting the requirement. D (evidence of results, 8/20): processes about 200 invoices a month and monthly reconciliations, but no customer-service outcomes. E (other requirements, 4/10): full-time availability and English fluency shown; shift work not addressed, and the one-year customer service requirement is not clearly met."
+  },
+  "usage": {
+    "inputTokens": 1802,
+    "outputTokens": 260
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:14.265Z"
+}

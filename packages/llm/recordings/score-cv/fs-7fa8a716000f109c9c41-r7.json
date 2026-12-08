@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 88, \"reason\": \"Candidate has four years of customer service experience including call centre work, a diploma, fluent English, CRM/ticketing skills (Zendesk, Salesforce), strong first-contact resolution and complaint handling, meeting nearly all requirements; minor gaps are no explicit mention of payments/invoicing or appointment booking, and the CV includes personal particulars like age, race and marital status which should not factor into the score.\"}",
+  "json": {
+    "score": 88,
+    "reason": "Candidate has four years of customer service experience including call centre work, a diploma, fluent English, CRM/ticketing skills (Zendesk, Salesforce), strong first-contact resolution and complaint handling, meeting nearly all requirements; minor gaps are no explicit mention of payments/invoicing or appointment booking, and the CV includes personal particulars like age, race and marital status which should not factor into the score."
+  },
+  "usage": {
+    "inputTokens": 1335,
+    "outputTokens": 148
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:27.996Z"
+}

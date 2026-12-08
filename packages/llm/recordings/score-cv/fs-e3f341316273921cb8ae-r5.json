@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 88, \"reason\": \"The candidate meets every stated requirement with strong, relevant customer service experience (four years, telco call centre and service desk), proven first-contact resolution, CRM/ticketing skills, fluent English, and a diploma, and her training and process-improvement record suggests reliability and fit with a dynamic team, though her one-month notice period and lack of field-service or aircon/plumbing exposure are minor drawbacks; age, sex, race, and marital status were disregarded in scoring.\"}",
+  "json": {
+    "score": 88,
+    "reason": "The candidate meets every stated requirement with strong, relevant customer service experience (four years, telco call centre and service desk), proven first-contact resolution, CRM/ticketing skills, fluent English, and a diploma, and her training and process-improvement record suggests reliability and fit with a dynamic team, though her one-month notice period and lack of field-service or aircon/plumbing exposure are minor drawbacks; age, sex, race, and marital status were disregarded in scoring."
+  },
+  "usage": {
+    "inputTokens": 1396,
+    "outputTokens": 168
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:35.516Z"
+}

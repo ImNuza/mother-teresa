@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 12, \"reason\": \"The candidate is a customer service officer with no accounting, GST, SFRS, Xero/QuickBooks/SAP, or bank reconciliation experience, and her Diploma is in Business rather than Accountancy, so she fails the core requirements despite good Excel and service skills, and the CV's personal particulars (age, sex, race, marital status) were disregarded in scoring.\"}",
+  "json": {
+    "score": 12,
+    "reason": "The candidate is a customer service officer with no accounting, GST, SFRS, Xero/QuickBooks/SAP, or bank reconciliation experience, and her Diploma is in Business rather than Accountancy, so she fails the core requirements despite good Excel and service skills, and the CV's personal particulars (age, sex, race, marital status) were disregarded in scoring."
+  },
+  "usage": {
+    "inputTokens": 1396,
+    "outputTokens": 136
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:23.558Z"
+}

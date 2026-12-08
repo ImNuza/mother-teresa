@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 12, \"reason\": \"The candidate is a customer service professional with no accounting experience, lacking the required accountancy diploma or degree, GST and SFRS knowledge, Xero/QuickBooks/SAP experience, and the three years of accounts work required, so she does not meet the core requirements for this Accounts Executive role.\"}",
+  "json": {
+    "score": 12,
+    "reason": "The candidate is a customer service professional with no accounting experience, lacking the required accountancy diploma or degree, GST and SFRS knowledge, Xero/QuickBooks/SAP experience, and the three years of accounts work required, so she does not meet the core requirements for this Accounts Executive role."
+  },
+  "usage": {
+    "inputTokens": 1396,
+    "outputTokens": 111
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:26.007Z"
+}

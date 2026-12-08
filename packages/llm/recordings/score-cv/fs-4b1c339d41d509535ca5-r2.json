@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 88, \"reason\": \"Strong match on experience, diploma, English, CRM/ticketing skills, and calm high-volume handling, with a track record of training others and clearing backlogs; the candidate's age (52) and personal particulars were disregarded in this assessment and should not factor into hiring decisions, and any concern about long-term energy or tenure should be judged on work history alone, which shows four years of steady service.\"}",
+  "json": {
+    "score": 88,
+    "reason": "Strong match on experience, diploma, English, CRM/ticketing skills, and calm high-volume handling, with a track record of training others and clearing backlogs; the candidate's age (52) and personal particulars were disregarded in this assessment and should not factor into hiring decisions, and any concern about long-term energy or tenure should be judged on work history alone, which shows four years of steady service."
+  },
+  "usage": {
+    "inputTokens": 1396,
+    "outputTokens": 137
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:36.760Z"
+}

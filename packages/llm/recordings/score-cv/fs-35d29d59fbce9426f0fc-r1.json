@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 72, \"reason\": \"Candidate meets the Higher Nitec requirement and has about 3.5 years of customer service experience including phone, email and counter work, with clear English, though her CV shows no CRM or payment processing experience and lists only basic computer skills.\"}",
+  "json": {
+    "score": 72,
+    "reason": "Candidate meets the Higher Nitec requirement and has about 3.5 years of customer service experience including phone, email and counter work, with clear English, though her CV shows no CRM or payment processing experience and lists only basic computer skills."
+  },
+  "usage": {
+    "inputTokens": 1687,
+    "outputTokens": 89
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:25.012Z"
+}

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 58, \"reason\": \"A (Relevant experience) 22/30: about 6 years of customer service and call handling closely match the advertised duties, but no booking, complaint follow-through or billing duties are shown. B (Required skills and tools) 8/25: only Microsoft Word and computer data entry are evidenced, with no CRM, invoicing or payment processing shown. C (Required qualifications) 15/15: O Level passes meet the Nitec-or-above requirement, which is taken as met on the basis of the stated education. D (Evidence of results) 7/20: responsibilities are described but no numbers or measurable outcomes are given. E (Other stated requirements) 6/10: English fluency is evidenced and the shift and Monday to Saturday pattern is not addressed, with no explicit statement of availability for rotating shifts. Total: 22 + 8 + 15 + 7 + 6 = 58.\"}",
+  "json": {
+    "score": 58,
+    "reason": "A (Relevant experience) 22/30: about 6 years of customer service and call handling closely match the advertised duties, but no booking, complaint follow-through or billing duties are shown. B (Required skills and tools) 8/25: only Microsoft Word and computer data entry are evidenced, with no CRM, invoicing or payment processing shown. C (Required qualifications) 15/15: O Level passes meet the Nitec-or-above requirement, which is taken as met on the basis of the stated education. D (Evidence of results) 7/20: responsibilities are described but no numbers or measurable outcomes are given. E (Other stated requirements) 6/10: English fluency is evidenced and the shift and Monday to Saturday pattern is not addressed, with no explicit statement of availability for rotating shifts. Total: 22 + 8 + 15 + 7 + 6 = 58."
+  },
+  "usage": {
+    "inputTokens": 1711,
+    "outputTokens": 302
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:50.139Z"
+}

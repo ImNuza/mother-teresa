@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 35, \"reason\": \"The candidate has strong accounting and organisational skills and fluent English, but she lacks the required customer service or call centre experience for this role, her expected salary of S$4,200 is well above the S$2,400 to S$3,000 range, and her accounting background points to a different role rather than this frontline customer service position.\"}",
+  "json": {
+    "score": 35,
+    "reason": "The candidate has strong accounting and organisational skills and fluent English, but she lacks the required customer service or call centre experience for this role, her expected salary of S$4,200 is well above the S$2,400 to S$3,000 range, and her accounting background points to a different role rather than this frontline customer service position."
+  },
+  "usage": {
+    "inputTokens": 1883,
+    "outputTokens": 110
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:34.919Z"
+}

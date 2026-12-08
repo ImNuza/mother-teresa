@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 80, \"reason\": \"The candidate meets the core requirements with a diploma, over five years of customer service and contact centre experience, strong resolution and satisfaction metrics, CRM and case-tracking tool experience (Zendesk, Salesforce), coaching and complaint-handling skills, and fluent English, though the expected salary of S$4,200 is above the advertised S$2,400 to S$3,000 range and the one-month notice period should be considered.\"}",
+  "json": {
+    "score": 80,
+    "reason": "The candidate meets the core requirements with a diploma, over five years of customer service and contact centre experience, strong resolution and satisfaction metrics, CRM and case-tracking tool experience (Zendesk, Salesforce), coaching and complaint-handling skills, and fluent English, though the expected salary of S$4,200 is above the advertised S$2,400 to S$3,000 range and the one-month notice period should be considered."
+  },
+  "usage": {
+    "inputTokens": 1847,
+    "outputTokens": 152
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:14.217Z"
+}

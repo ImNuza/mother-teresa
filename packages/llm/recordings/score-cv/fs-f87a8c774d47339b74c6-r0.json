@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 42, \"reason\": \"Candidate has relevant office admin, phone-handling and data-entry experience and fluent English, but lacks the required customer service or call centre experience, has no Nitec/diploma (only O Levels), and her background is accounts-focused rather than customer-facing, with a profile that does not show the energetic, high-engagement fit the team wants.\"}",
+  "json": {
+    "score": 42,
+    "reason": "Candidate has relevant office admin, phone-handling and data-entry experience and fluent English, but lacks the required customer service or call centre experience, has no Nitec/diploma (only O Levels), and her background is accounts-focused rather than customer-facing, with a profile that does not show the energetic, high-engagement fit the team wants."
+  },
+  "usage": {
+    "inputTokens": 1443,
+    "outputTokens": 121
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:47.773Z"
+}

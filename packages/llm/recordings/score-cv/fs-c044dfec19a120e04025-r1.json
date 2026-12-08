@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 42, \"reason\": \"The candidate has about 6 years of relevant admin and data-entry experience and fluent English, but the role requires at least 1 year of customer service or call centre experience, which her CV does not show beyond answering phone calls and taking messages, and she holds no Nitec or diploma, only O Levels, with no CRM experience or customer complaint handling listed.\"}",
+  "json": {
+    "score": 42,
+    "reason": "The candidate has about 6 years of relevant admin and data-entry experience and fluent English, but the role requires at least 1 year of customer service or call centre experience, which her CV does not show beyond answering phone calls and taking messages, and she holds no Nitec or diploma, only O Levels, with no CRM experience or customer complaint handling listed."
+  },
+  "usage": {
+    "inputTokens": 1623,
+    "outputTokens": 125
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:39.318Z"
+}

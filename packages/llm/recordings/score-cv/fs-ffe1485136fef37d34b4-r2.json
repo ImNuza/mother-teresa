@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 30, \"reason\": \"A (Relevant experience) 8/30: accounts roles with some receivables follow-up but no customer service, call centre or booking duties; B (Required skills and tools) 7/25: CRM and customer-facing tools absent, only QuickBooks and Excel shown; C (Required qualifications) 15/15: Diploma in Accounting and Finance meets the Nitec-or-above requirement; D (Evidence of results) 0/20: duties listed but no concrete outcomes or customer service results; E (Other stated requirements) 0/10: no evidence of shift work or Monday-to-Saturday availability, and availability is one month notice.\"}",
+  "json": {
+    "score": 30,
+    "reason": "A (Relevant experience) 8/30: accounts roles with some receivables follow-up but no customer service, call centre or booking duties; B (Required skills and tools) 7/25: CRM and customer-facing tools absent, only QuickBooks and Excel shown; C (Required qualifications) 15/15: Diploma in Accounting and Finance meets the Nitec-or-above requirement; D (Evidence of results) 0/20: duties listed but no concrete outcomes or customer service results; E (Other stated requirements) 0/10: no evidence of shift work or Monday-to-Saturday availability, and availability is one month notice."
+  },
+  "usage": {
+    "inputTokens": 1920,
+    "outputTokens": 221
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:06.218Z"
+}

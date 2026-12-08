@@ -89,7 +89,7 @@ export function hoursFor(s: State): { hours: HoursLog | HoursTotals; source: "ca
     if (days !== null && ot !== null) {
       return {
         source: "card",
-        hours: { kind: "totals", daysWorked: days, overtimeHours: ot, restDaysWorked: num(card, "restDaysWorked") ?? 0, publicHolidaysWorked: 0 },
+        hours: { kind: "totals", daysWorked: days, overtimeHours: ot, restDaysWorked: num(card, "restDaysWorked") ?? restDaysFromRows(card?.days) ?? 0, publicHolidaysWorked: 0 },
       };
     }
   }
@@ -110,12 +110,26 @@ function anchoredLines(s: State, ipa: IpaValues): NonNullable<DocState["classifi
 // Critical fields that did not pass the gate and were not corrected by hand, and classified payslip lines that
 // the classifier is unsure of (below 0.9) and that the approval letter does not anchor. Any of these stops
 // "paid in full": the engine returns needs_check.
+/**
+ * Rest days worked, counted from the day rows of a time card: a row marked as a rest day that has a time in.
+ * Null when the rows are not a full month (fewer than 28), because then the count cannot be trusted.
+ */
+export function restDaysFromRows(days: { restDay?: boolean; timeIn: string | null }[] | undefined): number | null {
+  if (!days || days.length < 28) return null;
+  return days.filter((d) => d.restDay && !!d.timeIn).length;
+}
+
 export function lowConfidence(s: State, docs: DocType[]): string[] {
   const out: string[] = [];
   for (const t of docs) {
     const d = s.docs[t];
     if (!d?.fields) continue;
-    for (const [name, f] of Object.entries(d.fields)) if (f.critical && !f.passed && !f.corrected) out.push(`${t}.${name}`);
+    for (const [name, f] of Object.entries(d.fields)) {
+      if (!f.critical || f.passed || f.corrected) continue;
+      // A blank "rest days worked" box is not a reading fault when the day rows of the card were read: count them.
+      if (t === "timecard" && name === "restDaysWorked" && f.value === null && restDaysFromRows(d.days) !== null) continue;
+      out.push(`${t}.${name}`);
+    }
   }
   const ipa = ipaValues(s);
   if (docs.includes("payslip") && ipa && s.docs.payslip?.classified?.length) {

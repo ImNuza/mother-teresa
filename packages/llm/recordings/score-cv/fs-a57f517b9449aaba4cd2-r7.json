@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 12, \"reason\": \"The candidate is a customer service professional with no accounting experience, lacking the required accountancy diploma or degree, GST and SFRS knowledge, accounting software experience (Xero, QuickBooks, SAP), and the three years of accounts work the role requires, so she is a poor match despite a diploma in Business and basic Excel skills.\"}",
+  "json": {
+    "score": 12,
+    "reason": "The candidate is a customer service professional with no accounting experience, lacking the required accountancy diploma or degree, GST and SFRS knowledge, accounting software experience (Xero, QuickBooks, SAP), and the three years of accounts work the role requires, so she is a poor match despite a diploma in Business and basic Excel skills."
+  },
+  "usage": {
+    "inputTokens": 1396,
+    "outputTokens": 122
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:24.856Z"
+}

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"The candidate has relevant Nitec qualifications and some phone-handling and records experience from accounts assistant roles, but lacks the required customer service or call centre experience, shows no CRM experience, and has a profile focused on accounts rather than customer-facing work.\"}",
+  "json": {
+    "score": 38,
+    "reason": "The candidate has relevant Nitec qualifications and some phone-handling and records experience from accounts assistant roles, but lacks the required customer service or call centre experience, shows no CRM experience, and has a profile focused on accounts rather than customer-facing work."
+  },
+  "usage": {
+    "inputTokens": 1751,
+    "outputTokens": 97
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:31.772Z"
+}

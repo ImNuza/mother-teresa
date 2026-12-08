@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 74, \"reason\": \"A (relevant experience) 24/30: two customer service roles covering calls, emails, records, complaints and appointment scheduling closely match the duties, though no explicit case follow-through or ops coordination; B (required skills and tools) 19/25: evidence of CRM, appointment scheduling, phone etiquette and payments, but no WhatsApp or invoicing tools shown; C (required qualifications) 15/15: Higher Nitec meets the requirement; D (evidence of results) 11/20: meeting call handling targets and processing payments, but few quantified outcomes; E (other stated requirements) 5/10: rotating shifts stated and English is fluent, but no explicit Monday to Saturday or Ubi commute info and expected salary is above the advertised range.\"}",
+  "json": {
+    "score": 74,
+    "reason": "A (relevant experience) 24/30: two customer service roles covering calls, emails, records, complaints and appointment scheduling closely match the duties, though no explicit case follow-through or ops coordination; B (required skills and tools) 19/25: evidence of CRM, appointment scheduling, phone etiquette and payments, but no WhatsApp or invoicing tools shown; C (required qualifications) 15/15: Higher Nitec meets the requirement; D (evidence of results) 11/20: meeting call handling targets and processing payments, but few quantified outcomes; E (other stated requirements) 5/10: rotating shifts stated and English is fluent, but no explicit Monday to Saturday or Ubi commute info and expected salary is above the advertised range."
+  },
+  "usage": {
+    "inputTokens": 1796,
+    "outputTokens": 263
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:45.213Z"
+}

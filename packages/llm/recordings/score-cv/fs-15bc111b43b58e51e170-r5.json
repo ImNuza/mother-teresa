@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 12, \"reason\": \"The candidate's background is in customer service rather than accounting, with no accountancy qualification, no GST, SFRS, Xero/QuickBooks/SAP experience, and no accounts payable, receivable or reconciliation work, so she fails the core requirements; the CV also includes age, sex, race and marital status, which should not be used in screening.\"}",
+  "json": {
+    "score": 12,
+    "reason": "The candidate's background is in customer service rather than accounting, with no accountancy qualification, no GST, SFRS, Xero/QuickBooks/SAP experience, and no accounts payable, receivable or reconciliation work, so she fails the core requirements; the CV also includes age, sex, race and marital status, which should not be used in screening."
+  },
+  "usage": {
+    "inputTokens": 1396,
+    "outputTokens": 123
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:26.244Z"
+}

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"The candidate has about five years of admin and accounts experience with English fluency and computer skills, but lacks the required customer service or call centre experience, has no CRM background, and her work is mostly back-office with limited direct customer interaction, so she is a weak fit for this role.\"}",
+  "json": {
+    "score": 38,
+    "reason": "The candidate has about five years of admin and accounts experience with English fluency and computer skills, but lacks the required customer service or call centre experience, has no CRM background, and her work is mostly back-office with limited direct customer interaction, so she is a weak fit for this role."
+  },
+  "usage": {
+    "inputTokens": 1623,
+    "outputTokens": 98
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:40.686Z"
+}

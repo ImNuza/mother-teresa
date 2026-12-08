@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 42, \"reason\": \"The candidate has a diploma, strong accounting and data entry skills, and English fluency, but lacks the required customer service or call centre experience, has no customer-facing role history, and their expected salary and one-month notice are above or slower than the offer, though their reliability and volunteering suggest some culture fit.\"}",
+  "json": {
+    "score": 42,
+    "reason": "The candidate has a diploma, strong accounting and data entry skills, and English fluency, but lacks the required customer service or call centre experience, has no customer-facing role history, and their expected salary and one-month notice are above or slower than the offer, though their reliability and volunteering suggest some culture fit."
+  },
+  "usage": {
+    "inputTokens": 1532,
+    "outputTokens": 109
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:04.295Z"
+}

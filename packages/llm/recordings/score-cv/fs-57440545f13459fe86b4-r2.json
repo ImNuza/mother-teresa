@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 72, \"reason\": \"The candidate meets the core requirements with Higher Nitec and about 2.5 years of customer service experience across two roles, uses fluent English and CRM-style data entry, and shows a cheerful, helpful profile that suits the team culture, but the CV is generic, shows no CRM or complaint-to-closure ownership, lists one month notice despite claiming immediate start, and its duplicated bullet points weaken the evidence of organisation and follow-through.\"}",
+  "json": {
+    "score": 72,
+    "reason": "The candidate meets the core requirements with Higher Nitec and about 2.5 years of customer service experience across two roles, uses fluent English and CRM-style data entry, and shows a cheerful, helpful profile that suits the team culture, but the CV is generic, shows no CRM or complaint-to-closure ownership, lists one month notice despite claiming immediate start, and its duplicated bullet points weaken the evidence of organisation and follow-through."
+  },
+  "usage": {
+    "inputTokens": 1403,
+    "outputTokens": 160
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:01.104Z"
+}

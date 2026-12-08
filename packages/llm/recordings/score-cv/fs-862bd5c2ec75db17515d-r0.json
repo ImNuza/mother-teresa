@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 78, \"reason\": \"Aishah has strong, directly relevant customer service experience (over 3 years, CRM tools, complaint handling, coaching, and a first contact resolution rate of 87 per cent) that fits the role well, though her expected salary of S$4,200 is well above the S$2,400 to S$3,000 range and her one-month notice period is a minor consideration.\"}",
+  "json": {
+    "score": 78,
+    "reason": "Aishah has strong, directly relevant customer service experience (over 3 years, CRM tools, complaint handling, coaching, and a first contact resolution rate of 87 per cent) that fits the role well, though her expected salary of S$4,200 is well above the S$2,400 to S$3,000 range and her one-month notice period is a minor consideration."
+  },
+  "usage": {
+    "inputTokens": 1581,
+    "outputTokens": 127
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:26.586Z"
+}

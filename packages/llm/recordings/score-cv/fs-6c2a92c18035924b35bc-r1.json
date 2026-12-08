@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 62, \"reason\": \"The candidate has about six years of relevant customer service experience across aircon services and call centres, fluent English, and CRM-like data entry skills, but lacks the stated Nitec/diploma requirement (only O Levels), has no CRM or invoicing experience, and the profile is vague about achievements, so he is a moderate fit for the role.\"}",
+  "json": {
+    "score": 62,
+    "reason": "The candidate has about six years of relevant customer service experience across aircon services and call centres, fluent English, and CRM-like data entry skills, but lacks the stated Nitec/diploma requirement (only O Levels), has no CRM or invoicing experience, and the profile is vague about achievements, so he is a moderate fit for the role."
+  },
+  "usage": {
+    "inputTokens": 1616,
+    "outputTokens": 121
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:18.171Z"
+}

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"The candidate has strong accounts and bookkeeping experience and fluent English, but lacks the customer service or call centre background the role requires, has no CRM or customer-facing track record, her expected salary exceeds the advertised range, and her profile is oriented toward back-office accounting rather than the fast-paced, customer-first culture described.\"}",
+  "json": {
+    "score": 38,
+    "reason": "The candidate has strong accounts and bookkeeping experience and fluent English, but lacks the customer service or call centre background the role requires, has no CRM or customer-facing track record, her expected salary exceeds the advertised range, and her profile is oriented toward back-office accounting rather than the fast-paced, customer-first culture described."
+  },
+  "usage": {
+    "inputTokens": 1527,
+    "outputTokens": 120
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:44.138Z"
+}

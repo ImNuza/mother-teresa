@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 88, \"reason\": \"Candidate exceeds the requirements with four years of relevant customer service experience, strong first-contact resolution metrics, CRM/ticketing skills, fluent English, and a diploma, and her training and process-improvement record fits the team's need for organised, follow-through staff, while age and other personal particulars were disregarded as they are not job-related.\"}",
+  "json": {
+    "score": 88,
+    "reason": "Candidate exceeds the requirements with four years of relevant customer service experience, strong first-contact resolution metrics, CRM/ticketing skills, fluent English, and a diploma, and her training and process-improvement record fits the team's need for organised, follow-through staff, while age and other personal particulars were disregarded as they are not job-related."
+  },
+  "usage": {
+    "inputTokens": 1396,
+    "outputTokens": 123
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:36.778Z"
+}

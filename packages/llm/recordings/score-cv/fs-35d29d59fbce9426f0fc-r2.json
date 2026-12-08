@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 72, \"reason\": \"Candidate meets the Nitec-or-above and about 4 years of customer service experience requirements, with relevant skills in complaint handling, phone and email support and computer data entry, though she lacks CRM and invoicing experience, has no stated patience or organisation evidence beyond general claims, and her one-month notice period may delay start.\"}",
+  "json": {
+    "score": 72,
+    "reason": "Candidate meets the Nitec-or-above and about 4 years of customer service experience requirements, with relevant skills in complaint handling, phone and email support and computer data entry, though she lacks CRM and invoicing experience, has no stated patience or organisation evidence beyond general claims, and her one-month notice period may delay start."
+  },
+  "usage": {
+    "inputTokens": 1687,
+    "outputTokens": 119
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:25.207Z"
+}

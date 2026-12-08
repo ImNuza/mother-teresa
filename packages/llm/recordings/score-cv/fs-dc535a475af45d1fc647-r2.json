@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 62, \"reason\": \"Candidate has about six years of relevant customer service and call centre experience, clear English and a strong fit for the calm, organised, patient profile the role needs, though the CV lacks CRM or structured case-handling evidence, lists no Nitec or diploma (only O Levels), and gives little detail on complaint follow-through.\"}",
+  "json": {
+    "score": 62,
+    "reason": "Candidate has about six years of relevant customer service and call centre experience, clear English and a strong fit for the calm, organised, patient profile the role needs, though the CV lacks CRM or structured case-handling evidence, lists no Nitec or diploma (only O Levels), and gives little detail on complaint follow-through."
+  },
+  "usage": {
+    "inputTokens": 1616,
+    "outputTokens": 116
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:18.543Z"
+}

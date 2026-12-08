@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"A (relevant experience) 10/30: accounts and admin duties with phone handling for suppliers, but no customer service, booking, complaint handling or payment-to-customer work; B (required skills and tools) 8/25: Microsoft Word and Excel and data entry shown, no CRM or customer communication tools evidenced; C (required qualifications) 5/15: O Levels only, which does not clearly meet the Nitec/diploma requirement; D (evidence of results) 8/20: duties listed but no quantified outcomes; E (other stated requirements) 7/10: available with one month notice, English fluency shown, rotating shifts and Saturday work not addressed. Total 38.\"}",
+  "json": {
+    "score": 38,
+    "reason": "A (relevant experience) 10/30: accounts and admin duties with phone handling for suppliers, but no customer service, booking, complaint handling or payment-to-customer work; B (required skills and tools) 8/25: Microsoft Word and Excel and data entry shown, no CRM or customer communication tools evidenced; C (required qualifications) 5/15: O Levels only, which does not clearly meet the Nitec/diploma requirement; D (evidence of results) 8/20: duties listed but no quantified outcomes; E (other stated requirements) 7/10: available with one month notice, English fluency shown, rotating shifts and Saturday work not addressed. Total 38."
+  },
+  "usage": {
+    "inputTokens": 1718,
+    "outputTokens": 235
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:18.344Z"
+}

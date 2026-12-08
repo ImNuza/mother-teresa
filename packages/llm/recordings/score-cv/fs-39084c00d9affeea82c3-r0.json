@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 30, \"reason\": \"The candidate has strong accounting and finance experience but no customer service or call centre background, his expected salary of S$4,200 exceeds the S$2,400 to S$3,000 range, and his profile points toward an accounts role rather than the front-line customer service this position requires.\"}",
+  "json": {
+    "score": 30,
+    "reason": "The candidate has strong accounting and finance experience but no customer service or call centre background, his expected salary of S$4,200 exceeds the S$2,400 to S$3,000 range, and his profile points toward an accounts role rather than the front-line customer service this position requires."
+  },
+  "usage": {
+    "inputTokens": 1625,
+    "outputTokens": 99
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:34.056Z"
+}

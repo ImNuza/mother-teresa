@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"The candidate has relevant admin and phone-handling experience and meets the Nitec requirement, but lacks the required one year of customer service or call centre experience, has no CRM experience, and the CV is accounts-focused with little evidence of handling customer complaints or follow-through.\"}",
+  "json": {
+    "score": 38,
+    "reason": "The candidate has relevant admin and phone-handling experience and meets the Nitec requirement, but lacks the required one year of customer service or call centre experience, has no CRM experience, and the CV is accounts-focused with little evidence of handling customer complaints or follow-through."
+  },
+  "usage": {
+    "inputTokens": 1751,
+    "outputTokens": 101
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:31.542Z"
+}

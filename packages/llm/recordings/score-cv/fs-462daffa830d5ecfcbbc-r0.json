@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 35, \"reason\": \"The candidate has strong accounting, invoicing and payment-processing experience and fluent English, but lacks the required customer service or call centre background, shows no direct customer-facing record, has a salary expectation above the advertised range, and needs one month's notice, so the fit with this customer-facing role is limited.\"}",
+  "json": {
+    "score": 35,
+    "reason": "The candidate has strong accounting, invoicing and payment-processing experience and fluent English, but lacks the required customer service or call centre background, shows no direct customer-facing record, has a salary expectation above the advertised range, and needs one month's notice, so the fit with this customer-facing role is limited."
+  },
+  "usage": {
+    "inputTokens": 1436,
+    "outputTokens": 109
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:09.234Z"
+}

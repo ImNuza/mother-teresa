@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"A (relevant experience) 12/30: accounts assistant duties partly overlap with phone handling and admin but lack customer service, complaints and booking work; B (required skills and tools) 8/25: Word, Excel and data entry shown, but no CRM, customer communication channels or payment handling evidence; C (required qualifications) 15/15: Nitec in Accounting meets the Nitec requirement, but the 1 year of customer service experience is not met so this scores full only for the education element; D (evidence of results) 3/20: duties listed without concrete outcomes or numbers; E (other stated requirements) 0/10: no shift work or weekend availability stated, and the one month notice is not addressed.\"}",
+  "json": {
+    "score": 38,
+    "reason": "A (relevant experience) 12/30: accounts assistant duties partly overlap with phone handling and admin but lack customer service, complaints and booking work; B (required skills and tools) 8/25: Word, Excel and data entry shown, but no CRM, customer communication channels or payment handling evidence; C (required qualifications) 15/15: Nitec in Accounting meets the Nitec requirement, but the 1 year of customer service experience is not met so this scores full only for the education element; D (evidence of results) 3/20: duties listed without concrete outcomes or numbers; E (other stated requirements) 0/10: no shift work or weekend availability stated, and the one month notice is not addressed."
+  },
+  "usage": {
+    "inputTokens": 1846,
+    "outputTokens": 239
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:09.775Z"
+}

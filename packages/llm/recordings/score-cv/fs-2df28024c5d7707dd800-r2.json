@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 42, \"reason\": \"A: 14/30 (accounts and admin duties partly overlap with invoicing and phone handling but no customer-facing complaints or appointment booking); B: 10/25 (phone handling and data entry shown, but no CRM, no customer service tools, limited evidence); C: 5/15 (O Level only, below the Nitec-or-above requirement and no customer service experience of the required kind, so partial credit only); D: 5/20 (responsibilities listed but no quantified outcomes); E: 8/10 (available with one month notice, English fluent, willing to do overtime and rotating-type flexibility suggested but not explicit).\"}",
+  "json": {
+    "score": 42,
+    "reason": "A: 14/30 (accounts and admin duties partly overlap with invoicing and phone handling but no customer-facing complaints or appointment booking); B: 10/25 (phone handling and data entry shown, but no CRM, no customer service tools, limited evidence); C: 5/15 (O Level only, below the Nitec-or-above requirement and no customer service experience of the required kind, so partial credit only); D: 5/20 (responsibilities listed but no quantified outcomes); E: 8/10 (available with one month notice, English fluent, willing to do overtime and rotating-type flexibility suggested but not explicit)."
+  },
+  "usage": {
+    "inputTokens": 1718,
+    "outputTokens": 218
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:20.049Z"
+}

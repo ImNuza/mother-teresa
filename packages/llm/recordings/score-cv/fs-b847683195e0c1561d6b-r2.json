@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"The candidate's accounting experience is strong but mostly unrelated to the role's customer service, call handling, appointment booking and complaint resolution requirements, and he has no customer-facing or call centre experience, while his expected salary of S$4,200 is well above the S$2,400 to S$3,000 range offered.\"}",
+  "json": {
+    "score": 38,
+    "reason": "The candidate's accounting experience is strong but mostly unrelated to the role's customer service, call handling, appointment booking and complaint resolution requirements, and he has no customer-facing or call centre experience, while his expected salary of S$4,200 is well above the S$2,400 to S$3,000 range offered."
+  },
+  "usage": {
+    "inputTokens": 1805,
+    "outputTokens": 113
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:28.784Z"
+}

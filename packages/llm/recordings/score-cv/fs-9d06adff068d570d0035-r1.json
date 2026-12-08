@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 85, \"reason\": \"The candidate meets the stated requirements with a diploma, roughly five years of customer service experience across phone and counter roles, clear fluent English, CRM and appointment scheduling skills, and a WSQ service certification, so she is a strong fit for the role; the score is not based on age, sex, race, marital status or nationality, and her expected salary is slightly above the advertised range.\"}",
+  "json": {
+    "score": 85,
+    "reason": "The candidate meets the stated requirements with a diploma, roughly five years of customer service experience across phone and counter roles, clear fluent English, CRM and appointment scheduling skills, and a WSQ service certification, so she is a strong fit for the role; the score is not based on age, sex, race, marital status or nationality, and her expected salary is slightly above the advertised range."
+  },
+  "usage": {
+    "inputTokens": 1706,
+    "outputTokens": 133
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:23.747Z"
+}

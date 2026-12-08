@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 55, \"reason\": \"The candidate has about 6 years of relevant customer service and call centre experience and clear English, which match the requirements, but the CV lacks the Nitec/diploma-level qualification listed (only O Levels), shows no CRM experience, and offers little evidence of the organised follow-through and complaint-handling outcomes the role needs.\"}",
+  "json": {
+    "score": 55,
+    "reason": "The candidate has about 6 years of relevant customer service and call centre experience and clear English, which match the requirements, but the CV lacks the Nitec/diploma-level qualification listed (only O Levels), shows no CRM experience, and offers little evidence of the organised follow-through and complaint-handling outcomes the role needs."
+  },
+  "usage": {
+    "inputTokens": 1616,
+    "outputTokens": 119
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:19.901Z"
+}

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 30, \"reason\": \"The candidate's accounting background, reconciliation and process skills do not match the customer service role, which requires call handling, appointment booking and complaint management, and she has no listed customer service or call centre experience, so she falls short of the stated minimum requirement.\"}",
+  "json": {
+    "score": 30,
+    "reason": "The candidate's accounting background, reconciliation and process skills do not match the customer service role, which requires call handling, appointment booking and complaint management, and she has no listed customer service or call centre experience, so she falls short of the stated minimum requirement."
+  },
+  "usage": {
+    "inputTokens": 1883,
+    "outputTokens": 92
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:36.553Z"
+}

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 84, \"reason\": \"Candidate meets the stated requirements with over 1 year of relevant customer service, appointment scheduling, CRM, payments and complaint-handling experience, fluent English, and a diploma-level qualification, and scores strongly on job-related fit; the score excludes age, sex, race, marital status and other protected characteristics.\"}",
+  "json": {
+    "score": 84,
+    "reason": "Candidate meets the stated requirements with over 1 year of relevant customer service, appointment scheduling, CRM, payments and complaint-handling experience, fluent English, and a diploma-level qualification, and scores strongly on job-related fit; the score excludes age, sex, race, marital status and other protected characteristics."
+  },
+  "usage": {
+    "inputTokens": 1706,
+    "outputTokens": 117
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:23.143Z"
+}

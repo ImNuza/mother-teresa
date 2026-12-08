@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"The candidate has solid bookkeeping and accounts experience with a relevant degree, but she has no customer service or call centre background, which the role requires, and her skills are in back-office accounting rather than customer-facing work, while her expected salary of S$3,200 exceeds the S$2,400 to S$3,000 range and her one-month notice period and age profile are not factors this assessment should weigh.\"}",
+  "json": {
+    "score": 38,
+    "reason": "The candidate has solid bookkeeping and accounts experience with a relevant degree, but she has no customer service or call centre background, which the role requires, and her skills are in back-office accounting rather than customer-facing work, while her expected salary of S$3,200 exceeds the S$2,400 to S$3,000 range and her one-month notice period and age profile are not factors this assessment should weigh."
+  },
+  "usage": {
+    "inputTokens": 1527,
+    "outputTokens": 139
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:45.970Z"
+}

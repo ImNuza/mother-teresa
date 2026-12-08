@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 88, \"reason\": \"Strong match on experience (four years in telco and retail customer service, CRM and ticketing tools, training new joiners, high first-contact resolution), though the score excludes age, sex, race and marital status, which were not used in assessment and must not be considered under fair hiring practice.\"}",
+  "json": {
+    "score": 88,
+    "reason": "Strong match on experience (four years in telco and retail customer service, CRM and ticketing tools, training new joiners, high first-contact resolution), though the score excludes age, sex, race and marital status, which were not used in assessment and must not be considered under fair hiring practice."
+  },
+  "usage": {
+    "inputTokens": 1396,
+    "outputTokens": 100
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:36.995Z"
+}

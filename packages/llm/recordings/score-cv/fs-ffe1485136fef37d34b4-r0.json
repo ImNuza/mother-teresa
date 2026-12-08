@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 30, \"reason\": \"A: 8/30 (accounts and finance duties, not customer service or appointment booking); B: 8/25 (QuickBooks and Excel shown, but no CRM, ticketing or customer-contact tools); C: 5/15 (Diploma in Accounting and Finance meets the Nitec-or-above requirement, full credit would be 15 but the qualification is accounting rather than service-related, so partial); D: 4/20 (some outcomes shown such as processing about 200 invoices a month and chasing overdue payments, but few results tied to customer service); E: 5/10 (no stated evidence of rotating shift or Monday to Saturday availability, one month notice noted); no customer service or call centre experience, so the 1-year requirement is not met.\"}",
+  "json": {
+    "score": 30,
+    "reason": "A: 8/30 (accounts and finance duties, not customer service or appointment booking); B: 8/25 (QuickBooks and Excel shown, but no CRM, ticketing or customer-contact tools); C: 5/15 (Diploma in Accounting and Finance meets the Nitec-or-above requirement, full credit would be 15 but the qualification is accounting rather than service-related, so partial); D: 4/20 (some outcomes shown such as processing about 200 invoices a month and chasing overdue payments, but few results tied to customer service); E: 5/10 (no stated evidence of rotating shift or Monday to Saturday availability, one month notice noted); no customer service or call centre experience, so the 1-year requirement is not met."
+  },
+  "usage": {
+    "inputTokens": 1920,
+    "outputTokens": 257
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:05.330Z"
+}

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 72, \"reason\": \"The candidate has over 5 years of relevant customer service and call centre experience, fluent English, and computer data-entry skills that match the role, but lacks CRM experience, has no formal post-secondary qualification listed beyond O Levels, and the CV is generic with limited evidence of initiative, energy or long-term fit beyond a one-month notice period.\"}",
+  "json": {
+    "score": 72,
+    "reason": "The candidate has over 5 years of relevant customer service and call centre experience, fluent English, and computer data-entry skills that match the role, but lacks CRM experience, has no formal post-secondary qualification listed beyond O Levels, and the CV is generic with limited evidence of initiative, energy or long-term fit beyond a one-month notice period."
+  },
+  "usage": {
+    "inputTokens": 1314,
+    "outputTokens": 126
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:53.616Z"
+}

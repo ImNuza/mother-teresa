@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"A (relevant experience) 10/30: past duties are mostly accounts and admin, with some phone handling but no customer-facing service or booking work; B (required skills and tools) 8/25: shows Word, Excel and data entry, but no CRM, invoicing for customers or payment processing, and no call centre tools; C (required qualifications) 10/15: holds O Levels, which does not clearly meet the Nitec/diploma requirement, and the 1 year of customer service or call centre experience is not met, so partial credit only; D (evidence of results) 5/20: duties are listed but no concrete outcomes or numbers are given; E (other stated requirements) 5/10: shows willingness for overtime and says punctual, but no evidence for rotating shifts or Monday to Saturday work.\"}",
+  "json": {
+    "score": 38,
+    "reason": "A (relevant experience) 10/30: past duties are mostly accounts and admin, with some phone handling but no customer-facing service or booking work; B (required skills and tools) 8/25: shows Word, Excel and data entry, but no CRM, invoicing for customers or payment processing, and no call centre tools; C (required qualifications) 10/15: holds O Levels, which does not clearly meet the Nitec/diploma requirement, and the 1 year of customer service or call centre experience is not met, so partial credit only; D (evidence of results) 5/20: duties are listed but no concrete outcomes or numbers are given; E (other stated requirements) 5/10: shows willingness for overtime and says punctual, but no evidence for rotating shifts or Monday to Saturday work."
+  },
+  "usage": {
+    "inputTokens": 1718,
+    "outputTokens": 268
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:18.257Z"
+}

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 12, \"reason\": \"The candidate is a customer service officer with no accounting diploma or degree, no accounting experience, and none of the required GST, SFRS, Xero/QuickBooks/SAP or advanced Excel skills; the only finance-adjacent work is volunteer treasurer duties, so the fit for the Accounts Executive role is very poor.\"}",
+  "json": {
+    "score": 12,
+    "reason": "The candidate is a customer service officer with no accounting diploma or degree, no accounting experience, and none of the required GST, SFRS, Xero/QuickBooks/SAP or advanced Excel skills; the only finance-adjacent work is volunteer treasurer duties, so the fit for the Accounts Executive role is very poor."
+  },
+  "usage": {
+    "inputTokens": 1667,
+    "outputTokens": 122
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:41.115Z"
+}

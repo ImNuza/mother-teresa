@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"A: 10/30 (accounts and finance duties, little customer-facing, complaint or booking work); B: 10/25 (QuickBooks and Excel shown, no CRM or customer service tools, no call handling evidence); C: 15/15 (Diploma in Accounting and Finance meets the Nitec-or-above requirement, and the English requirement is met); D: 3/20 (some concrete outcomes like handling about 200 invoices a month and bank reconciliation, but none for customer satisfaction or complaint resolution); E: 0/10 (no evidence of rotating or Monday to Saturday shift work and no stated flexibility for these hours).\"}",
+  "json": {
+    "score": 38,
+    "reason": "A: 10/30 (accounts and finance duties, little customer-facing, complaint or booking work); B: 10/25 (QuickBooks and Excel shown, no CRM or customer service tools, no call handling evidence); C: 15/15 (Diploma in Accounting and Finance meets the Nitec-or-above requirement, and the English requirement is met); D: 3/20 (some concrete outcomes like handling about 200 invoices a month and bank reconciliation, but none for customer satisfaction or complaint resolution); E: 0/10 (no evidence of rotating or Monday to Saturday shift work and no stated flexibility for these hours)."
+  },
+  "usage": {
+    "inputTokens": 1920,
+    "outputTokens": 228
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:07.952Z"
+}

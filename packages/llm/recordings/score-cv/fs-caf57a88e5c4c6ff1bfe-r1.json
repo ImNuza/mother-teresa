@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 62, \"reason\": \"The candidate has about 6 years of relevant customer service and call centre experience across two roles, fluent English, and the required O Level qualifications, but the CV lacks any CRM or invoicing experience, shows limited evidence of the bonus-driven energy and long-term commitment we seek beyond a one-month notice period, and the profile is generic, so overall fit is moderate; age and race were not considered in this assessment.\"}",
+  "json": {
+    "score": 62,
+    "reason": "The candidate has about 6 years of relevant customer service and call centre experience across two roles, fluent English, and the required O Level qualifications, but the CV lacks any CRM or invoicing experience, shows limited evidence of the bonus-driven energy and long-term commitment we seek beyond a one-month notice period, and the profile is generic, so overall fit is moderate; age and race were not considered in this assessment."
+  },
+  "usage": {
+    "inputTokens": 1436,
+    "outputTokens": 146
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:25.262Z"
+}

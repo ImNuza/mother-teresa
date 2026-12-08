@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 22, \"reason\": \"A (relevant experience) 4/30: accounts duties do not match customer service, calls, bookings or complaint handling; B (skills and tools) 5/25: only CRM-adjacent evidence via Excel and invoicing-type work, no customer-facing tools shown; C (qualifications) 12/15: Nitec/diploma or above is met by the degree but no customer service or call centre experience is shown, so the 1-year experience requirement is not met, reducing this to partial credit; D (evidence of results) 9/20: concrete outcomes in receivables recovery and reconciliation but none in customer service; E (other requirements) 6/10: Monday to Saturday rotating shifts and English are not evidenced beyond fluency, with availability on one month notice noted.\"}",
+  "json": {
+    "score": 22,
+    "reason": "A (relevant experience) 4/30: accounts duties do not match customer service, calls, bookings or complaint handling; B (skills and tools) 5/25: only CRM-adjacent evidence via Excel and invoicing-type work, no customer-facing tools shown; C (qualifications) 12/15: Nitec/diploma or above is met by the degree but no customer service or call centre experience is shown, so the 1-year experience requirement is not met, reducing this to partial credit; D (evidence of results) 9/20: concrete outcomes in receivables recovery and reconciliation but none in customer service; E (other requirements) 6/10: Monday to Saturday rotating shifts and English are not evidenced beyond fluency, with availability on one month notice noted."
+  },
+  "usage": {
+    "inputTokens": 1900,
+    "outputTokens": 261
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:03.334Z"
+}

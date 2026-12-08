@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 88, \"reason\": \"Candidate meets every stated requirement with four years of relevant customer service and diploma-level education, strong CRM and ticketing experience (Zendesk, Salesforce), proven calm and consistent performance, and a track record of training others and following through on cases, though the CV does not evidence the field service or operations coordination context and personal particulars such as age, sex, race and marital status were disregarded in scoring.\"}",
+  "json": {
+    "score": 88,
+    "reason": "Candidate meets every stated requirement with four years of relevant customer service and diploma-level education, strong CRM and ticketing experience (Zendesk, Salesforce), proven calm and consistent performance, and a track record of training others and following through on cases, though the CV does not evidence the field service or operations coordination context and personal particulars such as age, sex, race and marital status were disregarded in scoring."
+  },
+  "usage": {
+    "inputTokens": 1396,
+    "outputTokens": 141
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:34.301Z"
+}

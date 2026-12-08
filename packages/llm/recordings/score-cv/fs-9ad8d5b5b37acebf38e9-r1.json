@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 88, \"reason\": \"Strong job-related fit: over three years of customer service experience including complaint handling, Zendesk and Salesforce CRM use, a documented 87 per cent first contact resolution rate, process-improvement work, and clear English, with the expected salary above the advertised range being a practical consideration rather than a fit issue.\"}",
+  "json": {
+    "score": 88,
+    "reason": "Strong job-related fit: over three years of customer service experience including complaint handling, Zendesk and Salesforce CRM use, a documented 87 per cent first contact resolution rate, process-improvement work, and clear English, with the expected salary above the advertised range being a practical consideration rather than a fit issue."
+  },
+  "usage": {
+    "inputTokens": 1761,
+    "outputTokens": 113
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:21.401Z"
+}

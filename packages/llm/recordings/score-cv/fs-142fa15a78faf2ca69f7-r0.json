@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 68, \"reason\": \"Candidate has over 5 years of relevant customer service, call centre and aircon services experience, fluent English, data entry and complaint-handling skills that match the role well, though the CV is vague, lacks CRM or invoicing mentions, and shows limited evidence of the high-energy, self-driven fit the company seeks, and the personal particulars such as race, marital status and sex are irrelevant to the role and were disregarded in scoring.\"}",
+  "json": {
+    "score": 68,
+    "reason": "Candidate has over 5 years of relevant customer service, call centre and aircon services experience, fluent English, data entry and complaint-handling skills that match the role well, though the CV is vague, lacks CRM or invoicing mentions, and shows limited evidence of the high-energy, self-driven fit the company seeks, and the personal particulars such as race, marital status and sex are irrelevant to the role and were disregarded in scoring."
+  },
+  "usage": {
+    "inputTokens": 1436,
+    "outputTokens": 153
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:25.432Z"
+}

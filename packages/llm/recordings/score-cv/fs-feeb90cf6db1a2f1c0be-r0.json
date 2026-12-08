@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 62, \"reason\": \"The candidate meets the core requirements with diploma-level education, about 6 years of relevant customer service, scheduling, payments and CRM experience, and fluent English, but her age of 52 is not a valid factor for this culture-fit assessment and her expected salary is above the advertised range, while her one-month notice and lack of any stated energy or dynamic-team fit are neutral points, so her score rests on experience alone.\"}",
+  "json": {
+    "score": 62,
+    "reason": "The candidate meets the core requirements with diploma-level education, about 6 years of relevant customer service, scheduling, payments and CRM experience, and fluent English, but her age of 52 is not a valid factor for this culture-fit assessment and her expected salary is above the advertised range, while her one-month notice and lack of any stated energy or dynamic-team fit are neutral points, so her score rests on experience alone."
+  },
+  "usage": {
+    "inputTokens": 1526,
+    "outputTokens": 146
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:30.361Z"
+}

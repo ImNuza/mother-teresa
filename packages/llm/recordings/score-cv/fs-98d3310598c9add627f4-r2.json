@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 55, \"reason\": \"The candidate has over 1 year of relevant customer service experience, fluent English and CRM-like data entry, but the CV lacks a Nitec/diploma (only O Levels), offers no evidence of the strong organisation or follow-through required, and the profile is generic; the age and race details in the CV are irrelevant to fit and were not factored into the score.\"}",
+  "json": {
+    "score": 55,
+    "reason": "The candidate has over 1 year of relevant customer service experience, fluent English and CRM-like data entry, but the CV lacks a Nitec/diploma (only O Levels), offers no evidence of the strong organisation or follow-through required, and the profile is generic; the age and race details in the CV are irrelevant to fit and were not factored into the score."
+  },
+  "usage": {
+    "inputTokens": 1436,
+    "outputTokens": 126
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:26.481Z"
+}

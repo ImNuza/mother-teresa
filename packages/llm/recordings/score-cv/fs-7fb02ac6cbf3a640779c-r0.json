@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"A: 8/30 (accounts and finance duties, little direct customer service or call centre work); B: 8/25 (Excel and CRM-adjacent systems shown, but no CRM or customer-facing tools evidenced); C: 15/15 (diploma meets requirement); D: 5/20 (some quantified results like receivables reduction but in accounting, not service outcomes); E: 2/10 (no evidence of shift work or stated English requirement beyond fluent English); total 38.\"}",
+  "json": {
+    "score": 38,
+    "reason": "A: 8/30 (accounts and finance duties, little direct customer service or call centre work); B: 8/25 (Excel and CRM-adjacent systems shown, but no CRM or customer-facing tools evidenced); C: 15/15 (diploma meets requirement); D: 5/20 (some quantified results like receivables reduction but in accounting, not service outcomes); E: 2/10 (no evidence of shift work or stated English requirement beyond fluent English); total 38."
+  },
+  "usage": {
+    "inputTokens": 1978,
+    "outputTokens": 171
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:12.919Z"
+}

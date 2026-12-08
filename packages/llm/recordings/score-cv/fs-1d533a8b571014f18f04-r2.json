@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 35, \"reason\": \"The candidate has solid accounts and bookkeeping experience and strong English, but lacks the required 1 year of customer service or call centre experience, her background is back-office accounting rather than frontline support, and her expected salary of S$3,200 exceeds the S$2,400 to S$3,000 range; the age and other personal particulars were not considered in this assessment.\"}",
+  "json": {
+    "score": 35,
+    "reason": "The candidate has solid accounts and bookkeeping experience and strong English, but lacks the required 1 year of customer service or call centre experience, her background is back-office accounting rather than frontline support, and her expected salary of S$3,200 exceeds the S$2,400 to S$3,000 range; the age and other personal particulars were not considered in this assessment."
+  },
+  "usage": {
+    "inputTokens": 1527,
+    "outputTokens": 128
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:46.765Z"
+}

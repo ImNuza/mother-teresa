@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 62, \"reason\": \"The candidate has about 6 years of relevant customer service and call centre experience, fluent English, basic CRM-style data entry, and the requirement of at least a Nitec or diploma is not clearly met since only O Levels are listed; he also has a one-month notice period and a CV that lacks evidence of the energetic, dynamic, team-oriented culture the company wants, though his patience and reliability are a reasonable fit.\"}",
+  "json": {
+    "score": 62,
+    "reason": "The candidate has about 6 years of relevant customer service and call centre experience, fluent English, basic CRM-style data entry, and the requirement of at least a Nitec or diploma is not clearly met since only O Levels are listed; he also has a one-month notice period and a CV that lacks evidence of the energetic, dynamic, team-oriented culture the company wants, though his patience and reliability are a reasonable fit."
+  },
+  "usage": {
+    "inputTokens": 1436,
+    "outputTokens": 148
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:25.605Z"
+}

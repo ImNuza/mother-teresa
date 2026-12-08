@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 84, \"reason\": \"A (relevant experience) 26/30: CS and complaint handling closely match the duties; B (skills and tools) 20/25: Zendesk, Salesforce, complaint handling, case writing and live chat shown, but no evidence of scheduling or payment/invoicing; C (qualifications) 15/15: diploma-level or above met via Bachelor of Arts; D (evidence of results) 15/20: 87 per cent first contact resolution, 20 per cent repeat-call reduction and cases tracked to closure; E (other requirements) 8/10: English fluent and shift availability not stated, Monday to Saturday rotating shifts not addressed. Total 84.\"}",
+  "json": {
+    "score": 84,
+    "reason": "A (relevant experience) 26/30: CS and complaint handling closely match the duties; B (skills and tools) 20/25: Zendesk, Salesforce, complaint handling, case writing and live chat shown, but no evidence of scheduling or payment/invoicing; C (qualifications) 15/15: diploma-level or above met via Bachelor of Arts; D (evidence of results) 15/20: 87 per cent first contact resolution, 20 per cent repeat-call reduction and cases tracked to closure; E (other requirements) 8/10: English fluent and shift availability not stated, Monday to Saturday rotating shifts not addressed. Total 84."
+  },
+  "usage": {
+    "inputTokens": 1856,
+    "outputTokens": 232
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:51.536Z"
+}

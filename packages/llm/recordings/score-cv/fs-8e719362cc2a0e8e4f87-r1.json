@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 62, \"reason\": \"A (relevant experience) 22/30: two customer service assistant roles with calls, emails, complaints and walk-in service closely match the job's duties, though no booking, invoicing or CRM work is shown. B (skills and tools) 8/25: only communication and Microsoft Word are listed, with some evidence of entering customer data into a computer system, and no CRM experience. C (qualifications) 15/15: Higher Nitec in Customer Service meets the Nitec-or-above requirement. D (evidence of results) 8/20: duties are described but no numbers or measurable outcomes are given. E (other requirements) 9/10: willing to work shifts, can start immediately and has fluent English, though the one-month notice period is noted.\"}",
+  "json": {
+    "score": 62,
+    "reason": "A (relevant experience) 22/30: two customer service assistant roles with calls, emails, complaints and walk-in service closely match the job's duties, though no booking, invoicing or CRM work is shown. B (skills and tools) 8/25: only communication and Microsoft Word are listed, with some evidence of entering customer data into a computer system, and no CRM experience. C (qualifications) 15/15: Higher Nitec in Customer Service meets the Nitec-or-above requirement. D (evidence of results) 8/20: duties are described but no numbers or measurable outcomes are given. E (other requirements) 9/10: willing to work shifts, can start immediately and has fluent English, though the one-month notice period is noted."
+  },
+  "usage": {
+    "inputTokens": 1782,
+    "outputTokens": 249
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:58.571Z"
+}

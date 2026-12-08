@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 82, \"reason\": \"Candidate meets the stated requirements: Higher Nitec, over two years of customer service experience including call handling, complaint resolution, CRM updates and appointment scheduling, fluent English, and rotating-shift availability, with a relevant WSQ certification; the main gaps are a salary expectation slightly above the advertised range and a one-month notice period.\"}",
+  "json": {
+    "score": 82,
+    "reason": "Candidate meets the stated requirements: Higher Nitec, over two years of customer service experience including call handling, complaint resolution, CRM updates and appointment scheduling, fluent English, and rotating-shift availability, with a relevant WSQ certification; the main gaps are a salary expectation slightly above the advertised range and a one-month notice period."
+  },
+  "usage": {
+    "inputTokens": 1701,
+    "outputTokens": 127
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:15.670Z"
+}

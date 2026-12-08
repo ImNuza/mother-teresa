@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 62, \"reason\": \"Strong customer service, CRM and complaint-handling experience with fluent English and a diploma, but the candidate's expected salary of S$4,200 is well above the S$2,400 to S$3,000 range, and the CV's personal particulars (age, race, marital status) are not job-relevant and were disregarded, so the score reflects only experience, skills and salary fit.\"}",
+  "json": {
+    "score": 62,
+    "reason": "Strong customer service, CRM and complaint-handling experience with fluent English and a diploma, but the candidate's expected salary of S$4,200 is well above the S$2,400 to S$3,000 range, and the CV's personal particulars (age, race, marital status) are not job-relevant and were disregarded, so the score reflects only experience, skills and salary fit."
+  },
+  "usage": {
+    "inputTokens": 1667,
+    "outputTokens": 131
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:20.190Z"
+}

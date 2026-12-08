@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 88, \"reason\": \"Strong match on the required experience, CRM and ticketing skills, English, diploma, and follow-through, with clear evidence of training others and calm high-volume handling; the score is not lower because the candidate's age, which is not a relevant criterion for the role, was deliberately excluded from the assessment.\"}",
+  "json": {
+    "score": 88,
+    "reason": "Strong match on the required experience, CRM and ticketing skills, English, diploma, and follow-through, with clear evidence of training others and calm high-volume handling; the score is not lower because the candidate's age, which is not a relevant criterion for the role, was deliberately excluded from the assessment."
+  },
+  "usage": {
+    "inputTokens": 1396,
+    "outputTokens": 108
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:37.757Z"
+}

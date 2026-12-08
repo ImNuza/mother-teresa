@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 58, \"reason\": \"A (Relevant experience) 20/30: over 6 years of customer service and call centre work closely matching the advertised duties, though no appointment booking, billing or complaint case follow-through is shown; B (Required skills and tools) 10/25: CRM-like data entry and Microsoft Word shown with evidence, but CRM, payments and invoicing are not evidenced; C (Required qualifications) 15/15: O Level passes meet the Nitec-or-above requirement; D (Evidence of results) 8/20: duties are listed but no numbers or measurable outcomes are given; E (Other stated requirements) 5/10: fluent English meets the language requirement, but the CV does not address rotating Monday-to-Saturday shifts. Total 58.\"}",
+  "json": {
+    "score": 58,
+    "reason": "A (Relevant experience) 20/30: over 6 years of customer service and call centre work closely matching the advertised duties, though no appointment booking, billing or complaint case follow-through is shown; B (Required skills and tools) 10/25: CRM-like data entry and Microsoft Word shown with evidence, but CRM, payments and invoicing are not evidenced; C (Required qualifications) 15/15: O Level passes meet the Nitec-or-above requirement; D (Evidence of results) 8/20: duties are listed but no numbers or measurable outcomes are given; E (Other stated requirements) 5/10: fluent English meets the language requirement, but the CV does not address rotating Monday-to-Saturday shifts. Total 58."
+  },
+  "usage": {
+    "inputTokens": 1711,
+    "outputTokens": 258
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:47.530Z"
+}

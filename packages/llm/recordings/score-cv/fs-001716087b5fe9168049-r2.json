@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"The candidate has strong accounts and data-entry experience and a diploma, but lacks the direct customer service or call centre experience the role requires, has no CRM background, and has no evident experience in appointment booking or complaint handling, so the fit is weak on job-related criteria.\"}",
+  "json": {
+    "score": 38,
+    "reason": "The candidate has strong accounts and data-entry experience and a diploma, but lacks the direct customer service or call centre experience the role requires, has no CRM background, and has no evident experience in appointment booking or complaint handling, so the fit is weak on job-related criteria."
+  },
+  "usage": {
+    "inputTokens": 1825,
+    "outputTokens": 100
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:31.773Z"
+}

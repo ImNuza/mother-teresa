@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 12, \"reason\": \"The CV shows a customer service career with no accounting experience, no accountancy diploma (the diploma is in Communication and Information Design), and none of the required accounting software, GST, SFRS, or accounts work, so it fails most of the core requirements despite good communication and coaching skills.\"}",
+  "json": {
+    "score": 12,
+    "reason": "The CV shows a customer service career with no accounting experience, no accountancy diploma (the diploma is in Communication and Information Design), and none of the required accounting software, GST, SFRS, or accounts work, so it fails most of the core requirements despite good communication and coaching skills."
+  },
+  "usage": {
+    "inputTokens": 1667,
+    "outputTokens": 103
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:41.631Z"
+}

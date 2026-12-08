@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 35, \"reason\": \"The candidate has accounting and payment-processing experience and good English and computer skills, but lacks the required one year of customer service or call centre experience, her expected salary exceeds the advertised range, and her background is mainly back-office bookkeeping rather than customer-facing work.\"}",
+  "json": {
+    "score": 35,
+    "reason": "The candidate has accounting and payment-processing experience and good English and computer skills, but lacks the required one year of customer service or call centre experience, her expected salary exceeds the advertised range, and her background is mainly back-office bookkeeping rather than customer-facing work."
+  },
+  "usage": {
+    "inputTokens": 1707,
+    "outputTokens": 99
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:36.344Z"
+}

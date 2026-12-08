@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 33, \"reason\": \"A: 10/30 (accounts and admin tasks such as invoice keying, filing and answering calls partly overlap with the advertised duties, but there is no customer service, complaint handling or appointment booking experience); B: 12/25 (Microsoft Word, Excel and data entry are shown, but no CRM, customer-facing systems or payment processing evidence); C: 6/15 (O Level only, below the Nitec or diploma requirement, and no customer service or call centre experience of at least 1 year, though the 2017 to present roles give general admin experience); D: 3/20 (duties are listed but no concrete outcomes or numbers are shown); E: 2/10 (English is fluent and written Tamil is noted, but no evidence of shift or weekend availability, and the candidate has one month notice); total 33.\"}",
+  "json": {
+    "score": 33,
+    "reason": "A: 10/30 (accounts and admin tasks such as invoice keying, filing and answering calls partly overlap with the advertised duties, but there is no customer service, complaint handling or appointment booking experience); B: 12/25 (Microsoft Word, Excel and data entry are shown, but no CRM, customer-facing systems or payment processing evidence); C: 6/15 (O Level only, below the Nitec or diploma requirement, and no customer service or call centre experience of at least 1 year, though the 2017 to present roles give general admin experience); D: 3/20 (duties are listed but no concrete outcomes or numbers are shown); E: 2/10 (English is fluent and written Tamil is noted, but no evidence of shift or weekend availability, and the candidate has one month notice); total 33."
+  },
+  "usage": {
+    "inputTokens": 1718,
+    "outputTokens": 276
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:19.627Z"
+}

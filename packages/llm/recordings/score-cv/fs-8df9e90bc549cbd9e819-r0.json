@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 40, \"reason\": \"A: 10/30 (accounts and invoicing duties overlap with payments and follow-ups, but no call handling, booking or complaint resolution). B: 8/25 (accounts receivable and invoicing skills are relevant, but no CRM, customer messaging or scheduling tools are shown). C: 15/15 (Bachelor's degree exceeds the Nitec/diploma requirement). D: 5/20 (volume of around 200 invoices a month is shown, but no customer outcomes are evidenced). E: 2/10 (English fluency is shown, but no evidence of rotating shift or Monday to Saturday availability). Total: 40.\"}",
+  "json": {
+    "score": 40,
+    "reason": "A: 10/30 (accounts and invoicing duties overlap with payments and follow-ups, but no call handling, booking or complaint resolution). B: 8/25 (accounts receivable and invoicing skills are relevant, but no CRM, customer messaging or scheduling tools are shown). C: 15/15 (Bachelor's degree exceeds the Nitec/diploma requirement). D: 5/20 (volume of around 200 invoices a month is shown, but no customer outcomes are evidenced). E: 2/10 (English fluency is shown, but no evidence of rotating shift or Monday to Saturday availability). Total: 40."
+  },
+  "usage": {
+    "inputTokens": 1802,
+    "outputTokens": 225
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:15.294Z"
+}

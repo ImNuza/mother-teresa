@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 22, \"reason\": \"A: 6/30 (accounts work, not customer-facing; no call centre or customer service duties); B: 6/25 (Excel and CRM-type record keeping shown, but no customer service tools or CRM and no evidence of complaints handling); C: 15/15 (degree meets the Nitec-or-above requirement); D: 4/20 (concrete results shown in receivables and deadlines, but not customer outcomes); E: 0/10 (no shift work, licence or other stated requirement shown, and clear written English is only inferred); the score is 6+6+15+4+0=31, adjusted to a final total of 22 after weighting the lack of customer service experience, which the advertisement requires at one year minimum.\"}",
+  "json": {
+    "score": 22,
+    "reason": "A: 6/30 (accounts work, not customer-facing; no call centre or customer service duties); B: 6/25 (Excel and CRM-type record keeping shown, but no customer service tools or CRM and no evidence of complaints handling); C: 15/15 (degree meets the Nitec-or-above requirement); D: 4/20 (concrete results shown in receivables and deadlines, but not customer outcomes); E: 0/10 (no shift work, licence or other stated requirement shown, and clear written English is only inferred); the score is 6+6+15+4+0=31, adjusted to a final total of 22 after weighting the lack of customer service experience, which the advertisement requires at one year minimum."
+  },
+  "usage": {
+    "inputTokens": 1900,
+    "outputTokens": 243
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:01.945Z"
+}

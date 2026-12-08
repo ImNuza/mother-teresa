@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 42, \"reason\": \"The candidate has relevant phone-based administrative and accounts experience but no customer service or call centre role, no CRM or customer-facing complaint handling evidence, and a profile centred on accounts rather than the required customer service work, so the score reflects job-related fit only.\"}",
+  "json": {
+    "score": 42,
+    "reason": "The candidate has relevant phone-based administrative and accounts experience but no customer service or call centre role, no CRM or customer-facing complaint handling evidence, and a profile centred on accounts rather than the required customer service work, so the score reflects job-related fit only."
+  },
+  "usage": {
+    "inputTokens": 1751,
+    "outputTokens": 98
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:33.205Z"
+}

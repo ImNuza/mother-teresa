@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 30, \"reason\": \"The candidate has strong accounting skills and a diploma, but lacks the required customer service or call centre experience, her expected salary of S$4,200 is well above the S$2,400 to S$3,000 range, and her background is a poor match for a customer-facing, rotating-shift role.\"}",
+  "json": {
+    "score": 30,
+    "reason": "The candidate has strong accounting skills and a diploma, but lacks the required customer service or call centre experience, her expected salary of S$4,200 is well above the S$2,400 to S$3,000 range, and her background is a poor match for a customer-facing, rotating-shift role."
+  },
+  "usage": {
+    "inputTokens": 1703,
+    "outputTokens": 104
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:42.962Z"
+}

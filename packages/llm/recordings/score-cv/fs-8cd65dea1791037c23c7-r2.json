@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 40, \"reason\": \"A: 12/30 (accounts and invoicing duties overlap partly with customer billing but no customer-facing service or call handling); B: 10/25 (accounts receivable, invoicing and bookkeeping evidenced, but no CRM, customer communication tools or complaint handling shown); C: 10/15 (O Level and degree exceed the Nitec-or-above requirement, but no customer service or call centre experience is shown, so the 1-year requirement is unmet and points are reduced); D: 5/20 (concrete volumes such as 200 invoices a month, with limited outcomes tied to customer service); E: 3/10 (English is fluent and written Mandarin is a plus, but shift work and Monday to Saturday availability are not addressed); total 40.\"}",
+  "json": {
+    "score": 40,
+    "reason": "A: 12/30 (accounts and invoicing duties overlap partly with customer billing but no customer-facing service or call handling); B: 10/25 (accounts receivable, invoicing and bookkeeping evidenced, but no CRM, customer communication tools or complaint handling shown); C: 10/15 (O Level and degree exceed the Nitec-or-above requirement, but no customer service or call centre experience is shown, so the 1-year requirement is unmet and points are reduced); D: 5/20 (concrete volumes such as 200 invoices a month, with limited outcomes tied to customer service); E: 3/10 (English is fluent and written Mandarin is a plus, but shift work and Monday to Saturday availability are not addressed); total 40."
+  },
+  "usage": {
+    "inputTokens": 1802,
+    "outputTokens": 261
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:17.135Z"
+}

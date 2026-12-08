@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 85, \"reason\": \"Rajesh meets the requirements with Nitec/Higher Nitec, over 3 years of customer service and CRM experience, appointment scheduling, payments handling, and fluent English, and shows a calm, ownership-driven attitude; minor concerns are his expected salary above the advertised range, one-month notice, and limited evidence of a fast-paced young team culture.\"}",
+  "json": {
+    "score": 85,
+    "reason": "Rajesh meets the requirements with Nitec/Higher Nitec, over 3 years of customer service and CRM experience, appointment scheduling, payments handling, and fluent English, and shows a calm, ownership-driven attitude; minor concerns are his expected salary above the advertised range, one-month notice, and limited evidence of a fast-paced young team culture."
+  },
+  "usage": {
+    "inputTokens": 1521,
+    "outputTokens": 133
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:21.908Z"
+}

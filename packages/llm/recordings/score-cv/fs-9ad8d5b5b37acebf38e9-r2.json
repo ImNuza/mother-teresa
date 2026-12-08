@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 88, \"reason\": \"The candidate meets all stated requirements: over 1 year of customer service experience, clear English, CRM-style tools (Zendesk, Salesforce Service Cloud), proven complaint handling and case tracking to closure, and a relevant service recovery certification, with a note that her expected salary of S$4,200 sits above the advertised range.\"}",
+  "json": {
+    "score": 88,
+    "reason": "The candidate meets all stated requirements: over 1 year of customer service experience, clear English, CRM-style tools (Zendesk, Salesforce Service Cloud), proven complaint handling and case tracking to closure, and a relevant service recovery certification, with a note that her expected salary of S$4,200 sits above the advertised range."
+  },
+  "usage": {
+    "inputTokens": 1761,
+    "outputTokens": 122
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:21.285Z"
+}

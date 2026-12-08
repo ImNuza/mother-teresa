@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 55, \"reason\": \"A (relevant experience) 20/30: about 6 years of customer service and call centre work with complaint handling and data entry, but little booking, invoicing or operations work; B (required skills and tools) 10/25: evidence of communication and computer data entry, but no CRM, payment processing or invoicing shown; C (required qualifications) 15/15: O Level passes meet or exceed the Nitec/diploma-level requirement as the advertisement sets it, with the experience requirement met under A; D (evidence of results) 5/20: duties are listed without numbers or measurable outcomes; E (other stated requirements) 5/10: English fluency is shown, but shift work and Saturday availability are not addressed.\"}",
+  "json": {
+    "score": 55,
+    "reason": "A (relevant experience) 20/30: about 6 years of customer service and call centre work with complaint handling and data entry, but little booking, invoicing or operations work; B (required skills and tools) 10/25: evidence of communication and computer data entry, but no CRM, payment processing or invoicing shown; C (required qualifications) 15/15: O Level passes meet or exceed the Nitec/diploma-level requirement as the advertisement sets it, with the experience requirement met under A; D (evidence of results) 5/20: duties are listed without numbers or measurable outcomes; E (other stated requirements) 5/10: English fluency is shown, but shift work and Saturday availability are not addressed."
+  },
+  "usage": {
+    "inputTokens": 1711,
+    "outputTokens": 240
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:51.386Z"
+}

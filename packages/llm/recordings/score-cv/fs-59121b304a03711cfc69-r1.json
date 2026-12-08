@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"The candidate has about 6 years of accounts and admin experience with relevant phone handling and filing, but lacks the required 1 year of customer service or call centre experience, has no CRM experience, and her background is focused on back-office accounting rather than customer-facing service.\"}",
+  "json": {
+    "score": 38,
+    "reason": "The candidate has about 6 years of accounts and admin experience with relevant phone handling and filing, but lacks the required 1 year of customer service or call centre experience, has no CRM experience, and her background is focused on back-office accounting rather than customer-facing service."
+  },
+  "usage": {
+    "inputTokens": 1623,
+    "outputTokens": 97
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:40.930Z"
+}

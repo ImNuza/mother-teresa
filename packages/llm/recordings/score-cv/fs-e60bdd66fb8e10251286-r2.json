@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 84, \"reason\": \"A (relevant experience) 27/30: strong match on complaints, case tracking, and call/chat handling; B (skills and tools) 22/25: Zendesk, Salesforce, live chat, case writing and coaching shown with evidence, no explicit scheduling or invoicing; C (qualifications) 15/15: O Level plus diploma-level degree exceeds Nitec/diploma requirement; D (evidence of results) 16/20: 87 per cent first contact resolution, 20 per cent reduction in repeat calls, and 60 contacts a day; E (other requirements) 4/10: rotating shifts and Monday to Saturday availability not stated, though one month notice and English fluency are noted.\"}",
+  "json": {
+    "score": 84,
+    "reason": "A (relevant experience) 27/30: strong match on complaints, case tracking, and call/chat handling; B (skills and tools) 22/25: Zendesk, Salesforce, live chat, case writing and coaching shown with evidence, no explicit scheduling or invoicing; C (qualifications) 15/15: O Level plus diploma-level degree exceeds Nitec/diploma requirement; D (evidence of results) 16/20: 87 per cent first contact resolution, 20 per cent reduction in repeat calls, and 60 contacts a day; E (other requirements) 4/10: rotating shifts and Monday to Saturday availability not stated, though one month notice and English fluency are noted."
+  },
+  "usage": {
+    "inputTokens": 1856,
+    "outputTokens": 244
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:54.633Z"
+}

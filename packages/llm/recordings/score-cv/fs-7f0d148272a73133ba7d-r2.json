@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 45, \"reason\": \"Candidate has solid accounting and invoicing experience, fluent English and CRM-adjacent record handling, but lacks the required 1 year of customer service or call centre experience, has no customer-facing role history, and her expected salary of S$3,200 exceeds the S$2,400 to S$3,000 range.\"}",
+  "json": {
+    "score": 45,
+    "reason": "Candidate has solid accounting and invoicing experience, fluent English and CRM-adjacent record handling, but lacks the required 1 year of customer service or call centre experience, has no customer-facing role history, and her expected salary of S$3,200 exceeds the S$2,400 to S$3,000 range."
+  },
+  "usage": {
+    "inputTokens": 1527,
+    "outputTokens": 113
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:44.870Z"
+}

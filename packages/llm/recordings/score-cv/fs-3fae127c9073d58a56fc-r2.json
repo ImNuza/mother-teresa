@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 72, \"reason\": \"The candidate meets the experience (about 6 years in customer service and call centre roles), English, and computer requirements, and shows relevant skills like complaint escalation and data entry, but has no formal Nitec/diploma listed, no CRM experience, limited evidence of follow-through ownership or energy beyond generic statements, and a one-month notice period.\"}",
+  "json": {
+    "score": 72,
+    "reason": "The candidate meets the experience (about 6 years in customer service and call centre roles), English, and computer requirements, and shows relevant skills like complaint escalation and data entry, but has no formal Nitec/diploma listed, no CRM experience, limited evidence of follow-through ownership or energy beyond generic statements, and a one-month notice period."
+  },
+  "usage": {
+    "inputTokens": 1314,
+    "outputTokens": 125
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:54.796Z"
+}

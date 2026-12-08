@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 78, \"reason\": \"Strong match on the core requirements: diploma holder with over 5 years of customer service and contact centre experience, fluent English, CRM and ticketing system experience, complaint handling, coaching and a track record of closing cases and flagging recurring issues, though the expected salary of S$4,200 sits above the S$2,400 to S$3,000 range and the one-month notice period is a minor consideration.\"}",
+  "json": {
+    "score": 78,
+    "reason": "Strong match on the core requirements: diploma holder with over 5 years of customer service and contact centre experience, fluent English, CRM and ticketing system experience, complaint handling, coaching and a track record of closing cases and flagging recurring issues, though the expected salary of S$4,200 sits above the S$2,400 to S$3,000 range and the one-month notice period is a minor consideration."
+  },
+  "usage": {
+    "inputTokens": 1667,
+    "outputTokens": 140
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:51.998Z"
+}

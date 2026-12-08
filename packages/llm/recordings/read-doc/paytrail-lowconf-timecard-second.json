@@ -1,0 +1,36 @@
+{
+  "task": "read-doc",
+  "model": "claude-sonnet-5-5",
+  "text": "{\"fields\":{\"workerName\":{\"value\":null,\"confidence\":0},\"month\":{\"value\":null,\"confidence\":0},\"daysWorked\":{\"value\":null,\"confidence\":0},\"totalOvertimeHours\":{\"value\":null,\"confidence\":0},\"restDaysWorked\":{\"value\":null,\"confidence\":0}},\"days\":[]}",
+  "json": {
+    "fields": {
+      "workerName": {
+        "value": null,
+        "confidence": 0
+      },
+      "month": {
+        "value": null,
+        "confidence": 0
+      },
+      "daysWorked": {
+        "value": null,
+        "confidence": 0
+      },
+      "totalOvertimeHours": {
+        "value": null,
+        "confidence": 0
+      },
+      "restDaysWorked": {
+        "value": null,
+        "confidence": 0
+      }
+    },
+    "days": []
+  },
+  "usage": {
+    "inputTokens": 3244,
+    "outputTokens": 114
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:53.119Z"
+}

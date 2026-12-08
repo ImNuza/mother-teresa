@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 18, \"reason\": \"The candidate has a customer service background with no accounting experience, lacks the required accountancy diploma or degree, GST/SFRS knowledge, Xero/QuickBooks/SAP experience and 3 years of accounts work, and the CV's personal particulars (age, sex, race, marital status) were irrelevant to the assessment and were disregarded.\"}",
+  "json": {
+    "score": 18,
+    "reason": "The candidate has a customer service background with no accounting experience, lacks the required accountancy diploma or degree, GST/SFRS knowledge, Xero/QuickBooks/SAP experience and 3 years of accounts work, and the CV's personal particulars (age, sex, race, marital status) were irrelevant to the assessment and were disregarded."
+  },
+  "usage": {
+    "inputTokens": 1457,
+    "outputTokens": 127
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:32.487Z"
+}

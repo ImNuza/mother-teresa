@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 28, \"reason\": \"The candidate's background is in accounts and admin with no customer-facing service or call centre experience, lacks the required Nitec/diploma (only O Levels), has no CRM experience, and the CV shows little evidence of the energetic, customer-focused profile the role needs, though they are punctual, friendly and comfortable with computers.\"}",
+  "json": {
+    "score": 28,
+    "reason": "The candidate's background is in accounts and admin with no customer-facing service or call centre experience, lacks the required Nitec/diploma (only O Levels), has no CRM experience, and the CV shows little evidence of the energetic, customer-focused profile the role needs, though they are punctual, friendly and comfortable with computers."
+  },
+  "usage": {
+    "inputTokens": 1339,
+    "outputTokens": 118
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:12.579Z"
+}

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 22, \"reason\": \"The candidate's experience is in accounts and admin rather than customer service or call centre work, lacks the required 1 year of customer-facing experience, has no CRM background, and holds only O Levels when a Nitec or above is required, though English is fluent and they are punctual and willing to learn.\"}",
+  "json": {
+    "score": 22,
+    "reason": "The candidate's experience is in accounts and admin rather than customer service or call centre work, lacks the required 1 year of customer-facing experience, has no CRM background, and holds only O Levels when a Nitec or above is required, though English is fluent and they are punctual and willing to learn."
+  },
+  "usage": {
+    "inputTokens": 1339,
+    "outputTokens": 104
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:10.577Z"
+}

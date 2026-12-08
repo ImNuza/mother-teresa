@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 72, \"reason\": \"A (relevant experience) 24/30: about 4 years in customer service, calls, emails, complaints, CRM and appointment scheduling closely match the role, though no follow-through to case closure or invoicing is shown; B (skills and tools) 19/25: CRM, appointment scheduling, phone etiquette and payments are evidenced, but no clear evidence of working with operations on recurring issues or invoicing; C (qualifications) 15/15: Nitec in Customer Service meets the requirement; D (evidence of results) 9/20: meeting average handling time targets and payment processing are concrete but few numbers are given; E (other requirements) 5/10: rotating shifts are confirmed and English is fluent, but Monday to Saturday availability is not stated and the expected salary is above the advertised range.\"}",
+  "json": {
+    "score": 72,
+    "reason": "A (relevant experience) 24/30: about 4 years in customer service, calls, emails, complaints, CRM and appointment scheduling closely match the role, though no follow-through to case closure or invoicing is shown; B (skills and tools) 19/25: CRM, appointment scheduling, phone etiquette and payments are evidenced, but no clear evidence of working with operations on recurring issues or invoicing; C (qualifications) 15/15: Nitec in Customer Service meets the requirement; D (evidence of results) 9/20: meeting average handling time targets and payment processing are concrete but few numbers are given; E (other requirements) 5/10: rotating shifts are confirmed and English is fluent, but Monday to Saturday availability is not stated and the expected salary is above the advertised range."
+  },
+  "usage": {
+    "inputTokens": 1796,
+    "outputTokens": 274
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:47.359Z"
+}

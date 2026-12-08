@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 55, \"reason\": \"The candidate has about six years of relevant customer service and call handling experience, English fluency, and computer data-entry skills, but lacks the required Nitec/diploma qualification (only O Levels), has no CRM experience, and his experience is largely reactive with limited evidence of case follow-through, so the score reflects job-related criteria only.\"}",
+  "json": {
+    "score": 55,
+    "reason": "The candidate has about six years of relevant customer service and call handling experience, English fluency, and computer data-entry skills, but lacks the required Nitec/diploma qualification (only O Levels), has no CRM experience, and his experience is largely reactive with limited evidence of case follow-through, so the score reflects job-related criteria only."
+  },
+  "usage": {
+    "inputTokens": 1616,
+    "outputTokens": 120
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:19.878Z"
+}

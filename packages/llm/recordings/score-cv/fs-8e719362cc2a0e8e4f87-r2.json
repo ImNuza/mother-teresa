@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 62, \"reason\": \"A (relevant experience) 22/30: about 2 years as a customer service assistant handling calls, emails, walk-ins and complaints closely matches the role, though no booking, billing or CRM duties are shown; B (required skills and tools) 9/25: CV shows Microsoft Word and computer data entry, but no CRM, WhatsApp or invoicing evidence; C (required qualifications) 15/15: Higher Nitec in Customer Service meets the requirement; D (evidence of results) 8/20: responsibilities are listed but no measurable outcomes or numbers are given; E (other stated requirements) 8/10: states willingness to work shifts and immediate availability with one month notice, with no licence needed. Total 62.\"}",
+  "json": {
+    "score": 62,
+    "reason": "A (relevant experience) 22/30: about 2 years as a customer service assistant handling calls, emails, walk-ins and complaints closely matches the role, though no booking, billing or CRM duties are shown; B (required skills and tools) 9/25: CV shows Microsoft Word and computer data entry, but no CRM, WhatsApp or invoicing evidence; C (required qualifications) 15/15: Higher Nitec in Customer Service meets the requirement; D (evidence of results) 8/20: responsibilities are listed but no measurable outcomes or numbers are given; E (other stated requirements) 8/10: states willingness to work shifts and immediate availability with one month notice, with no licence needed. Total 62."
+  },
+  "usage": {
+    "inputTokens": 1782,
+    "outputTokens": 251
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:58.788Z"
+}

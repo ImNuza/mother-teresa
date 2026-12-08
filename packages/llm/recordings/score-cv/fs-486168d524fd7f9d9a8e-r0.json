@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 88, \"reason\": \"Strong match: four years of customer service experience exceeding the one-year requirement, a diploma, fluent English, Zendesk/Salesforce CRM skills, complaint handling and training experience, though the CV does not mention aircon or plumbing domain knowledge or field-service scheduling, and age and other personal particulars were disregarded.\"}",
+  "json": {
+    "score": 88,
+    "reason": "Strong match: four years of customer service experience exceeding the one-year requirement, a diploma, fluent English, Zendesk/Salesforce CRM skills, complaint handling and training experience, though the CV does not mention aircon or plumbing domain knowledge or field-service scheduling, and age and other personal particulars were disregarded."
+  },
+  "usage": {
+    "inputTokens": 1335,
+    "outputTokens": 122
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:28.659Z"
+}

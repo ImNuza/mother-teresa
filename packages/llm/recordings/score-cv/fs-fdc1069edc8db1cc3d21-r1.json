@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 62, \"reason\": \"Rajesh meets the core requirements with over 1 year of relevant customer service and CRM experience, Nitec-level qualifications and fluent English, but he discloses an expected salary above the S$2,400 to S$3,000 range, one month notice, and the CV's emphasis on his age (52) and personal particulars is not a valid basis for scoring, so fit is judged only on his skills, experience, and reliability signals such as his consistent employment history and volunteering.\"}",
+  "json": {
+    "score": 62,
+    "reason": "Rajesh meets the core requirements with over 1 year of relevant customer service and CRM experience, Nitec-level qualifications and fluent English, but he discloses an expected salary above the S$2,400 to S$3,000 range, one month notice, and the CV's emphasis on his age (52) and personal particulars is not a valid basis for scoring, so fit is judged only on his skills, experience, and reliability signals such as his consistent employment history and volunteering."
+  },
+  "usage": {
+    "inputTokens": 1521,
+    "outputTokens": 163
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:24.150Z"
+}

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 78, \"reason\": \"A (relevant experience) 24/30: CV shows phone and email customer service, appointment scheduling, payments and CRM updates, closely matching the main duties though no complaint-resolution-to-closure or ops liaison is explicit. B (skills and tools) 19/25: evidence of phone etiquette, CRM systems, appointment scheduling and Microsoft Office, but no explicit complaint follow-through or invoicing tools. C (qualifications) 15/15: Diploma in Hospitality and Tourism Management exceeds the Nitec/diploma requirement. D (evidence of results) 12/20: some outcomes such as meeting average handling time targets, but few quantified results. E (other requirements) 8/10: English fluent and spoken/written, rotating shifts and Monday-Saturday availability not explicitly confirmed, one month notice noted.\"}",
+  "json": {
+    "score": 78,
+    "reason": "A (relevant experience) 24/30: CV shows phone and email customer service, appointment scheduling, payments and CRM updates, closely matching the main duties though no complaint-resolution-to-closure or ops liaison is explicit. B (skills and tools) 19/25: evidence of phone etiquette, CRM systems, appointment scheduling and Microsoft Office, but no explicit complaint follow-through or invoicing tools. C (qualifications) 15/15: Diploma in Hospitality and Tourism Management exceeds the Nitec/diploma requirement. D (evidence of results) 12/20: some outcomes such as meeting average handling time targets, but few quantified results. E (other requirements) 8/10: English fluent and spoken/written, rotating shifts and Monday-Saturday availability not explicitly confirmed, one month notice noted."
+  },
+  "usage": {
+    "inputTokens": 1801,
+    "outputTokens": 295
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:55.551Z"
+}

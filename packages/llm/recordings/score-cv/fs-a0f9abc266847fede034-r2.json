@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 22, \"reason\": \"A: 6/30 (accounts and finance duties, no customer service, calls or complaints handling); B: 8/25 (Excel and CRM-type records shown, but no customer service tools or evidence of handling customer contact); C: 15/15 (meets the Nitec/diploma-or-above requirement via a Bachelor's degree); D: 3/20 (concrete results such as cutting receivables overdue from S$180,000 to S$45,000, but not customer service outcomes); E: 0/10 (no evidence of stated shift work or other requirements); total 32.\"}",
+  "json": {
+    "score": 22,
+    "reason": "A: 6/30 (accounts and finance duties, no customer service, calls or complaints handling); B: 8/25 (Excel and CRM-type records shown, but no customer service tools or evidence of handling customer contact); C: 15/15 (meets the Nitec/diploma-or-above requirement via a Bachelor's degree); D: 3/20 (concrete results such as cutting receivables overdue from S$180,000 to S$45,000, but not customer service outcomes); E: 0/10 (no evidence of stated shift work or other requirements); total 32."
+  },
+  "usage": {
+    "inputTokens": 1900,
+    "outputTokens": 197
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:04.283Z"
+}

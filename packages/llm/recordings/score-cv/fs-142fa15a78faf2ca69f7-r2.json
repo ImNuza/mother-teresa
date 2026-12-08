@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 72, \"reason\": \"The candidate has over five years of relevant customer service and call centre experience, fluent English, CRM-like data entry skills, and a patient, calm profile that matches the role, though his CV is generic, lacks CRM or scheduling detail, and his one-month notice and weak evidence of high energy and initiative are minor concerns.\"}",
+  "json": {
+    "score": 72,
+    "reason": "The candidate has over five years of relevant customer service and call centre experience, fluent English, CRM-like data entry skills, and a patient, calm profile that matches the role, though his CV is generic, lacks CRM or scheduling detail, and his one-month notice and weak evidence of high energy and initiative are minor concerns."
+  },
+  "usage": {
+    "inputTokens": 1436,
+    "outputTokens": 117
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:25.176Z"
+}

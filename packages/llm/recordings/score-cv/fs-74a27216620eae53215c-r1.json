@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"Candidate has Nitec/Higher Nitec qualifications, fluent English and relevant phone and data-entry experience, but lacks any customer service or call centre role (his phone work is supplier-facing accounts support), has no CRM or complaint-handling experience, and his profile reads as an accounts job seeker rather than a customer-facing fit for a service team.\"}",
+  "json": {
+    "score": 38,
+    "reason": "Candidate has Nitec/Higher Nitec qualifications, fluent English and relevant phone and data-entry experience, but lacks any customer service or call centre role (his phone work is supplier-facing accounts support), has no CRM or complaint-handling experience, and his profile reads as an accounts job seeker rather than a customer-facing fit for a service team."
+  },
+  "usage": {
+    "inputTokens": 1571,
+    "outputTokens": 130
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:39.415Z"
+}

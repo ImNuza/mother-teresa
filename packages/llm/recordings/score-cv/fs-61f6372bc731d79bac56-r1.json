@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 22, \"reason\": \"The candidate is a strong accountant with solid finance and audit skills, but the role is a customer service position requiring call centre or customer-facing experience, which the CV lacks, and the candidate's expected salary of S$4,200 and one-month notice are well above the S$2,400 to S$3,000 range and their background points to a move toward a full-set accounting role rather than a customer-facing one.\"}",
+  "json": {
+    "score": 22,
+    "reason": "The candidate is a strong accountant with solid finance and audit skills, but the role is a customer service position requiring call centre or customer-facing experience, which the CV lacks, and the candidate's expected salary of S$4,200 and one-month notice are well above the S$2,400 to S$3,000 range and their background points to a move toward a full-set accounting role rather than a customer-facing one."
+  },
+  "usage": {
+    "inputTokens": 1596,
+    "outputTokens": 137
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:07.379Z"
+}

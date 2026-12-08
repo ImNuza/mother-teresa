@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 74, \"reason\": \"A (relevant experience) 24/30: customer service, appointment scheduling, payments and CRM duties closely match, though no complaint-to-closure or operations liaison is shown; B (skills and tools) 19/25: CRM, appointment scheduling, phone etiquette and Microsoft Office are evidenced, but invoicing and WhatsApp/email handling are only partly shown; C (qualifications) 15/15: diploma meets the requirement; D (evidence of results) 9/20: handling time target met and processed payments are shown, but few quantified outcomes; E (other requirements) 7/10: fluent English, calm and organised profile, shift work and Monday to Saturday availability not confirmed.\"}",
+  "json": {
+    "score": 74,
+    "reason": "A (relevant experience) 24/30: customer service, appointment scheduling, payments and CRM duties closely match, though no complaint-to-closure or operations liaison is shown; B (skills and tools) 19/25: CRM, appointment scheduling, phone etiquette and Microsoft Office are evidenced, but invoicing and WhatsApp/email handling are only partly shown; C (qualifications) 15/15: diploma meets the requirement; D (evidence of results) 9/20: handling time target met and processed payments are shown, but few quantified outcomes; E (other requirements) 7/10: fluent English, calm and organised profile, shift work and Monday to Saturday availability not confirmed."
+  },
+  "usage": {
+    "inputTokens": 1801,
+    "outputTokens": 243
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:57.028Z"
+}

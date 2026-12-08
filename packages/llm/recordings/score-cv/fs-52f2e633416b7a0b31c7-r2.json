@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 28, \"reason\": \"The candidate has 6+ years of administrative and accounts experience with strong data entry and English skills, but lacks any customer service or call centre experience as required, has no CRM background, the CV is focused on accounts rather than customer-facing work, and the one-month notice and lack of demonstrated high energy or customer engagement make the fit weak.\"}",
+  "json": {
+    "score": 28,
+    "reason": "The candidate has 6+ years of administrative and accounts experience with strong data entry and English skills, but lacks any customer service or call centre experience as required, has no CRM background, the CV is focused on accounts rather than customer-facing work, and the one-month notice and lack of demonstrated high energy or customer engagement make the fit weak."
+  },
+  "usage": {
+    "inputTokens": 1339,
+    "outputTokens": 121
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:12.430Z"
+}

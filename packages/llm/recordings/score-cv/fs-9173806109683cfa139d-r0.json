@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 62, \"reason\": \"Kavitha meets the core requirements with Higher Nitec, about 3 years of customer service experience, fluent English and CRM-like data entry, but she lacks CRM and payment-processing experience, her profile is generic, and the CV's use of age, race and marital status details is irrelevant to the role and must not factor into the score, which rests only on her qualifications and experience.\"}",
+  "json": {
+    "score": 62,
+    "reason": "Kavitha meets the core requirements with Higher Nitec, about 3 years of customer service experience, fluent English and CRM-like data entry, but she lacks CRM and payment-processing experience, her profile is generic, and the CV's use of age, race and marital status details is irrelevant to the role and must not factor into the score, which rests only on her qualifications and experience."
+  },
+  "usage": {
+    "inputTokens": 1507,
+    "outputTokens": 132
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:34.146Z"
+}

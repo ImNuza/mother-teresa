@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 62, \"reason\": \"The candidate meets the 1-year customer service experience requirement and has relevant skills in data entry, handling inbound calls, complaint escalation and email replies, and shows fluent English, but lacks Nitec/diploma-level qualifications listed in the requirements, has no CRM or payments/invoicing experience, and has only a basic certification profile, so fit is moderate.\"}",
+  "json": {
+    "score": 62,
+    "reason": "The candidate meets the 1-year customer service experience requirement and has relevant skills in data entry, handling inbound calls, complaint escalation and email replies, and shows fluent English, but lacks Nitec/diploma-level qualifications listed in the requirements, has no CRM or payments/invoicing experience, and has only a basic certification profile, so fit is moderate."
+  },
+  "usage": {
+    "inputTokens": 1616,
+    "outputTokens": 133
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:18.173Z"
+}

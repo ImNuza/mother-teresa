@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"The candidate has solid accounts and data-entry experience with a diploma and fluent English, but lacks any customer service or call centre background required for this role, shows no CRM or complaint-handling experience, has a profile centred on accounting rather than the high-energy customer-facing work described, and expects S$3,200 above the S$2,400 to S$3,000 range with one month's notice.\"}",
+  "json": {
+    "score": 38,
+    "reason": "The candidate has solid accounts and data-entry experience with a diploma and fluent English, but lacks any customer service or call centre background required for this role, shows no CRM or complaint-handling experience, has a profile centred on accounting rather than the high-energy customer-facing work described, and expects S$3,200 above the S$2,400 to S$3,000 range with one month's notice."
+  },
+  "usage": {
+    "inputTokens": 1645,
+    "outputTokens": 134
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:38.126Z"
+}

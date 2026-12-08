@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 18, \"reason\": \"The candidate has a customer service background with no accounting, GST, SFRS, or accounting software experience, failing the core requirements, and the CV lists age 52 among personal particulars, which must not factor into the assessment, so the score reflects only the skills and experience mismatch relative to the role.\"}",
+  "json": {
+    "score": 18,
+    "reason": "The candidate has a customer service background with no accounting, GST, SFRS, or accounting software experience, failing the core requirements, and the CV lists age 52 among personal particulars, which must not factor into the assessment, so the score reflects only the skills and experience mismatch relative to the role."
+  },
+  "usage": {
+    "inputTokens": 1457,
+    "outputTokens": 105
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:33.478Z"
+}

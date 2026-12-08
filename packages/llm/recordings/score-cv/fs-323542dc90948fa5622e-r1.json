@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"A (relevant experience) 10/30: past work is mostly accounts and admin, with some phone handling but no customer service or complaint resolution; B (required skills and tools) 8/25: shows Word, Excel and data entry, but no CRM or customer-facing system evidence; C (required qualifications) 5/15: O Level passes do not clearly meet the Nitec/diploma requirement; D (evidence of results) 8/20: duties listed without concrete outcomes or numbers; E (other stated requirements) 7/10: states willingness to do overtime and availability for rotating shifts is not explicit, and English is fluent. Total 38.\"}",
+  "json": {
+    "score": 38,
+    "reason": "A (relevant experience) 10/30: past work is mostly accounts and admin, with some phone handling but no customer service or complaint resolution; B (required skills and tools) 8/25: shows Word, Excel and data entry, but no CRM or customer-facing system evidence; C (required qualifications) 5/15: O Level passes do not clearly meet the Nitec/diploma requirement; D (evidence of results) 8/20: duties listed without concrete outcomes or numbers; E (other stated requirements) 7/10: states willingness to do overtime and availability for rotating shifts is not explicit, and English is fluent. Total 38."
+  },
+  "usage": {
+    "inputTokens": 1718,
+    "outputTokens": 221
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:18.437Z"
+}

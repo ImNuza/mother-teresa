@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 72, \"reason\": \"The candidate has over five years of relevant customer service and call centre experience, fluent English, computer data entry skills, and a salary expectation within range, though the CV is vague on outcomes, lacks CRM or complaint-to-closure experience, lists only O Levels against a Nitec-or-above requirement, and offers little evidence of the high-energy, long-term fit the team wants.\"}",
+  "json": {
+    "score": 72,
+    "reason": "The candidate has over five years of relevant customer service and call centre experience, fluent English, computer data entry skills, and a salary expectation within range, though the CV is vague on outcomes, lacks CRM or complaint-to-closure experience, lists only O Levels against a Nitec-or-above requirement, and offers little evidence of the high-energy, long-term fit the team wants."
+  },
+  "usage": {
+    "inputTokens": 1314,
+    "outputTokens": 135
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:54.616Z"
+}

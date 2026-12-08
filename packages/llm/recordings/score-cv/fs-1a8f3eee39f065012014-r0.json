@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 22, \"reason\": \"The candidate is a detail-oriented accountant with strong English and organisational skills, but she lacks the required customer service or call centre experience, her expected salary of S$4,200 is well above the S$2,400 to S$3,000 range, and her profile points to a back-office role rather than the high-energy, customer-facing culture the team wants; the score also must not reflect her age, race, sex, or marital status, which are irrelevant to fit.\"}",
+  "json": {
+    "score": 22,
+    "reason": "The candidate is a detail-oriented accountant with strong English and organisational skills, but she lacks the required customer service or call centre experience, her expected salary of S$4,200 is well above the S$2,400 to S$3,000 range, and her profile points to a back-office role rather than the high-energy, customer-facing culture the team wants; the score also must not reflect her age, race, sex, or marital status, which are irrelevant to fit."
+  },
+  "usage": {
+    "inputTokens": 1703,
+    "outputTokens": 152
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:44.743Z"
+}

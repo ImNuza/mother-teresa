@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 80, \"reason\": \"Candidate meets all listed requirements: Higher Nitec qualification, over 4 years of customer service and call centre experience, fluent English, CRM and scheduling skills, a WSQ customer service certification, and experience with rotating shifts and appointment booking, with a score kept below the top range due to no stated experience in complaint follow-through to closure beyond the supervisor escalation, and salary expectation at the upper end of the budget.\"}",
+  "json": {
+    "score": 80,
+    "reason": "Candidate meets all listed requirements: Higher Nitec qualification, over 4 years of customer service and call centre experience, fluent English, CRM and scheduling skills, a WSQ customer service certification, and experience with rotating shifts and appointment booking, with a score kept below the top range due to no stated experience in complaint follow-through to closure beyond the supervisor escalation, and salary expectation at the upper end of the budget."
+  },
+  "usage": {
+    "inputTokens": 1701,
+    "outputTokens": 153
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:17.219Z"
+}

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 12, \"reason\": \"The candidate is a customer service professional with no accounting qualification, no accounts or GST experience, and no accounting software skills, so they fail the core requirements of the Accounts Executive role, though their strong communication and coaching background and fit for a young team give only minor credit.\"}",
+  "json": {
+    "score": 12,
+    "reason": "The candidate is a customer service professional with no accounting qualification, no accounts or GST experience, and no accounting software skills, so they fail the core requirements of the Accounts Executive role, though their strong communication and coaching background and fit for a young team give only minor credit."
+  },
+  "usage": {
+    "inputTokens": 1728,
+    "outputTokens": 98
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:48.685Z"
+}

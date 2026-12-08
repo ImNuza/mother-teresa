@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"A: 9/30 (accounts and finance duties differ from customer service, with some overlap in invoicing, payment follow-up and data entry); B: 9/25 (CRM and customer communication tools absent, QuickBooks and Excel shown but not the required skills); C: 10/15 (Nitec/diploma requirement met via Diploma in Accounting and Finance, but no customer service or call centre experience, so partial credit only); D: 6/20 (some quantified outcomes such as about 200 invoices a month and two bank reconciliations, but no customer-facing results); E: 4/10 (Monday to Saturday rotating shifts not addressed, English clarity and organisation evident from CV, one-month notice noted).\"}",
+  "json": {
+    "score": 38,
+    "reason": "A: 9/30 (accounts and finance duties differ from customer service, with some overlap in invoicing, payment follow-up and data entry); B: 9/25 (CRM and customer communication tools absent, QuickBooks and Excel shown but not the required skills); C: 10/15 (Nitec/diploma requirement met via Diploma in Accounting and Finance, but no customer service or call centre experience, so partial credit only); D: 6/20 (some quantified outcomes such as about 200 invoices a month and two bank reconciliations, but no customer-facing results); E: 4/10 (Monday to Saturday rotating shifts not addressed, English clarity and organisation evident from CV, one-month notice noted)."
+  },
+  "usage": {
+    "inputTokens": 1920,
+    "outputTokens": 249
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:05.335Z"
+}

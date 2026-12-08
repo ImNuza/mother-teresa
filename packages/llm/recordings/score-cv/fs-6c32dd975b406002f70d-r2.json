@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"The candidate has relevant phone and admin experience and meets the education requirement, but his CV shows accounts-focused work with no customer service or call centre role, no CRM experience, and no evidence of handling complaints or follow-up, so he is a weak match for this customer service role.\"}",
+  "json": {
+    "score": 38,
+    "reason": "The candidate has relevant phone and admin experience and meets the education requirement, but his CV shows accounts-focused work with no customer service or call centre role, no CRM experience, and no evidence of handling complaints or follow-up, so he is a weak match for this customer service role."
+  },
+  "usage": {
+    "inputTokens": 1751,
+    "outputTokens": 100
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:31.579Z"
+}

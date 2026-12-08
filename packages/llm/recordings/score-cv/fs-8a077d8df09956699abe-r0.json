@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 27, \"reason\": \"A: 6/30 (accounts assistant duties like phone handling and filing only partly overlap with customer service, complaints and booking); B: 8/25 (Microsoft Word and Excel and data entry shown, no CRM or customer service tools); C: 15/15 (Nitec or above met); D: 0/20 (no quantified outcomes or customer results); E: 0/10 (no stated support for Monday to Saturday rotating shifts, and no mention of the other stated requirements). Total 29 adjusted to 27 for weak evidence of the 1 year customer service requirement, which is not shown.\"}",
+  "json": {
+    "score": 27,
+    "reason": "A: 6/30 (accounts assistant duties like phone handling and filing only partly overlap with customer service, complaints and booking); B: 8/25 (Microsoft Word and Excel and data entry shown, no CRM or customer service tools); C: 15/15 (Nitec or above met); D: 0/20 (no quantified outcomes or customer results); E: 0/10 (no stated support for Monday to Saturday rotating shifts, and no mention of the other stated requirements). Total 29 adjusted to 27 for weak evidence of the 1 year customer service requirement, which is not shown."
+  },
+  "usage": {
+    "inputTokens": 1846,
+    "outputTokens": 209
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:09.525Z"
+}

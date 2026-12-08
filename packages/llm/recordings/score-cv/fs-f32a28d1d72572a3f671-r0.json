@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"Candidate has relevant admin, phone and data-entry experience and English skills, but lacks the required customer service or call centre background, has no CRM or complaint-handling experience, is applying mainly for an accounts role, and her profile suggests a preference for stability over the dynamic, high-energy fit the team is seeking; she also has a one-month notice period and no formal post-secondary qualification beyond O Levels.\"}",
+  "json": {
+    "score": 38,
+    "reason": "Candidate has relevant admin, phone and data-entry experience and English skills, but lacks the required customer service or call centre background, has no CRM or complaint-handling experience, is applying mainly for an accounts role, and her profile suggests a preference for stability over the dynamic, high-energy fit the team is seeking; she also has a one-month notice period and no formal post-secondary qualification beyond O Levels."
+  },
+  "usage": {
+    "inputTokens": 1443,
+    "outputTokens": 145
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:49.673Z"
+}

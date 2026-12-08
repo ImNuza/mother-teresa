@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 68, \"reason\": \"Candidate meets the Nitec requirement and has about 3 years of customer service experience with relevant complaint handling, email replies, call answering and computer data entry, though she lacks CRM experience, has no payment or invoicing mention, and her profile is less clearly aligned with the role's follow-through and recurring-problem responsibilities.\"}",
+  "json": {
+    "score": 68,
+    "reason": "Candidate meets the Nitec requirement and has about 3 years of customer service experience with relevant complaint handling, email replies, call answering and computer data entry, though she lacks CRM experience, has no payment or invoicing mention, and her profile is less clearly aligned with the role's follow-through and recurring-problem responsibilities."
+  },
+  "usage": {
+    "inputTokens": 1687,
+    "outputTokens": 121
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:26.657Z"
+}

@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 12, \"reason\": \"The candidate is a customer service officer with no accounting diploma or degree, no accounting experience, and no GST, SFRS, Xero/QuickBooks/SAP, or bank reconciliation background, failing the core requirements of the Accounts Executive role; only volunteer treasurer work and general Excel-adjacent tasks are relevant.\"}",
+  "json": {
+    "score": 12,
+    "reason": "The candidate is a customer service officer with no accounting diploma or degree, no accounting experience, and no GST, SFRS, Xero/QuickBooks/SAP, or bank reconciliation background, failing the core requirements of the Accounts Executive role; only volunteer treasurer work and general Excel-adjacent tasks are relevant."
+  },
+  "usage": {
+    "inputTokens": 1667,
+    "outputTokens": 125
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:41.185Z"
+}

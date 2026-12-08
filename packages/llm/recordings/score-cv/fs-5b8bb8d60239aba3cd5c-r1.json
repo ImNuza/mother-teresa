@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 12, \"reason\": \"The candidate is a customer service officer with no accounting, GST, SFRS, bookkeeping software (Xero/QuickBooks/SAP) or audit experience, failing the core hard requirements, although her energetic, team-building track record is a modest culture plus; personal particulars like race, sex and marital status were disregarded in this assessment.\"}",
+  "json": {
+    "score": 12,
+    "reason": "The candidate is a customer service officer with no accounting, GST, SFRS, bookkeeping software (Xero/QuickBooks/SAP) or audit experience, failing the core hard requirements, although her energetic, team-building track record is a modest culture plus; personal particulars like race, sex and marital status were disregarded in this assessment."
+  },
+  "usage": {
+    "inputTokens": 1457,
+    "outputTokens": 123
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:30.627Z"
+}

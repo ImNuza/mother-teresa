@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 22, \"reason\": \"The candidate is a detail-minded accountant with strong finance and audit skills but no customer service or call centre experience, which the role requires, and her expected salary of S$4,200 exceeds the S$2,400 to S$3,000 range; the CV also lists personal details such as race, age and marital status, which should not factor into hiring decisions, so the score reflects only job-related fit.\"}",
+  "json": {
+    "score": 22,
+    "reason": "The candidate is a detail-minded accountant with strong finance and audit skills but no customer service or call centre experience, which the role requires, and her expected salary of S$4,200 exceeds the S$2,400 to S$3,000 range; the CV also lists personal details such as race, age and marital status, which should not factor into hiring decisions, so the score reflects only job-related fit."
+  },
+  "usage": {
+    "inputTokens": 1703,
+    "outputTokens": 134
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:44.194Z"
+}

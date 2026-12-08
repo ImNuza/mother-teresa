@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 27, \"reason\": \"A: 8/30 (accounts and bookkeeping duties, little customer-facing work); B: 8/25 (QuickBooks and Excel shown, no CRM, ticketing or customer-contact tools evidenced); C: 10/15 (Diploma meets the requirement, no customer service or call centre experience, so the 1-year experience gap is unmet); D: 1/20 (results are described as duties, not concrete outcomes such as numbers of cases closed or complaints resolved, apart from processing about 200 invoices a month); E: 0/10 (no evidence of rotating shift or Monday to Saturday availability, and notice period is one month).\"}",
+  "json": {
+    "score": 27,
+    "reason": "A: 8/30 (accounts and bookkeeping duties, little customer-facing work); B: 8/25 (QuickBooks and Excel shown, no CRM, ticketing or customer-contact tools evidenced); C: 10/15 (Diploma meets the requirement, no customer service or call centre experience, so the 1-year experience gap is unmet); D: 1/20 (results are described as duties, not concrete outcomes such as numbers of cases closed or complaints resolved, apart from processing about 200 invoices a month); E: 0/10 (no evidence of rotating shift or Monday to Saturday availability, and notice period is one month)."
+  },
+  "usage": {
+    "inputTokens": 1920,
+    "outputTokens": 226
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:07.099Z"
+}

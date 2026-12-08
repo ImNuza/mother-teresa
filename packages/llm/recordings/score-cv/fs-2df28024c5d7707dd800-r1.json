@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"A: 12/30 (accounts admin and phone handling partly relevant, but no customer service or call centre role); B: 9/25 (phone and data entry shown, no CRM or customer booking tools, Excel and Word only); C: 5/15 (O Level only, below the Nitec or diploma requirement); D: 4/20 (duties listed without measurable outcomes); E: 8/10 (available, English fluent, works rotating or overtime willingly, though shift work is not explicitly stated); total 38.\"}",
+  "json": {
+    "score": 38,
+    "reason": "A: 12/30 (accounts admin and phone handling partly relevant, but no customer service or call centre role); B: 9/25 (phone and data entry shown, no CRM or customer booking tools, Excel and Word only); C: 5/15 (O Level only, below the Nitec or diploma requirement); D: 4/20 (duties listed without measurable outcomes); E: 8/10 (available, English fluent, works rotating or overtime willingly, though shift work is not explicitly stated); total 38."
+  },
+  "usage": {
+    "inputTokens": 1718,
+    "outputTokens": 178
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:19.800Z"
+}

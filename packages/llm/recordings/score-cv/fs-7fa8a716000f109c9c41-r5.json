@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 88, \"reason\": \"The candidate has four years of relevant customer service and call centre experience exceeding the one-year requirement, a diploma, fluent English, strong resolution and training track record, and familiarity with ticketing and CRM systems, though she lacks explicit field-service coordination and invoicing/payment processing experience and has a one-month notice period.\"}",
+  "json": {
+    "score": 88,
+    "reason": "The candidate has four years of relevant customer service and call centre experience exceeding the one-year requirement, a diploma, fluent English, strong resolution and training track record, and familiarity with ticketing and CRM systems, though she lacks explicit field-service coordination and invoicing/payment processing experience and has a one-month notice period."
+  },
+  "usage": {
+    "inputTokens": 1335,
+    "outputTokens": 119
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:27.501Z"
+}

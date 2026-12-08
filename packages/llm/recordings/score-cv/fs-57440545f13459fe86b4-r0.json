@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 72, \"reason\": \"The candidate meets the education and 1-year customer service requirements with about 4 years of relevant front-line and call-handling experience, fluent English, and a cheerful, helpful profile that fits the role, but the CV is generic with no CRM or invoicing experience mentioned, and the one-month notice period and vague achievements slightly reduce fit for a fast-moving team.\"}",
+  "json": {
+    "score": 72,
+    "reason": "The candidate meets the education and 1-year customer service requirements with about 4 years of relevant front-line and call-handling experience, fluent English, and a cheerful, helpful profile that fits the role, but the CV is generic with no CRM or invoicing experience mentioned, and the one-month notice period and vague achievements slightly reduce fit for a fast-moving team."
+  },
+  "usage": {
+    "inputTokens": 1403,
+    "outputTokens": 132
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:59.005Z"
+}

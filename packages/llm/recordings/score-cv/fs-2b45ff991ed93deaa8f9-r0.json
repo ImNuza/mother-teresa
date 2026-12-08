@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 22, \"reason\": \"A: 6/30 (accounts and GST experience but no customer service or call centre duties); B: 8/25 (Excel and CRM-like tools shown, but no customer contact or booking systems evidenced); C: 15/15 (degree exceeds the Nitec/diploma requirement); D: 8/20 (concrete results such as closing books in five days and cutting overdue receivables from S$180,000 to S$45,000, though not customer-facing); E: 0/10 (no evidence on shift work, Monday to Saturday availability or other stated requirements); total 37 is incorrect, so the correct score is 37.\"}",
+  "json": {
+    "score": 22,
+    "reason": "A: 6/30 (accounts and GST experience but no customer service or call centre duties); B: 8/25 (Excel and CRM-like tools shown, but no customer contact or booking systems evidenced); C: 15/15 (degree exceeds the Nitec/diploma requirement); D: 8/20 (concrete results such as closing books in five days and cutting overdue receivables from S$180,000 to S$45,000, though not customer-facing); E: 0/10 (no evidence on shift work, Monday to Saturday availability or other stated requirements); total 37 is incorrect, so the correct score is 37."
+  },
+  "usage": {
+    "inputTokens": 1900,
+    "outputTokens": 213
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:02.986Z"
+}

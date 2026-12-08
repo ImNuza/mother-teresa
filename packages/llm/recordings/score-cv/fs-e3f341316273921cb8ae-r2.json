@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 88, \"reason\": \"The candidate has four years of call centre and service desk experience exceeding the one-year requirement, a diploma, fluent English, strong CRM and ticketing skills (Zendesk, Salesforce), proven first-contact resolution and complaint follow-through, and experience training new joiners, all matching the role and culture; personal particulars such as age, sex, race, marital status and nationality were disregarded and played no part in the score.\"}",
+  "json": {
+    "score": 88,
+    "reason": "The candidate has four years of call centre and service desk experience exceeding the one-year requirement, a diploma, fluent English, strong CRM and ticketing skills (Zendesk, Salesforce), proven first-contact resolution and complaint follow-through, and experience training new joiners, all matching the role and culture; personal particulars such as age, sex, race, marital status and nationality were disregarded and played no part in the score."
+  },
+  "usage": {
+    "inputTokens": 1396,
+    "outputTokens": 148
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:23:35.107Z"
+}

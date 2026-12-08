@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"The candidate has relevant back-office payment, invoicing and receivables follow-up experience and is fluent in English, but lacks the required one year of customer service or call centre experience, has no customer-facing contact centre background, and her expected salary sits above the advertised range.\"}",
+  "json": {
+    "score": 38,
+    "reason": "The candidate has relevant back-office payment, invoicing and receivables follow-up experience and is fluent in English, but lacks the required one year of customer service or call centre experience, has no customer-facing contact centre background, and her expected salary sits above the advertised range."
+  },
+  "usage": {
+    "inputTokens": 1707,
+    "outputTokens": 97
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:37.619Z"
+}

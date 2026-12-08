@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"The candidate has strong degree-level accounting experience, fluent English and Mandarin, and relevant payment and invoicing skills, but she has no customer service or call centre experience as the job requires, her background is in back-office bookkeeping rather than front-line customer contact, her expected salary of S$3,200 exceeds the S$2,400 to S$3,000 range, and the age and personal particulars shown on the CV should not factor into this assessment, so the score reflects only her job-relevant fit.\"}",
+  "json": {
+    "score": 38,
+    "reason": "The candidate has strong degree-level accounting experience, fluent English and Mandarin, and relevant payment and invoicing skills, but she has no customer service or call centre experience as the job requires, her background is in back-office bookkeeping rather than front-line customer contact, her expected salary of S$3,200 exceeds the S$2,400 to S$3,000 range, and the age and personal particulars shown on the CV should not factor into this assessment, so the score reflects only her job-relevant fit."
+  },
+  "usage": {
+    "inputTokens": 1527,
+    "outputTokens": 172
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:46.403Z"
+}

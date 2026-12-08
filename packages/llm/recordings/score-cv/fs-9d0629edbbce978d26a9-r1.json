@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 72, \"reason\": \"Kavitha meets the core requirements with Higher Nitec, about 3.5 years of customer service experience across two employers, fluent English, and relevant skills in complaint handling, email replies and computer data entry, though her CV lacks CRM or invoicing experience, shows no evidence of the organised case follow-through the role needs, and her one-month notice period is a minor drawback against her stated immediate availability.\"}",
+  "json": {
+    "score": 72,
+    "reason": "Kavitha meets the core requirements with Higher Nitec, about 3.5 years of customer service experience across two employers, fluent English, and relevant skills in complaint handling, email replies and computer data entry, though her CV lacks CRM or invoicing experience, shows no evidence of the organised case follow-through the role needs, and her one-month notice period is a minor drawback against her stated immediate availability."
+  },
+  "usage": {
+    "inputTokens": 1507,
+    "outputTokens": 144
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:33.170Z"
+}

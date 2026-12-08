@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 52, \"reason\": \"A: 22/30 (customer service and call handling duties closely match, though no booking, invoicing or CRM work shown); B: 12/25 (customer data entry and Microsoft Word shown, but no CRM, scheduling or payment-processing evidence); C: 10/15 (O Level only, below the Nitec/diploma requirement, but at least 1 year of customer service experience met); D: 4/20 (responsibilities listed but no quantified outcomes); E: 4/10 (English fluency and availability with one month notice, but no evidence of rotating shifts or Monday to Saturday work).\"}",
+  "json": {
+    "score": 52,
+    "reason": "A: 22/30 (customer service and call handling duties closely match, though no booking, invoicing or CRM work shown); B: 12/25 (customer data entry and Microsoft Word shown, but no CRM, scheduling or payment-processing evidence); C: 10/15 (O Level only, below the Nitec/diploma requirement, but at least 1 year of customer service experience met); D: 4/20 (responsibilities listed but no quantified outcomes); E: 4/10 (English fluency and availability with one month notice, but no evidence of rotating shifts or Monday to Saturday work)."
+  },
+  "usage": {
+    "inputTokens": 1711,
+    "outputTokens": 208
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:18:49.079Z"
+}

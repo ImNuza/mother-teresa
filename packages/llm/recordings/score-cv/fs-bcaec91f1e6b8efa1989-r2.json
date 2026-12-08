@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 58, \"reason\": \"A: 22/30 (two roles of customer service handling calls, walk-ins, emails and complaints closely match the advertised duties, but no CRM, invoicing or payment processing shown); B: 12/25 (computer data entry and Microsoft Word shown with some evidence, but no CRM, scheduling or invoicing tools); C: 14/15 (Higher Nitec in Customer Service meets the Nitec-or-above requirement and the candidate has about 4 years of customer service experience); D: 4/20 (duties listed but no quantified outcomes or results); E: 6/10 (shift work willingness stated, English fluency shown, but one month notice rather than immediate availability and the profile claims 'can start immediately' which conflicts with the CV's stated notice period).\"}",
+  "json": {
+    "score": 58,
+    "reason": "A: 22/30 (two roles of customer service handling calls, walk-ins, emails and complaints closely match the advertised duties, but no CRM, invoicing or payment processing shown); B: 12/25 (computer data entry and Microsoft Word shown with some evidence, but no CRM, scheduling or invoicing tools); C: 14/15 (Higher Nitec in Customer Service meets the Nitec-or-above requirement and the candidate has about 4 years of customer service experience); D: 4/20 (duties listed but no quantified outcomes or results); E: 6/10 (shift work willingness stated, English fluency shown, but one month notice rather than immediate availability and the profile claims 'can start immediately' which conflicts with the CV's stated notice period)."
+  },
+  "usage": {
+    "inputTokens": 1782,
+    "outputTokens": 266
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:01.285Z"
+}

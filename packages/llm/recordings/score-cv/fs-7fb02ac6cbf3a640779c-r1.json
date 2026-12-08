@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"A: 9/30 (accounts and finance work, no customer-facing or call centre duties); B: 8/25 (Excel and CRM-adjacent systems shown, but no customer service tools or CRM, and no evidence of complaint handling); C: 15/15 (diploma meets requirement); D: 6/20 (some quantified results like receivables cut from S$180,000 to S$45,000, but not in customer service outcomes); E: 0/10 (no evidence of rotating shifts or Monday to Saturday availability stated, and availability is one month notice); total 38.\"}",
+  "json": {
+    "score": 38,
+    "reason": "A: 9/30 (accounts and finance work, no customer-facing or call centre duties); B: 8/25 (Excel and CRM-adjacent systems shown, but no customer service tools or CRM, and no evidence of complaint handling); C: 15/15 (diploma meets requirement); D: 6/20 (some quantified results like receivables cut from S$180,000 to S$45,000, but not in customer service outcomes); E: 0/10 (no evidence of rotating shifts or Monday to Saturday availability stated, and availability is one month notice); total 38."
+  },
+  "usage": {
+    "inputTokens": 1978,
+    "outputTokens": 199
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:13.310Z"
+}

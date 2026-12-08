@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 82, \"reason\": \"The candidate meets the core requirements with over 5 years of phone and front-desk customer service, CRM experience, appointment scheduling, payment processing, a diploma, and fluent English, and shows a team-oriented, ownership-driven attitude; minor concerns are a one-month notice period and expected salary of S$3,200 slightly above the S$2,400 to S$3,000 range, though it is negotiable.\"}",
+  "json": {
+    "score": 82,
+    "reason": "The candidate meets the core requirements with over 5 years of phone and front-desk customer service, CRM experience, appointment scheduling, payment processing, a diploma, and fluent English, and shows a team-oriented, ownership-driven attitude; minor concerns are a one-month notice period and expected salary of S$3,200 slightly above the S$2,400 to S$3,000 range, though it is negotiable."
+  },
+  "usage": {
+    "inputTokens": 1432,
+    "outputTokens": 146
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:57.666Z"
+}

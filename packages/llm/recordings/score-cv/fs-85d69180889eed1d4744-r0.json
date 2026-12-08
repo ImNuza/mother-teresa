@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 42, \"reason\": \"Candidate has relevant finance and invoicing experience and strong English, Mandarin and Excel/QuickBooks skills, but lacks the required customer service or call centre experience, has no evident CRM or dispatch background, and her expected salary of S$3,200 exceeds the S$2,400 to S$3,000 range, so she is a partial fit for the role's requirements and culture.\"}",
+  "json": {
+    "score": 42,
+    "reason": "Candidate has relevant finance and invoicing experience and strong English, Mandarin and Excel/QuickBooks skills, but lacks the required customer service or call centre experience, has no evident CRM or dispatch background, and her expected salary of S$3,200 exceeds the S$2,400 to S$3,000 range, so she is a partial fit for the role's requirements and culture."
+  },
+  "usage": {
+    "inputTokens": 1527,
+    "outputTokens": 137
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:45.956Z"
+}

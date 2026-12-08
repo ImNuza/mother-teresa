@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"Candidate has relevant admin, phone-answering and filing experience and English fluency, but lacks customer service or call centre experience, has no diploma, and her profile is accounts-focused with no evidence of the high-energy, customer-facing dynamic the role requires, though she appears punctual and her salary expectation fits the range.\"}",
+  "json": {
+    "score": 38,
+    "reason": "Candidate has relevant admin, phone-answering and filing experience and English fluency, but lacks customer service or call centre experience, has no diploma, and her profile is accounts-focused with no evidence of the high-energy, customer-facing dynamic the role requires, though she appears punctual and her salary expectation fits the range."
+  },
+  "usage": {
+    "inputTokens": 1443,
+    "outputTokens": 117
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:47.980Z"
+}

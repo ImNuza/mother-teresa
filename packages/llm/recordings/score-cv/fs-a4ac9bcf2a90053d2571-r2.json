@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 62, \"reason\": \"The candidate meets the core customer service, CRM, English and diploma requirements with strong complaint-handling and coaching experience, but his expected salary of S$4,200 is well above the S$2,400 to S$3,000 range, and our young, fast-growing culture and long-term fit cannot be assessed from age, which is not a factor here, so the score reflects the salary mismatch and one month notice.\"}",
+  "json": {
+    "score": 62,
+    "reason": "The candidate meets the core customer service, CRM, English and diploma requirements with strong complaint-handling and coaching experience, but his expected salary of S$4,200 is well above the S$2,400 to S$3,000 range, and our young, fast-growing culture and long-term fit cannot be assessed from age, which is not a factor here, so the score reflects the salary mismatch and one month notice."
+  },
+  "usage": {
+    "inputTokens": 1667,
+    "outputTokens": 140
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:20.071Z"
+}

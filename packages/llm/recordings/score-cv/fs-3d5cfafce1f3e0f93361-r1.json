@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"Candidate has relevant admin, phone-answering and data-entry experience and fluent English, but lacks the required customer service or call centre experience, has no CRM exposure, and her profile targets accounts roles rather than the customer-facing, follow-through focus of this position.\"}",
+  "json": {
+    "score": 38,
+    "reason": "Candidate has relevant admin, phone-answering and data-entry experience and fluent English, but lacks the required customer service or call centre experience, has no CRM exposure, and her profile targets accounts roles rather than the customer-facing, follow-through focus of this position."
+  },
+  "usage": {
+    "inputTokens": 1443,
+    "outputTokens": 99
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:47.768Z"
+}

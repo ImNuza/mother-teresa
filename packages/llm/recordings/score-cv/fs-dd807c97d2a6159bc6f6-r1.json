@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 38, \"reason\": \"A: 10/30 (accounts and finance roles with some client-facing audit liaison, but no customer service or call centre duties); B: 12/25 (Excel and CRM-adjacent systems shown, but no customer service tools or CRM experience evidenced); C: 15/15 (diploma requirement met); D: 1/20 (concrete results shown in receivables reduction and payment processing, but not customer-service outcomes); E: 0/10 (no evidence of shift work, and English fluency is stated but was not separately scored); total 38.\"}",
+  "json": {
+    "score": 38,
+    "reason": "A: 10/30 (accounts and finance roles with some client-facing audit liaison, but no customer service or call centre duties); B: 12/25 (Excel and CRM-adjacent systems shown, but no customer service tools or CRM experience evidenced); C: 15/15 (diploma requirement met); D: 1/20 (concrete results shown in receivables reduction and payment processing, but not customer-service outcomes); E: 0/10 (no evidence of shift work, and English fluency is stated but was not separately scored); total 38."
+  },
+  "usage": {
+    "inputTokens": 1978,
+    "outputTokens": 188
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:19:12.018Z"
+}

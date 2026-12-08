@@ -1,0 +1,15 @@
+{
+  "task": "score-cv",
+  "model": "claude-haiku-5-5",
+  "text": "{\"score\": 72, \"reason\": \"The candidate meets the core requirements with a diploma, over six years of customer service and contact centre experience, CRM tools like Zendesk and Salesforce, strong English, and a clear record of coaching and process improvement, but the expected salary of S$4,200 is well above the S$2,400 to S$3,000 range and the one-month notice period is a practical drawback.\"}",
+  "json": {
+    "score": 72,
+    "reason": "The candidate meets the core requirements with a diploma, over six years of customer service and contact centre experience, CRM tools like Zendesk and Salesforce, strong English, and a clear record of coaching and process improvement, but the expected salary of S$4,200 is well above the S$2,400 to S$3,000 range and the one-month notice period is a practical drawback."
+  },
+  "usage": {
+    "inputTokens": 1560,
+    "outputTokens": 130
+  },
+  "recordedMode": "api",
+  "recordedAt": "2026-12-08T07:17:51.121Z"
+}
