@@ -5,7 +5,8 @@ import { useEffect, useRef, useState } from "react";
 import { nextNeeded, sendPhoto, sendSampleSet, useLogForHours } from "@/lib/flow";
 import { DOC_ORDER, SAMPLE_SETS, sampleImageUrl, type SampleSetId } from "@/lib/samples";
 import { useStore, type Msg } from "@/lib/store";
-import { Sheet, useT } from "./bits";
+import { NativeCheck, Sheet, useT } from "./bits";
+import { fmtMonth } from "@/lib/i18n";
 import { PayCardSummary } from "./PayCardView";
 import { ReadingCard } from "./ReadingCard";
 import { ResultMessage } from "./Result";
@@ -84,13 +85,9 @@ export function Chat() {
   return (
     <div className="chat">
       <div className="chat-scroll">
-        <div className="staff-corner">
-          <span>{t("nav.forStaff")}</span>
-          <Link href="/desk">{t("nav.desk")}</Link>
-          <Link href="/project">{t("nav.project")}</Link>
-          <Link href="/evidence">{t("nav.evidence")}</Link>
+        <div className="chat-day">
+          {t("local.only")} <NativeCheck />
         </div>
-        <div className="chat-day">{t("local.only")}</div>
         {s.messages.map((m) => (
           <Bubble key={m.id} m={m} />
         ))}
@@ -153,17 +150,19 @@ export function Chat() {
 }
 
 function SampleDrawer({ onPick }: { onPick: (set: SampleSetId, doc?: DocType) => void }) {
-  const { t } = useT();
+  const { lang, t } = useT();
   return (
     <div className="drawer">
       <h3>{t("btn.samples")}</h3>
-      <p className="hint">Sample data. Every person and firm is fictional.</p>
+      <p className="hint">
+        {t("sample.fictional")} <NativeCheck />
+      </p>
       {SAMPLE_SETS.map((set) => (
         <div key={set.id} className="sample-set">
           <div className="sample-head">
             <div>
-              <b>{set.name}</b>
-              <div className="hint">{set.note}</div>
+              <b>{set.name.replace(/[A-Z][a-z]+ \d{4}$/, (m) => fmtMonth(lang, m))}</b>
+              <div className="hint">{t(`sample.${set.id}`)}</div>
             </div>
             <button className="btn btn-amber btn-s" onClick={() => onPick(set.id)}>
               {t("btn.sendAll")}

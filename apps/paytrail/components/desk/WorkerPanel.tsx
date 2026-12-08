@@ -231,13 +231,29 @@ function FieldRow({ f, onEdit }: { f: FieldView; onEdit: (key: string, v: FieldV
         {f.critical && <span className="crit">critical</span>}
       </td>
       <td className="fv">
-        <input
-          key={`${f.docId}-${f.name}-${String(f.value)}`}
-          defaultValue={f.value === null ? "" : String(f.value)}
-          inputMode={numeric ? "decimal" : "text"}
-          onBlur={(e) => commit(e.target.value)}
-          onKeyDown={(e) => e.key === "Enter" && (e.target as HTMLInputElement).blur()}
-        />
+        {numeric ? (
+          <input
+            key={`${f.docId}-${f.name}-${String(f.value)}`}
+            defaultValue={f.value === null ? "" : String(f.value)}
+            inputMode="decimal"
+            onBlur={(e) => commit(e.target.value)}
+            onKeyDown={(e) => e.key === "Enter" && (e.target as HTMLInputElement).blur()}
+          />
+        ) : (
+          // Text values (names of firms) can be long: a box that wraps, so nothing is clipped.
+          <textarea
+            key={`${f.docId}-${f.name}-${String(f.value)}`}
+            defaultValue={f.value === null ? "" : String(f.value)}
+            rows={String(f.value ?? "").length > 20 ? 2 : 1}
+            onBlur={(e) => commit(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key === "Enter") {
+                e.preventDefault();
+                (e.target as HTMLTextAreaElement).blur();
+              }
+            }}
+          />
+        )}
       </td>
       <td className="fc">
         {f.edited ? "edited" : `${Math.round(f.confidence * 100)}%`}

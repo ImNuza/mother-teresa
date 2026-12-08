@@ -4,24 +4,22 @@ import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { DOC_FIELDS, type DocType, type FieldValue, type ReadField } from "@mt/schemas";
 import { repoRoot } from "./repoRoot";
+import { DEFAULT_THRESHOLD, fieldPasses, parseGateJson, type GateMethod } from "./gate-rule";
 
-export type GateMethod = "confidence" | "agreement";
+export type { GateMethod };
 export interface GateConfig {
   method: GateMethod;
   threshold: number;
   source: "gate.json" | "default";
 }
 
-export const DEFAULT_GATE: GateConfig = { method: "confidence", threshold: 0.9, source: "default" };
+export const DEFAULT_GATE: GateConfig = { method: "confidence", threshold: DEFAULT_THRESHOLD, source: "default" };
 
 export function loadGate(): GateConfig {
   const file = join(repoRoot(), "experiments", "paytrail-reading-test", "results", "gate.json");
   if (!existsSync(file)) return DEFAULT_GATE;
   try {
-    const raw = JSON.parse(readFileSync(file, "utf8")) as { method?: unknown; threshold?: unknown };
-    const method: GateMethod = raw.method === "agreement" ? "agreement" : "confidence";
-    const threshold = typeof raw.threshold === "number" && raw.threshold >= 0 && raw.threshold <= 1 ? raw.threshold : DEFAULT_GATE.threshold;
-    return { method, threshold, source: "gate.json" };
+    return { ...parseGateJson(JSON.parse(readFileSync(file, "utf8"))), source: "gate.json" };
   } catch {
     return DEFAULT_GATE;
   }
@@ -42,8 +40,9 @@ const same = (a: FieldValue, b: FieldValue): boolean => {
   return String(a).trim().toLowerCase() === String(b).trim().toLowerCase();
 };
 
-// Confidence method: confidence >= threshold. Agreement method: two independent readings give the same value
-// (and the first reading still meets the threshold, so a reader that says "I cannot read this" never passes).
+// The rule is in gate-rule.ts (shared with the case desk). Agreement method: two readings of the same photo give
+// the same value and the first reading's confidence is above max(threshold, 0.5), so a reader that says
+// "I cannot read this" never passes.
 export function applyGate(
   docType: DocType,
   first: Record<string, ReadField>,
@@ -57,9 +56,9 @@ export function applyGate(
     if (gate.method === "agreement" && second) {
       const s = second[spec.name] ?? { value: null, confidence: 0 };
       const agree = same(f.value, s.value);
-      out[spec.name] = { ...base, confidence: Math.min(f.confidence, s.confidence), second: s.value, passed: agree && f.value !== null && f.confidence >= gate.threshold };
+      out[spec.name] = { ...base, confidence: Math.min(f.confidence, s.confidence), second: s.value, passed: fieldPasses("agreement", gate.threshold, f.value !== null, f.confidence, agree) };
     } else {
-      out[spec.name] = { ...base, passed: f.value !== null && f.confidence >= gate.threshold };
+      out[spec.name] = { ...base, passed: fieldPasses("confidence", gate.threshold, f.value !== null, f.confidence, null) };
     }
   }
   return out;

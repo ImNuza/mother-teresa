@@ -4,10 +4,13 @@ import type { DocType, FieldValue } from "@mt/schemas";
 import { useState } from "react";
 import { fixField, useStore, type FieldState } from "@/lib/store";
 import { useT } from "./bits";
+import { fmtDate, fmtMonth, localize, type Lang } from "@/lib/i18n";
 
-const show = (f: FieldState): string => {
+const show = (f: FieldState, lang: Lang): string => {
   if (f.value === null || f.value === "") return "";
   if (f.kind === "money" && typeof f.value === "number") return money(f.value);
+  if (f.kind === "date") return fmtDate(lang, String(f.value));
+  if (f.kind === "month") return fmtMonth(lang, String(f.value));
   return String(f.value);
 };
 
@@ -51,7 +54,7 @@ export function ReadingCard({ docType, compact = false }: { docType: DocType; co
 }
 
 function FieldRow({ docType, name, f }: { docType: DocType; name: string; f: FieldState }) {
-  const { t } = useT();
+  const { lang, t } = useT();
   const [editing, setEditing] = useState(false);
   const [draft, setDraft] = useState(f.value === null ? "" : String(f.value));
   const state = f.corrected ? "fixed" : f.passed ? "ok" : "check";
@@ -59,7 +62,7 @@ function FieldRow({ docType, name, f }: { docType: DocType; name: string; f: Fie
     <li className={`field field-${state}`}>
       <span className="field-dot" />
       <div className="field-body">
-        <div className="field-label">{f.label}</div>
+        <div className="field-label">{localize(lang, f.label)}</div>
         {editing ? (
           <form
             className="field-edit"
@@ -84,7 +87,7 @@ function FieldRow({ docType, name, f }: { docType: DocType; name: string; f: Fie
             </button>
           </form>
         ) : (
-          <div className="field-value num">{show(f) || <span className="field-missing">{t("field.missing")}</span>}</div>
+          <div className="field-value num">{show(f, lang) || <span className="field-missing">{t("field.missing")}</span>}</div>
         )}
       </div>
       {!editing ? (

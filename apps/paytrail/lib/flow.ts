@@ -1,7 +1,7 @@
 "use client";
 // The chat flow: photo in, reading out, next step asked. Model calls happen only in the route handlers.
 import type { ClassifiedPayLine, DocType } from "@mt/schemas";
-import { missingDocs } from "./compute";
+import { computeAll, nextToAsk } from "./compute";
 import { prepareImage } from "./image";
 import { dequeue, enqueue, queued, type QueuedJob } from "./queue";
 import { DOC_ORDER, sampleImageUrl, type SampleSetId } from "./samples";
@@ -16,14 +16,23 @@ export function startChat() {
 }
 
 export function nextNeeded(state: State = getState()): DocType | null {
-  const miss = missingDocs(state);
-  return DOC_ORDER.find((d) => miss.includes(d)) ?? null;
+  return nextToAsk(state);
 }
 
 function askNext() {
   const next = nextNeeded();
-  if (next) say({ from: "bot", kind: "text", key: ASK[next] });
-  else if (!getState().messages.some((m) => m.kind === "result")) say({ from: "bot", kind: "text", key: "chat.result", tone: "ok" }, { from: "bot", kind: "result" });
+  if (next) {
+    say({ from: "bot", kind: "text", key: ASK[next] });
+    return;
+  }
+  const st = getState();
+  if (computeAll(st) === null) {
+    // Everything was sent, but something could not be read: no result, a case officer instead.
+    const last = st.messages[st.messages.length - 1];
+    if (!(last?.kind === "text" && last.key === "chat.needsOfficer")) say({ from: "bot", kind: "text", key: "chat.needsOfficer", tone: "warn" });
+    return;
+  }
+  if (!st.messages.some((m) => m.kind === "result")) say({ from: "bot", kind: "text", key: "chat.result", tone: "ok" }, { from: "bot", kind: "result" });
 }
 
 class NetworkDown extends Error {}
@@ -91,8 +100,15 @@ async function runRead(job: QueuedJob): Promise<"done" | "queued"> {
 
   const fields = Object.values(data.fields);
   const ok = fields.filter((f) => f.passed).length;
+  const criticalFailed = fields.some((f) => f.critical && !f.passed);
   say({ from: "bot", kind: "reading", docType: job.docType });
   if (ok === fields.length) say({ from: "bot", kind: "text", key: "chat.readAll", values: { total: fields.length }, tone: "ok" });
+  else if (criticalFailed)
+    // Said once for this document. The chat then goes on to the next document; it does not ask for this one again.
+    say(
+      { from: "bot", kind: "text", key: "chat.readSome", values: { ok, total: fields.length }, tone: "warn" },
+      { from: "bot", kind: "text", key: job.docType === "timecard" ? "chat.unclearTimecard" : "chat.unclear", tone: "warn" },
+    );
   else
     say(
       { from: "bot", kind: "text", key: "chat.readSome", values: { ok, total: fields.length }, tone: "warn" },

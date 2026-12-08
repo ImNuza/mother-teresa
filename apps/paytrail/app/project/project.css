@@ -37,7 +37,7 @@
 .p-replay label { font-size: 0.8rem; font-weight: 700; color: var(--pj-mute); }
 .p-replay input[type="range"] { width: 100%; accent-color: var(--pj-ink); }
 .p-ticks { display: flex; justify-content: space-between; }
-.p-ticks button { background: none; border: 0; padding: 2px 6px; cursor: pointer; color: var(--pj-mute); font-weight: 700; border-radius: 4px; }
+.p-ticks button { background: none; border: 0; padding: 2px 6px; min-height: 44px; min-width: 44px; cursor: pointer; color: var(--pj-mute); font-weight: 700; border-radius: 4px; }
 .p-ticks button.on { background: var(--pj-amber); color: var(--pj-ink); }
 
 .p-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--pj-rule); border-bottom: 1px solid var(--pj-rule); }

@@ -11,6 +11,9 @@ import {
 } from "./payCard.ts";
 import { addDays, daysBetween, money, num, parseTime, rate4, round2, weekKey } from "./util.ts";
 
+// "1 day", "2 days", "0.5 days" (label text only).
+const dayCount = (n: number): string => `${num(n)} ${n === 1 ? "day" : "days"}`;
+
 export type DayType = "work" | "rest_day" | "public_holiday" | "off" | "unpaid_absence";
 
 export interface DayEntry {
@@ -316,9 +319,9 @@ export const computeMonth = (input: MonthInput): MonthResult => {
     const wd = Math.max(h.workingDaysInMonth, h.unpaidAbsenceDays);
     const cut = round2((fixed / wd) * h.unpaidAbsenceDays);
     lines.push({
-      label: `Unpaid absence (${num(h.unpaidAbsenceDays)} days)`,
+      label: `Unpaid absence (${dayCount(h.unpaidAbsenceDays)})`,
       amount: -cut,
-      formula: `-(${money(fixed)} / ${num(wd)} working days x ${num(h.unpaidAbsenceDays)} days)`,
+      formula: `-(${money(fixed)} / ${num(wd)} working days x ${dayCount(h.unpaidAbsenceDays)})`,
       ruleId: "incomplete_month",
     });
     if (h.workingDaysEstimated) {
@@ -334,13 +337,13 @@ export const computeMonth = (input: MonthInput): MonthResult => {
 
   // 3. Rest day pay.
   const restNote = "rest day work taken as done at the employer's request";
-  if (h.restDayFull > 0) lines.push({ label: `Rest day pay, more than half a day (${num(h.restDayFull)} days)`, amount: round2(h.restDayFull * 2 * dayRate), formula: `${num(h.restDayFull)} x 2 x ${rate4(dayRate)}; ${restNote}`, ruleId: "rest_day" });
-  if (h.restDayHalf > 0) lines.push({ label: `Rest day pay, 1 day's pay (${num(h.restDayHalf)} days)`, amount: round2(h.restDayHalf * dayRate), formula: `${num(h.restDayHalf)} x ${rate4(dayRate)}; ${restNote}`, ruleId: "rest_day" });
-  if (h.restDayHalfDayPay > 0) lines.push({ label: `Rest day pay at your own request, half a day or less (${num(h.restDayHalfDayPay)} days)`, amount: round2(h.restDayHalfDayPay * 0.5 * dayRate), formula: `${num(h.restDayHalfDayPay)} x 0.5 x ${rate4(dayRate)}`, ruleId: "rest_day" });
+  if (h.restDayFull > 0) lines.push({ label: `Rest day pay, more than half a day (${dayCount(h.restDayFull)})`, amount: round2(h.restDayFull * 2 * dayRate), formula: `${num(h.restDayFull)} x 2 x ${rate4(dayRate)}; ${restNote}`, ruleId: "rest_day" });
+  if (h.restDayHalf > 0) lines.push({ label: `Rest day pay, 1 day's pay (${dayCount(h.restDayHalf)})`, amount: round2(h.restDayHalf * dayRate), formula: `${num(h.restDayHalf)} x ${rate4(dayRate)}; ${restNote}`, ruleId: "rest_day" });
+  if (h.restDayHalfDayPay > 0) lines.push({ label: `Rest day pay at your own request, half a day or less (${dayCount(h.restDayHalfDayPay)})`, amount: round2(h.restDayHalfDayPay * 0.5 * dayRate), formula: `${num(h.restDayHalfDayPay)} x 0.5 x ${rate4(dayRate)}`, ruleId: "rest_day" });
 
   // 4. Public holiday pay (rule not verified).
   if (h.publicHolidaysWorked > 0) {
-    lines.push({ label: `Public holiday pay (${num(h.publicHolidaysWorked)} days)`, amount: round2(h.publicHolidaysWorked * dayRate), formula: `${num(h.publicHolidaysWorked)} x ${rate4(dayRate)} extra day's basic pay`, ruleId: "public_holiday" });
+    lines.push({ label: `Public holiday pay (${dayCount(h.publicHolidaysWorked)})`, amount: round2(h.publicHolidaysWorked * dayRate), formula: `${num(h.publicHolidaysWorked)} x ${rate4(dayRate)} extra day's basic pay`, ruleId: "public_holiday" });
     flags.push({ code: "rule_not_verified", severity: "info", message: "The public holiday rule is not checked against MOM's page. Check it with a case officer.", ruleId: "public_holiday" });
   }
 

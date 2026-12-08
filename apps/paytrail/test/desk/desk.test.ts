@@ -39,8 +39,10 @@ describe("gate", () => {
     expect(judgeField(DEFAULT_GATE, { value: null, confidence: 0.99 }, undefined, "number").accepted).toBe(false);
   });
   it("accepts by agreement when a second reading exists", () => {
-    const g = { ...DEFAULT_GATE, method: "agreement" as const };
-    expect(judgeField(g, { value: 52, confidence: 0.5 }, { value: 52, confidence: 0.5 }, "number").accepted).toBe(true);
+    const g = { ...DEFAULT_GATE, method: "agreement" as const, threshold: 0 };
+    // Same rule as the worker app: agreement plus confidence above max(threshold, 0.5).
+    expect(judgeField(g, { value: 52, confidence: 0.51 }, { value: 52, confidence: 0.5 }, "number").accepted).toBe(true);
+    expect(judgeField(g, { value: 52, confidence: 0.5 }, { value: 52, confidence: 0.5 }, "number").accepted).toBe(false);
     const j = judgeField(g, { value: 52, confidence: 0.99 }, { value: 48, confidence: 0.99 }, "number");
     expect(j.accepted).toBe(false);
     expect(j.reason).toBe("2 readings disagree (52 and 48)");

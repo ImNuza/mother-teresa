@@ -2,8 +2,8 @@
 import Link from "next/link";
 import { money } from "@mt/pay-rules";
 import { useEffect, useMemo, useState } from "react";
-import { computeAll, type Computed } from "@/lib/compute";
-import { LANGS, sentenceText } from "@/lib/i18n";
+import { computeAll, correctedFields, owed, unreadable, type Computed } from "@/lib/compute";
+import { LANGS, localize, sentenceText } from "@/lib/i18n";
 import { useStore } from "@/lib/store";
 import { Money, NativeCheck, useT } from "./bits";
 
@@ -20,19 +20,56 @@ export function useComputed(): Computed | null {
   }, [s]);
 }
 
+// No result yet because a document that was sent could not be read: the case-officer message, with the list.
+export function NotReadBox() {
+  const s = useStore();
+  const { lang, t } = useT();
+  const list = unreadable(s);
+  if (!list.length) return null;
+  return (
+    <div className="verdict verdict-needs_check">
+      <div className="verdict-title">{t("verdict.needs_check")}</div>
+      <div className="trio-label">{t("payday.unread")}</div>
+      <ul className="unread-list">
+        {list.map((u) => (
+          <li key={u.docType}>
+            <b>{t(`doc.${u.docType}`)}</b>: {u.fields.map((f) => localize(lang, f)).join(", ")}
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+export function CorrectedNote() {
+  const s = useStore();
+  const { lang, t } = useT();
+  const list = correctedFields(s);
+  if (!list.length) return null;
+  return (
+    <p className="corrected-note">
+      {t("payday.corrected")} {list.map((f) => localize(lang, f)).join(", ")}
+    </p>
+  );
+}
+
 export function Verdict({ c }: { c: Computed }) {
   const { t } = useT();
   const r = c.result;
-  const owedRange = r.flaggedDeductions > 0 && r.differenceIfFlaggedAllowed !== r.difference && r.difference > 1;
+  const o = owed(r);
   return (
     <div className={`verdict verdict-${r.verdict}`}>
-      <div className="verdict-title">{t(`verdict.${r.verdict}`)}</div>
+      <div className="verdict-title">
+        {t(`verdict.${r.verdict}`)}
+        {r.paidLate ? <span className="late-mark">{t("payday.paidLate")}</span> : null}
+      </div>
       {r.verdict === "underpaid" || (r.verdict === "needs_check" && r.difference > 1) ? (
         <>
-          <Money value={r.difference} size="xl" />
-          {owedRange ? (
+          {o.isRange ? <div className="verdict-atleast">{t("payday.atLeast")}</div> : null}
+          <Money value={o.safe} size="xl" />
+          {o.isRange ? (
             <div className="verdict-range">
-              {t("payday.owedRange", { low: money(Math.max(0, r.differenceIfFlaggedAllowed)), high: money(r.difference) })}
+              {t("payday.upTo", { high: money(o.high), label: o.flaggedLabels.join("', '") })}
             </div>
           ) : null}
         </>
@@ -47,13 +84,14 @@ export function Verdict({ c }: { c: Computed }) {
           <Money value={r.paid} size="m" />
         </div>
         <div>
-          <div className="trio-label">{t("payday.diff")}</div>
-          <Money value={r.difference} size="m" sign />
+          <div className="trio-label">{o.isRange ? t("payday.atLeast") : t("payday.diff")}</div>
+          <Money value={o.isRange ? o.safe : r.difference} size="m" sign />
         </div>
       </div>
       {r.latePayment.salaryDaysLate && r.latePayment.salaryDaysLate > 0 ? (
         <div className="late">{t("payday.late", { days: r.latePayment.salaryDaysLate })}</div>
       ) : null}
+      <CorrectedNote />
     </div>
   );
 }
@@ -112,6 +150,7 @@ export function Explanation({ c }: { c: Computed }) {
         ) : null}
         <NativeCheck />
       </div>
+      {voice ? <p className="audio-note">{t("audio.note")}</p> : null}
       <ol className="explain-lines">
         {lines.map((l, i) => (
           <li key={i} className={c.sentences[i]!.key.startsWith("needs_check") ? "is-warn" : ""}>

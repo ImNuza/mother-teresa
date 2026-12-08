@@ -130,6 +130,38 @@ export function reconcileDeductions(lines: PayslipLine[], housing: number, other
   return { lines: out, notes };
 }
 
+// A classified payslip line below this classifier confidence goes to a person, unless the approval letter anchors it.
+export const LINE_CONFIDENCE = 0.9;
+const DECLARED_DEDUCTIONS: PayLineCategory[] = ["deduction_accommodation", "deduction_amenities", "deduction_other_with_consent"];
+const ALLOWANCES: PayLineCategory[] = ["fixed_allowance", "other_allowance"];
+
+/**
+ * Indexes of the classified payslip lines (payment side and deduction side) that need a person: classifier
+ * confidence below 0.9, not set by hand, and not anchored by the approval letter. Lines are taken after
+ * reconcileDeductions and reconcileAllowances. Anchors:
+ * - the allowance lines together equal the fixed monthly allowances on the IPA;
+ * - the housing, amenities and consented deductions together fit the deductions declared on the IPA.
+ * An "unclear" deduction is left out here: the engine flags it itself.
+ */
+export function unsureLines(
+  lines: { side: "payment" | "deduction"; category: PayLineCategory; amount: number; confidence: number; edited?: boolean }[],
+  ipa: { fixedMonthlyAllowances: number; housingDeduction: number; otherMonthlyDeductions: number },
+): number[] {
+  const allowanceSum = lines.filter((l) => l.side === "payment" && ALLOWANCES.includes(l.category)).reduce((a, l) => a + l.amount, 0);
+  const allowancesAnchored = ipa.fixedMonthlyAllowances > 0 && Math.abs(allowanceSum - ipa.fixedMonthlyAllowances) <= 0.005;
+  const declaredSum = lines.filter((l) => l.side === "deduction" && DECLARED_DEDUCTIONS.includes(l.category)).reduce((a, l) => a + l.amount, 0);
+  const deductionsAnchored = declaredSum <= ipa.housingDeduction + ipa.otherMonthlyDeductions + 0.005;
+  const out: number[] = [];
+  lines.forEach((l, i) => {
+    if (l.edited || l.confidence >= LINE_CONFIDENCE) return;
+    if (l.side === "deduction" && l.category === "unclear") return;
+    if (l.side === "payment" && allowancesAnchored && ALLOWANCES.includes(l.category)) return;
+    if (l.side === "deduction" && deductionsAnchored && DECLARED_DEDUCTIONS.includes(l.category)) return;
+    out.push(i);
+  });
+  return out;
+}
+
 export interface BuildOpts {
   today: string;
   // Used only for the sample truth: cash paid, which no document shows.
@@ -232,18 +264,10 @@ export function buildCase(workerId: string, month: string, docs: DocResult[], ga
       note: rec.notes.get(i),
     };
   });
-  // The approval letter is the anchor: when the housing, amenities and consented deductions on the payslip
-  // together fit the amounts declared on the IPA, the classifier's own doubt about which of those three
-  // categories a line belongs to does not change the result, so it does not need a person.
-  const DECLARED: PayLineCategory[] = ["deduction_accommodation", "deduction_amenities", "deduction_other_with_consent"];
-  const declaredSum = lines.filter((l) => l.side === "deduction" && DECLARED.includes(l.category)).reduce((a, l) => a + l.amount, 0);
-  const anchored = declaredSum <= ipaValues.housingDeduction + ipaValues.otherMonthlyDeductions + 0.005;
-  for (const lv of lineViews) {
-    if (anchored && DECLARED.includes(lv.category)) continue;
-    if (!lv.edited && lv.side === "deduction" && lv.category !== "unclear" && lv.confidence < gate.threshold) {
-      low.push(`payslip.line.${lv.index}`);
-      checks.push(`deduction "${lv.label}": category unsure (${Math.round(lv.confidence * 100)}%)`);
-    }
+  for (const i of unsureLines(lineViews, ipaValues)) {
+    const lv = lineViews[i]!;
+    low.push(`payslip.line.${lv.index}`);
+    checks.push(`${lv.side === "deduction" ? "deduction" : "payment"} "${lv.label}": category unsure (${Math.round(lv.confidence * 100)}%)`);
   }
 
   // Unpaid absence from the time card rows: a non-rest day with no time in.

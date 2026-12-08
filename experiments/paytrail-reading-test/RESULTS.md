@@ -4,6 +4,8 @@ SAMPLE DATA ONLY. All documents, people and firms are synthetic and fictional.
 
 **Finding.** On 40 synthetic test documents, the app's reader (`claude-sonnet-5-5` through `readDocument`) read 206 of 210 critical fields correctly: 98.1% (95% CI 95.2% to 99.3%). 2 were wrong and 2 were not read. No gate that we chose on the calibration split stopped the one dangerous error on the test split: a tilted handwritten payslip where the model swapped two totals, with confidence 0.88 and 0.90 and the same answer in both readings.
 
+**Per document.** 37 of 40 test documents had every critical field right. 2 had a critical field that was not read (one blurred, one low-light; each goes to a person). 1 had a confident wrong swap that the gate accepted (the tilted handwritten payslip above). The field-level interval above treats the 210 fields as independent, but both wrong values are on that one document, so the true uncertainty is wider than the interval shows. The two readings are two readings of the same photo by the same model, so they are not independent checks.
+
 These are synthetic documents with a handwriting font, so read these numbers as an upper limit for real documents (see Limits).
 
 Run date: 2026-12-08. Mode: `api`. Calls: 320. Cost: US$2.11 (of the US$2.50 cap).

@@ -89,13 +89,15 @@ const lvl = (x: number | null, t: { amber: number; red: number }): Level => (x =
 export function signalRows(a: SubcontractorAssessment): SignalRow[] {
   const s = a.signals;
   const T = THRESHOLDS;
+  const small = s.confirmationsHidden; // set for crews under 10
   return [
-    { name: "Workers paid after day 7", value: `${s.latePaidCount} (${pct(s.latePaidShare)})`, amber: pct(T.latePaidShare.amber), red: `${pct(T.latePaidShare.red)}, or ${pct(T.latePaidShare.amber)} two months running`, level: lvl(s.latePaidShare, T.latePaidShare) },
+    // Crews under 10: no counts of workers, so that no line points at one worker. Shares and totals only.
+    { name: "Workers paid after day 7", value: small ? pct(s.latePaidShare) : `${s.latePaidCount} (${pct(s.latePaidShare)})`, amber: pct(T.latePaidShare.amber), red: `${pct(T.latePaidShare.red)}, or ${pct(T.latePaidShare.amber)} two months running`, level: lvl(s.latePaidShare, T.latePaidShare) },
     { name: "Rise in cash pay, against earlier months", value: s.cashSwitch === null ? "n/a (first month)" : `${Math.round(s.cashSwitch * 100)} points (now ${pct(s.cashShare)})`, amber: "20 points", red: "50 points", level: lvl(s.cashSwitch, T.cashSwitch) },
     { name: "Paid overtime below attendance", value: pct(s.overtimeGap), amber: pct(T.overtimeGap.amber), red: pct(T.overtimeGap.red), level: lvl(s.overtimeGap, T.overtimeGap) },
     { name: "Payslips at exactly 72 overtime hours", value: pct(s.overtimeAtCapShare), amber: pct(T.overtimeAtCapShare.amber), red: pct(T.overtimeAtCapShare.red), level: lvl(s.overtimeAtCapShare, T.overtimeAtCapShare) },
     { name: "Payslips with an unclear or banned deduction", value: `${pct(s.unclearOrBannedShare)}${s.bannedCount ? `, ${s.bannedCount} banned` : ""}`, amber: `${pct(T.unclearOrBannedShare.amber)} or any banned`, red: pct(T.unclearOrBannedShare.red), level: s.bannedCount > 0 && s.unclearOrBannedShare < T.unclearOrBannedShare.amber ? "amber" : lvl(s.unclearOrBannedShare, T.unclearOrBannedShare) },
-    { name: "Workers paid short by more than S$1", value: `${s.shortPaidCount} (${pct(s.shortPaidShare)}), S$${s.shortfallTotal.toLocaleString("en-SG", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`, amber: pct(T.shortPaidShare.amber), red: `${pct(T.shortPaidShare.red)}, or S$${T.shortfallMeanRed} each on average`, level: s.shortPaidShare >= T.shortPaidShare.red || (s.shortPaidShare >= T.shortPaidShare.amber && s.shortfallMean >= T.shortfallMeanRed) ? "red" : s.shortPaidShare >= T.shortPaidShare.amber ? "amber" : "green" },
+    { name: "Workers paid short by more than S$1", value: `${small ? "" : `${s.shortPaidCount} `}(${pct(s.shortPaidShare)}), S$${s.shortfallTotal.toLocaleString("en-SG", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`, amber: pct(T.shortPaidShare.amber), red: `${pct(T.shortPaidShare.red)}, or S$${T.shortfallMeanRed} each on average`, level: s.shortPaidShare >= T.shortPaidShare.red || (s.shortPaidShare >= T.shortPaidShare.amber && s.shortfallMean >= T.shortfallMeanRed) ? "red" : s.shortPaidShare >= T.shortPaidShare.amber ? "amber" : "green" },
     { name: "\"Not received\" confirmations", value: s.confirmationsHidden ? "hidden: crew under 10" : pct(s.notReceivedShare), amber: pct(T.notReceivedShare.amber), red: pct(T.notReceivedShare.red), level: s.confirmationsHidden ? "green" : lvl(s.notReceivedShare, T.notReceivedShare) },
   ];
 }

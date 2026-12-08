@@ -3,6 +3,8 @@ import { join } from "node:path";
 import { AppShell } from "@/components/AppShell";
 import { loadGate } from "@/lib/gate";
 import { repoRoot } from "@/lib/repoRoot";
+import { recordedHonest } from "@/lib/desk/recorded-panel";
+import Link from "next/link";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "PayTrail: Evidence" };
@@ -25,6 +27,28 @@ type Summary = {
 };
 
 const pct = (v: number) => `${Math.round(v * 1000) / 10}%`;
+
+type DocLevel = { docs: number; allRight: number; notRead: number; wrongAccepted: number };
+
+// Document level, from results/details.json: a test document is "all right" when every critical field on it was
+// read correctly. Wrong values come from the list of errors (one document per docId). Fields not read come from
+// the per-style counts; when a style has more than one, we cannot tell if they are on one document, so we do not
+// show a document number.
+function docLevel(): DocLevel | null {
+  const file = join(repoRoot(), "experiments", "paytrail-reading-test", "results", "details.json");
+  if (!existsSync(file)) return null;
+  try {
+    type Det = { test: { docs: number; byStyle: { notRead: number }[] }; worstErrors: { critical: boolean; split: string; docId: string }[] };
+    const mid = (JSON.parse(readFileSync(file, "utf8")) as { mid?: Det }).mid;
+    if (!mid) return null;
+    if (mid.test.byStyle.some((s) => s.notRead > 1)) return null;
+    const notRead = mid.test.byStyle.reduce((a, s) => a + s.notRead, 0);
+    const wrongAccepted = new Set(mid.worstErrors.filter((e) => e.critical && e.split === "test").map((e) => e.docId)).size;
+    return { docs: mid.test.docs, allRight: mid.test.docs - notRead - wrongAccepted, notRead, wrongAccepted };
+  } catch {
+    return null;
+  }
+}
 const STYLE_NAMES: Record<string, string> = { clean: "Clean, typed", handwriting: "Handwriting font", tilted: "Tilted photo", blurred: "Blurred photo", lowlight: "Low light" };
 const TYPE_NAMES: Record<string, string> = { ipa: "Approval letter", payslip: "Payslip", timecard: "Time card", bank: "Bank message" };
 const GATE_NAMES: Record<string, string> = { confidence: "Model's own confidence", agreement: "Two readings must agree", both: "Both together" };
@@ -79,6 +103,8 @@ function Evidence() {
   const small = d.models?.small;
   const sweep95 = g?.confidenceSweep?.find((r) => r.threshold === 0.95);
   const critErrors = (d.worstErrors ?? []).filter((e) => e.critical && e.model === h.model);
+  const dl = docLevel();
+  const desk = recordedHonest();
   return (
     <div className="evidence">
       <h1 className="ev-title">How well PayTrail reads</h1>
@@ -92,6 +118,14 @@ function Evidence() {
         <div className="ev-sub">
           {Math.round(h.criticalAccuracy * h.n)} of {h.n} fields on {h.docs} test documents. 95% interval {pct(h.ciLow)} to {pct(h.ciHigh)}. Reader: {h.model}.
         </div>
+        {dl ? (
+          <div className="ev-sub ev-sub2">
+            <b>
+              {dl.allRight} of {dl.docs} test documents had every pay field right.
+            </b>{" "}
+            {dl.notRead} had a field that was not read (it goes to a person). {dl.wrongAccepted} had a confident wrong value that the check accepted. The field interval treats fields as independent, but both wrong fields are on one document.
+          </div>
+        ) : null}
       </div>
 
       <div className="ev-warn">
@@ -117,7 +151,7 @@ function Evidence() {
               {sweep95 ? ` A stricter rule (confidence 95% or more) stops it, but then only ${pct(sweep95.test.acceptedShare)} of fields pass and the rest go to a person.` : ""}
             </p>
             <p className="hint">
-              Check in use now: {gate.method === "agreement" ? "two readings must agree" : `confidence at or above ${gate.threshold}`}. A value that fails the check never gives "paid in full". It goes to a case officer.
+              Check in use now: {gate.method === "agreement" ? `two readings of the same photo must agree, and the confidence must be above ${Math.round(Math.max(gate.threshold, 0.5) * 100)}%` : `confidence at or above ${gate.threshold}, and above 50%`}. A critical total that fails the check never gives "paid in full". The app tells the worker to check with a case officer.
             </p>
             {g.compared ? (
               <table className="ev-table">
@@ -136,6 +170,34 @@ function Evidence() {
                 </tbody>
               </table>
             ) : null}
+          </div>
+        </>
+      ) : null}
+
+      <p className="ev-note">
+        Payslip lines and their categories are checked by a simpler rule: an unsure line goes to a person unless the approval letter confirms it. The reading test did not measure line classification.
+      </p>
+
+      {desk ? (
+        <>
+          <h2 className="sec">End to end on 40 sample workers</h2>
+          <div className="ev-card">
+            <div className="ev-two">
+              <div>
+                <div className="money money-lg">{desk.within} of {desk.total}</div>
+                <div className="ev-cap">worker-months within S$1 of the true amount owed</div>
+              </div>
+              <div>
+                <div className="money money-lg">{desk.sentToCheck} of {desk.total}</div>
+                <div className="ev-cap">sent to a person</div>
+              </div>
+            </div>
+            <p>
+              <b>{desk.wrongNotFlagged}</b> wrong and not flagged. Computed now from the case officer desk&apos;s recorded run, with the same functions and the same check as the desk.
+            </p>
+            <p className="hint">
+              The desk reads typed documents with the cheaper model ({desk.models.primary}), so these numbers are weaker than the headline. The rules that match payslip lines to the approval letter were tuned on this same sample.
+            </p>
           </div>
         </>
       ) : null}
@@ -200,6 +262,12 @@ function Evidence() {
         </>
       ) : null}
       <p className="hint">Mode: {d.mode}. Cost of the test: US${d.costUsd?.toFixed(2)}. Full report: experiments/paytrail-reading-test/RESULTS.md</p>
+
+      <div className="staff-corner" id="staff">
+        <span>For case officers and contractors</span>
+        <Link href="/desk">Case officer desk</Link>
+        <Link href="/project">Project view</Link>
+      </div>
     </div>
   );
 }

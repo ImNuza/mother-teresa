@@ -17,7 +17,7 @@ import {
 } from "@mt/pay-rules";
 import type { DocType } from "@mt/schemas";
 import type { DocState, State } from "./store";
-import { reconcileAllowances, reconcileDeductions } from "./desk/compute";
+import { reconcileAllowances, reconcileDeductions, unsureLines } from "./desk/compute";
 
 const num = (d: DocState | undefined, name: string): number | null => {
   const v = d?.fields?.[name]?.value;
@@ -98,13 +98,29 @@ export function hoursFor(s: State): { hours: HoursLog | HoursTotals; source: "ca
   return null;
 }
 
-// Critical fields that did not pass the gate and were not corrected by hand.
+// Payslip lines after the approval letter anchors are applied (same rule as the case desk).
+function anchoredLines(s: State, ipa: IpaValues): NonNullable<DocState["classified"]> {
+  const ps = s.docs.payslip;
+  return reconcileAllowances(
+    reconcileDeductions(ps?.classified ?? [], ipa.housingDeduction, ipa.otherMonthlyDeductions).lines as NonNullable<DocState["classified"]>,
+    ipa.fixedMonthlyAllowances,
+  );
+}
+
+// Critical fields that did not pass the gate and were not corrected by hand, and classified payslip lines that
+// the classifier is unsure of (below 0.9) and that the approval letter does not anchor. Any of these stops
+// "paid in full": the engine returns needs_check.
 export function lowConfidence(s: State, docs: DocType[]): string[] {
   const out: string[] = [];
   for (const t of docs) {
     const d = s.docs[t];
     if (!d?.fields) continue;
     for (const [name, f] of Object.entries(d.fields)) if (f.critical && !f.passed && !f.corrected) out.push(`${t}.${name}`);
+  }
+  const ipa = ipaValues(s);
+  if (docs.includes("payslip") && ipa && s.docs.payslip?.classified?.length) {
+    const lines = anchoredLines(s, ipa);
+    for (const i of unsureLines(lines, ipa)) out.push(`payslip.line:${lines[i]!.label}`);
   }
   return out;
 }
@@ -130,6 +146,40 @@ export function missingDocs(s: State): DocType[] {
   return miss;
 }
 
+// Documents that were sent and read, but whose critical fields could not be read clearly (null, or below the
+// gate) and were not corrected by hand. These go to a case officer. The chat must not ask for them again.
+export interface Unreadable {
+  docType: DocType;
+  fields: string[]; // English field labels; the screens translate them
+}
+export function unreadable(s: State): Unreadable[] {
+  const out: Unreadable[] = [];
+  for (const t of ["ipa", "timecard", "payslip", "bank"] as DocType[]) {
+    const d = s.docs[t];
+    if (!isRead(d)) continue;
+    const bad = Object.values(d!.fields!).filter((f) => f.critical && !f.corrected && (f.value === null || f.value === "" || !f.passed));
+    if (bad.length) out.push({ docType: t, fields: bad.map((f) => f.label) });
+  }
+  return out;
+}
+
+// The next document to ask for in the chat: a missing one that was not already sent. A document that was sent but
+// could not be read goes to a case officer; asking for it again in a loop does not help.
+export function nextToAsk(s: State): DocType | null {
+  const miss = missingDocs(s);
+  const sent = (t: DocType) => ["read", "reading", "queued", "error"].includes(s.docs[t]?.status ?? "");
+  return (["ipa", "timecard", "payslip", "bank"] as DocType[]).find((d) => miss.includes(d) && !sent(d)) ?? null;
+}
+
+// Field labels that the worker typed by hand (fixField). They count as confirmed, but every screen must say so.
+export function correctedFields(s: State): string[] {
+  const out: string[] = [];
+  for (const t of ["ipa", "timecard", "payslip", "bank"] as DocType[]) {
+    for (const f of Object.values(s.docs[t]?.fields ?? {})) if (f.corrected) out.push(f.label);
+  }
+  return out;
+}
+
 export function computeAll(s: State): Computed | null {
   const ipa = ipaValues(s);
   const h = hoursFor(s);
@@ -148,16 +198,27 @@ export function computeAll(s: State): Computed | null {
     hours: h.hours,
     // The approval letter is the anchor: payslip lines that match its declared allowances and deductions
     // count as declared, whatever name the classifier gave them (same rule as the case desk).
-    payslipLines: reconcileAllowances(
-      reconcileDeductions(ps?.classified ?? [], ipa.housingDeduction, ipa.otherMonthlyDeductions).lines as NonNullable<DocState["classified"]>,
-      ipa.fixedMonthlyAllowances,
-    ),
+    payslipLines: anchoredLines(s, ipa),
     bankCredit: amount !== null && date ? { amount, date } : null,
     salaryPeriod: { start, end },
     lowConfidenceFields: lowFields,
     today: todayIso(),
   });
   const card = payCard(ipa);
-  const claims = claimDeadlines({ salaryDueDate: salaryDueDate(end), today: todayIso(), stillEmployed: s.stillEmployed });
+  const claims = claimDeadlines({ salaryDueDate: salaryDueDate(end), today: todayIso(), stillEmployed: s.stillEmployed, salaryPeriodEnd: end });
   return { card, result, sentences: explain(result, card, { month: monthName(`${month}-01`) }), month, period: { start, end }, hoursSource: h.source, lowFields, claims };
+}
+
+// The safe big number. When flagged deductions make the result a range, the worker is owed AT LEAST the low end
+// (the flagged deductions allowed). The high end applies only if those deductions are not allowed.
+export interface Owed {
+  isRange: boolean;
+  safe: number;
+  high: number;
+  flaggedLabels: string[];
+}
+export function owed(r: MonthResult): Owed {
+  const isRange = r.flaggedDeductions > 0 && r.differenceIfFlaggedAllowed !== r.difference && r.difference > 1;
+  const flaggedLabels = r.deductions.filter((d) => d.flagged > 0).map((d) => d.label);
+  return { isRange, safe: isRange ? Math.max(0, r.differenceIfFlaggedAllowed) : r.difference, high: r.difference, flaggedLabels };
 }

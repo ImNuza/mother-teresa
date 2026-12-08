@@ -29,6 +29,25 @@ pnpm dev:fairscreen    # http://localhost:3402
 pnpm --filter @mt/paytrail build    # production build
 ```
 
+After a fresh clone, build the sample document images once (they are not in git; about 15 seconds, needs Google Chrome):
+
+```sh
+pnpm --filter @mt/sample-docs generate
+```
+
+Routes. PayTrail: `/` worker chat, `/pay-card`, `/hours`, `/payday`, `/claim`, `/evidence` (measured reading test), `/desk` (case officer batch mode), `/project` (main contractor view). FairScreen: `/` set-up and run, `/byo` (test one CV), `/history`, `/evidence` (the full experiment).
+
+## Experiments
+
+Both experiments are done and their results are in git. The `analyze` and `chart` scripts make no model calls. The `run` scripts make paid model calls (they skip calls that are already saved).
+
+```sh
+pnpm --filter @mt/paytrail-reading-test run analyze    # experiments/paytrail-reading-test/RESULTS.md
+pnpm --filter @mt/fairscreen-bias-test run analyze     # experiments/fairscreen-bias-test/RESULTS.md
+```
+
+The apps and their API routes have no sign-in and no rate limit. Run them on a local machine only. Set `LLM_BUDGET_USD` to cap the spend of one server process.
+
 ## Test
 
 ```sh

@@ -2,30 +2,35 @@
 import Link from "next/link";
 import { money } from "@mt/pay-rules";
 import { useState } from "react";
-import { missingDocs } from "@/lib/compute";
+import { missingDocs, unreadable } from "@/lib/compute";
 import { useStore } from "@/lib/store";
+import { flagText, localize } from "@/lib/i18n";
 import { RuleSheet, useT } from "./bits";
 import { ReadingCard } from "./ReadingCard";
-import { Explanation, Verdict, useComputed } from "./Result";
+import { Explanation, NotReadBox, Verdict, useComputed } from "./Result";
 
 export function PaydayView() {
   const s = useStore();
-  const { t } = useT();
+  const { lang, t } = useT();
   const c = useComputed();
   const [open, setOpen] = useState<{ id: string; formula?: string; label?: string } | null>(null);
   if (!c) {
-    const miss = missingDocs(s);
+    const unread = new Set(unreadable(s).map((u) => u.docType));
+    const miss = missingDocs(s).filter((d) => !unread.has(d));
     return (
       <section className="view">
-        <p className="empty">{t("payday.empty")}</p>
-        <div className="missing">
-          <div className="trio-label">{t("payday.missing")}</div>
-          {miss.map((d) => (
-            <div key={d} className="missing-doc">
-              {t(`doc.${d}`)}
-            </div>
-          ))}
-        </div>
+        <NotReadBox />
+        {unread.size === 0 ? <p className="empty">{t("payday.empty")}</p> : null}
+        {miss.length ? (
+          <div className="missing">
+            <div className="trio-label">{t("payday.missing")}</div>
+            {miss.map((d) => (
+              <div key={d} className="missing-doc">
+                {t(`doc.${d}`)}
+              </div>
+            ))}
+          </div>
+        ) : null}
         <Link className="btn btn-amber" href="/">
           {t("nav.chat")}
         </Link>
@@ -43,8 +48,8 @@ export function PaydayView() {
           <li key={i}>
             <button onClick={() => setOpen({ id: l.ruleId, formula: l.formula, label: l.label })}>
               <span className="calc-label">
-                {l.label}
-                <span className="calc-formula num">{l.formula}</span>
+                {localize(lang, l.label)}
+                <span className="calc-formula num">{localize(lang, l.formula)}</span>
               </span>
               <span className={`calc-amt num ${l.amount < 0 ? "neg" : ""}`}>{money(l.amount)}</span>
             </button>
@@ -86,7 +91,7 @@ export function PaydayView() {
         <ul className="flags">
           {r.flags.map((f, i) => (
             <li key={i} className={`flag sev-${f.severity}`}>
-              <button onClick={() => setOpen({ id: f.ruleId, label: f.message })}>{f.message}</button>
+              <button onClick={() => setOpen({ id: f.ruleId, label: flagText(lang, f) })}>{flagText(lang, f)}</button>
             </li>
           ))}
         </ul>

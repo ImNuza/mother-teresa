@@ -274,46 +274,53 @@ function Detail({ s, onClose }: { s: SubView; onClose: () => void }) {
           )}
         </section>
 
+        {a.signals.confirmationsHidden ? (
+          <section>
+            <h3>Workers</h3>
+            <p>hidden: crew under 10</p>
+          </section>
+        ) : (
         <section>
-          <h3>Workers ({month.workers.length})</h3>
-          <p className="p-fine">Worker ids only. Required pay is computed with the PayTrail rules engine from attendance and the approved salary.</p>
-          <div className="p-tablewrap">
-            <table className="p-workers">
-              <thead>
-                <tr>
-                  <th>Worker</th>
-                  <th className="r">Required</th>
-                  <th className="r">Paid</th>
-                  <th className="r">Short</th>
-                  <th>Paid by</th>
-                  <th className="r">Days late</th>
-                  <th className="r">OT hours: attendance / paid</th>
-                </tr>
-              </thead>
-              <tbody>
-                {workers.map((w) => {
-                  const short = round2(w.requiredPay - (w.payment?.amount ?? 0));
-                  const late = lateDays(month.salaryPeriodEnd, w.payment?.date);
-                  return (
-                    <tr key={w.workerId}>
-                      <td>{w.workerId}</td>
-                      <td className="r num">{sgd2(w.requiredPay)}</td>
-                      <td className="r num">{sgd2(w.payment?.amount ?? 0)}</td>
-                      <td className={`r num ${short > 1 ? "bad" : ""}`}>{short > 1 ? sgd2(short) : ""}</td>
-                      <td>
-                        {w.payment?.method ?? "none"} {w.payment?.date ? new Date(`${w.payment.date}T00:00:00Z`).toLocaleDateString("en-SG", { day: "numeric", month: "short", timeZone: "UTC" }) : ""}
-                      </td>
-                      <td className={`r num ${late ? "bad" : ""}`}>{late || ""}</td>
-                      <td className="r num">
-                        {w.attendanceOvertimeHours} / {w.paidOvertimeHours ?? "n/a"}
-                      </td>
-                    </tr>
-                  );
-                })}
-              </tbody>
-            </table>
-          </div>
-        </section>
+            <h3>Workers ({month.workers.length})</h3>
+            <p className="p-fine">Worker ids only. Required pay is computed with the PayTrail rules engine from attendance and the approved salary.</p>
+            <div className="p-tablewrap">
+              <table className="p-workers">
+                <thead>
+                  <tr>
+                    <th>Worker</th>
+                    <th className="r">Required</th>
+                    <th className="r">Paid</th>
+                    <th className="r">Short</th>
+                    <th>Paid by</th>
+                    <th className="r">Days late</th>
+                    <th className="r">OT hours: attendance / paid</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {workers.map((w) => {
+                    const short = round2(w.requiredPay - (w.payment?.amount ?? 0));
+                    const late = lateDays(month.salaryPeriodEnd, w.payment?.date);
+                    return (
+                      <tr key={w.workerId}>
+                        <td>{w.workerId}</td>
+                        <td className="r num">{sgd2(w.requiredPay)}</td>
+                        <td className="r num">{sgd2(w.payment?.amount ?? 0)}</td>
+                        <td className={`r num ${short > 1 ? "bad" : ""}`}>{short > 1 ? sgd2(short) : ""}</td>
+                        <td>
+                          {w.payment?.method ?? "none"} {w.payment?.date ? new Date(`${w.payment.date}T00:00:00Z`).toLocaleDateString("en-SG", { day: "numeric", month: "short", timeZone: "UTC" }) : ""}
+                        </td>
+                        <td className={`r num ${late ? "bad" : ""}`}>{late || ""}</td>
+                        <td className="r num">
+                          {w.attendanceOvertimeHours} / {w.paidOvertimeHours ?? "n/a"}
+                        </td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        )}
       </aside>
     </div>
   );

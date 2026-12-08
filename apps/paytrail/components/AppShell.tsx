@@ -62,6 +62,9 @@ export function AppShell({ view, children }: { view: View; children?: ReactNode 
           Pay<span>Trail</span>
         </Link>
         <div className="top-right">
+          <Link href="/evidence#staff" className="staff-link">
+            {t("nav.staffShort")}
+          </Link>
           <ModeBadge />
           {!online ? <span className="offline-pill">Offline</span> : null}
         </div>

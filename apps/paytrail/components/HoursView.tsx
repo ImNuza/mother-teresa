@@ -5,6 +5,7 @@ import { getPayCard, isRead, lastDay, todayIso, workMonth } from "@/lib/compute"
 import { logDay, setState, useStore, type DayKind, type DayLog } from "@/lib/store";
 import { Sheet, useT } from "./bits";
 import { ReadingCard } from "./ReadingCard";
+import { fmtMonth } from "@/lib/i18n";
 
 const mins = (hhmm?: string | null) => {
   if (!hhmm) return null;
@@ -31,7 +32,7 @@ interface Cell {
 
 export function HoursView() {
   const s = useStore();
-  const { t } = useT();
+  const { lang, t } = useT();
   const month = workMonth(s);
   const [editing, setEditing] = useState<string | null>(null);
   const card = s.docs.timecard;
@@ -90,7 +91,7 @@ export function HoursView() {
       {ot > MAX_MONTH_OVERTIME ? <p className="warn-line">{t("hours.over72")}</p> : ot >= 60 ? <p className="warn-line soft">{t("hours.near72")}</p> : null}
 
       <div className="cal-head">
-        <span className="cal-month">{new Date(`${month}-01T00:00:00Z`).toLocaleDateString("en-GB", { month: "long", year: "numeric", timeZone: "UTC" })}</span>
+        <span className="cal-month">{fmtMonth(lang, month)}</span>
         {isRead(card) ? (
           <span className="cal-src">
             <button className={`chip ${s.hoursSource === "card" ? "is-on" : ""}`} onClick={() => setState((x) => ({ ...x, hoursSource: "card" }))}>

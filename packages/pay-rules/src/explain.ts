@@ -66,7 +66,7 @@ export const explain = (result: MonthResult, card: PayCard, opts: { month?: stri
   if (ph > 0) out.push(s("public_holiday_pay", { amount: money(ph) }));
   const absence = result.lines.find((l) => l.ruleId === "incomplete_month");
   if (absence) {
-    const days = /\((\d+(?:\.\d+)?) days\)/.exec(absence.label)?.[1] ?? "";
+    const days = /\((\d+(?:\.\d+)?) days?\)/.exec(absence.label)?.[1] ?? "";
     out.push(s("unpaid_absence", { days, amount: money(-absence.amount) }));
   }
   out.push(s("required_gross", { amount: money(result.requiredGross) }));

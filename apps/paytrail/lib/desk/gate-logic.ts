@@ -1,4 +1,5 @@
 import type { FieldKind, FieldValue, ReadField } from "@mt/schemas";
+import { CONFIDENCE_FLOOR, DEFAULT_THRESHOLD, fieldPasses } from "../gate-rule.ts";
 
 export interface Gate {
   method: "confidence" | "agreement";
@@ -7,14 +8,14 @@ export interface Gate {
   source: "gate.json" | "default";
 }
 
-export const DEFAULT_GATE: Gate = { method: "confidence", threshold: 0.9, source: "default" };
+export const DEFAULT_GATE: Gate = { method: "confidence", threshold: DEFAULT_THRESHOLD, source: "default" };
 
 export function gateText(g: Gate): string {
-  const pct = `${Math.round(g.threshold * 100)}%`;
+  const pct = `${Math.round(Math.max(g.threshold, CONFIDENCE_FLOOR) * 100)}%`;
   const from = g.source === "gate.json" ? "set by the reading test" : "default, the reading test has not set it yet";
   return g.method === "confidence"
     ? `A field is accepted when the reader's confidence is ${pct} or more (${from}).`
-    : `A field is accepted when two independent readings agree; without a second reading, when confidence is ${pct} or more (${from}).`;
+    : `A field is accepted when two readings of the same photo agree and the confidence is above ${pct}; without a second reading, when confidence is above ${pct} (${from}).`;
 }
 
 export function sameValue(a: FieldValue | undefined, b: FieldValue | undefined, kind: FieldKind): boolean {
@@ -34,11 +35,12 @@ export function judgeField(gate: Gate, primary: ReadField | undefined, second: R
   const agree = second ? sameValue(primary.value, second.value, kind) : null;
   const pct = `${Math.round(primary.confidence * 100)}%`;
   if (gate.method === "agreement" && agree !== null) {
-    return agree
+    if (!agree) return { accepted: false, agree, reason: `2 readings disagree (${fmt(primary.value)} and ${fmt(second?.value ?? null)})` };
+    return fieldPasses("agreement", gate.threshold, true, primary.confidence, agree)
       ? { accepted: true, agree, reason: null }
-      : { accepted: false, agree, reason: `2 readings disagree (${fmt(primary.value)} and ${fmt(second?.value ?? null)})` };
+      : { accepted: false, agree, reason: `readings agree, but reader confidence is only ${pct}` };
   }
-  return primary.confidence >= gate.threshold
+  return fieldPasses("confidence", gate.threshold, true, primary.confidence, null)
     ? { accepted: true, agree, reason: null }
     : { accepted: false, agree, reason: `reader confidence ${pct}` };
 }
