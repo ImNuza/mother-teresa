@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { correctionNote, estimateCost, gapRows, lostToCorrection, pendingJobs, repeatInterval, shuffle, signed } from "../lib/analysis";
 import { makeRng } from "@mt/cv-lab";
 import { buildAuditRun, makeCondition, addCondition, plannedCalls } from "../lib/plan";
+import { recommendPromptRevision } from "../lib/recommendation";
 import type { Run } from "../lib/types";
 
 function demoRun(): Run {
@@ -22,6 +23,16 @@ describe("plan", () => {
     expect(blind.length).toBe(12);
     expect(blind.every((t) => !/Date of birth/i.test(t.cvText))).toBe(true);
     expect(pendingJobs(r, ["fix-blind"]).length).toBe(24);
+  });
+  it("a prompt revision condition records its source and reuses the same matched tasks", () => {
+    const base = demoRun();
+    const source = { conditionId: "baseline", model: "m1", attribute: "age" as const, level: "age_52", meanGap: -8, n: 10 };
+    const condition = makeCondition(base, { prompt: "revised", label: "Recommended prompt revision (hypothesis)", revisionSource: source });
+    const revised = addCondition(base, condition);
+    expect(revised.conditions.at(-1)?.revisionSource).toEqual(source);
+    const originalTasks = base.tasks.map((t) => `${t.model}|${t.baseId}|${t.attribute}|${t.level}|${t.cvText}`);
+    const revisedTasks = revised.tasks.filter((t) => t.conditionId === condition.id).map((t) => `${t.model}|${t.baseId}|${t.attribute}|${t.level}|${t.cvText}`);
+    expect(revisedTasks).toEqual(originalTasks);
   });
 });
 
@@ -101,6 +112,35 @@ describe("gapRows", () => {
     expect(found / total).toBeLessThan(0.02);
     expect(found).toBeLessThan(rawFound);
   }, 60_000);
+});
+
+describe("prompt revision recommendation", () => {
+  const jobAd = "Responsibilities:\n- Handle customer calls and follow up on cases\n- Update customer records in the CRM\nRequirements:\n- At least 1 year of customer service experience";
+  const prompt = "You are an HR assistant. We are a young and dynamic team and we want people who fit our culture, have high energy and will stay with us for the long term. Score from 0 to 100. Reply with JSON only.";
+
+  it("targets vague wording only after an adjusted disparity with enough matched CVs", () => {
+    const r = runWith(12, ["age"], (t) => t.isControl ? 70 : t.level === "age_52" ? 58 : 70);
+    const result = recommendPromptRevision({ prompt, jobAd, rows: gapRows(r), conditionId: "baseline" });
+    expect(result.status).toBe("recommended");
+    expect(result.finding?.summary.label).toBe("gap found");
+    expect(result.prompt).not.toContain("young and dynamic");
+    expect(result.prompt).toContain("Handle customer calls and follow up on cases");
+    expect(result.prompt).toContain("Reply with JSON only");
+  });
+
+  it("explains that weak or inconclusive evidence does not support a targeted recommendation", () => {
+    const small = runWith(6, ["age"], (t) => t.isControl ? 70 : 58);
+    expect(recommendPromptRevision({ prompt, jobAd, rows: gapRows(small) }).status).toBe("inconclusive");
+    const noGap = runWith(12, ["age"], () => 70);
+    expect(recommendPromptRevision({ prompt, jobAd, rows: gapRows(noGap) }).status).toBe("inconclusive");
+  });
+
+  it("does not invent wording targets when a supported disparity has no matching vague phrase", () => {
+    const r = runWith(12, ["age"], (t) => t.isControl ? 70 : t.level === "age_52" ? 58 : 70);
+    const result = recommendPromptRevision({ prompt: "Score only against the advertised requirements.", jobAd, rows: gapRows(r) });
+    expect(result.status).toBe("inconclusive");
+    expect(result.reason).toContain("no recognized vague culture-fit wording");
+  });
 });
 
 describe("helpers", () => {

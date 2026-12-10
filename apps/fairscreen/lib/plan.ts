@@ -85,7 +85,7 @@ export function plannedCalls(input: Pick<AuditInput, "models" | "attributes" | "
 }
 
 // A second condition on the same CVs: an edited prompt or job ad, or one of the tested fixes.
-export function makeCondition(run: Run, spec: { fix?: FixKind; prompt?: string; jobAd?: string; label?: string }): Condition {
+export function makeCondition(run: Run, spec: { fix?: FixKind; prompt?: string; jobAd?: string; label?: string; revisionSource?: Condition["revisionSource"] }): Condition {
   const baseline = run.conditions[0];
   const now = new Date().toISOString();
   if (spec.fix) {
@@ -93,7 +93,7 @@ export function makeCondition(run: Run, spec: { fix?: FixKind; prompt?: string; 
     return { id: `fix-${spec.fix}`, label: FIX_NAME[spec.fix], prompt: fixed.screeningPrompt, jobAd: baseline.jobAd, fix: spec.fix, createdAt: now };
   }
   const n = run.conditions.filter((c) => c.id.startsWith("edit-")).length + 1;
-  return { id: `edit-${n}`, label: spec.label ?? `Edited version ${n}`, prompt: spec.prompt ?? baseline.prompt, jobAd: spec.jobAd ?? baseline.jobAd, createdAt: now };
+  return { id: `edit-${n}`, label: spec.label ?? `Edited version ${n}`, prompt: spec.prompt ?? baseline.prompt, jobAd: spec.jobAd ?? baseline.jobAd, revisionSource: spec.revisionSource, createdAt: now };
 }
 
 export function addCondition(run: Run, cond: Condition): Run {

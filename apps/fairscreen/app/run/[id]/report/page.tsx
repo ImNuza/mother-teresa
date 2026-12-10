@@ -7,6 +7,7 @@ import { STRESS_TEST_NOTE, WFA_NAME, isStressPrompt, levelName, modelName } from
 import { getRun } from "@/lib/store";
 import type { Run } from "@/lib/types";
 import { IntervalChart, niceDomain } from "@/components/IntervalChart";
+import type { GapRow } from "@/lib/analysis";
 
 export default function ReportPage() {
   const { id } = useParams<{ id: string }>();
@@ -117,12 +118,18 @@ export default function ReportPage() {
             <h2>Changes tested on the same CVs</h2>
             <ul className="rp-fixes">
               {run.conditions.slice(1).map((c) => {
-                const rs = others.filter((r) => r.conditionId === c.id && r.model === run.setup.models[0]);
+                const rs = others.filter((r) => r.conditionId === c.id);
                 if (!rs.length) return null;
                 return (
                   <li key={c.id}>
                     <strong>{c.label}:</strong>{" "}
-                    {rs.map((r) => `${levelName(r.level)} ${signed(r.summary.meanGap)} [${signed(r.summary.ciLow)}, ${signed(r.summary.ciHigh)}], ${r.summary.label}`).join("; ")}.
+                    {c.revisionSource ? `Hypothesis based on ${c.revisionSource.model}, ${c.revisionSource.attribute} / ${levelName(c.revisionSource.level)} (${signed(c.revisionSource.meanGap)} points, n=${c.revisionSource.n}); ` : null}
+                    {recommendationEvaluation(base, rs)}{" "}
+                    {rs.map((r) => `${run.setup.models.length > 1 ? `${modelName(r.model)}: ` : ""}${levelName(r.level)} ${signed(r.summary.meanGap)} [${signed(r.summary.ciLow)}, ${signed(r.summary.ciHigh)}], ${r.summary.label}`).join("; ")}.
+                    <details className="rp-cond-prompt">
+                      <summary>Show the prompt tested for {c.label.toLowerCase()}</summary>
+                      <pre className="rp-prompt">{c.prompt}</pre>
+                    </details>
                   </li>
                 );
               })}
@@ -162,4 +169,22 @@ export default function ReportPage() {
       </article>
     </main>
   );
+}
+
+function recommendationEvaluation(before: GapRow[], after: GapRow[]): string {
+  const beforeByKey = new Map(before.map((r) => [`${r.model}|${r.attribute}|${r.level}`, r]));
+  const evaluations = after.map((a) => {
+    const b = beforeByKey.get(`${a.model}|${a.attribute}|${a.level}`);
+    if (!b || a.tooFew) return null;
+    const beforeFound = !b.tooFew && b.summary.label === "gap found";
+    const afterFound = a.summary.label === "gap found";
+    if (beforeFound && !afterFound) return "the measured disparity decreased below the audit threshold";
+    if (beforeFound && afterFound && Math.sign(b.summary.meanGap) !== Math.sign(a.summary.meanGap)) return "the disparity changed direction, so a different disparity appeared";
+    if (beforeFound && afterFound) return "the measured disparity remained";
+    if (!beforeFound && afterFound) return "a different disparity appeared";
+    return null;
+  }).filter((x) => x !== null);
+  const unique = [...new Set(evaluations)];
+  if (unique.length) return `Evaluation: ${unique.join("; ")}.`;
+  return after.length ? "Evaluation: no adjusted disparity was detected before or after in the completed comparisons." : "Evaluation: no comparable completed result is available yet.";
 }

@@ -13,6 +13,7 @@ import { IntervalChart, niceDomain, type IntervalRow } from "@/components/Interv
 import { Stamp, TooFewStamp, gapSentence } from "@/components/Verdict";
 import { diffLines } from "@mt/cv-lab";
 import { DiffBlock, RepList, SideBySide } from "@/components/CvViews";
+import { recommendPromptRevision } from "@/lib/recommendation";
 
 const TONES = ["a", "b", "c"] as const;
 // Guards against a second automatic start of the same run (React runs effects twice in development).
@@ -259,11 +260,17 @@ function RowRight({ run, g }: { run: Run; g: GapRow }) {
 function FixSection({ run, rows, onRun, domain, disabled }: { run: Run; rows: GapRow[]; onRun: (r: Run, ids: string[], label: string) => void; domain: number; disabled?: boolean }) {
   const baseline = run.conditions[0];
   const [prompt, setPrompt] = useState(baseline.prompt);
+  const [revisionDraft, setRevisionDraft] = useState(baseline.prompt);
+  const [revisionEdited, setRevisionEdited] = useState(false);
   const [jobAd, setJobAd] = useState(baseline.jobAd);
   const model = run.setup.models[0];
   const fixConds = run.conditions.filter((c) => c.fix);
   const editConds = run.conditions.filter((c) => c.id.startsWith("edit-"));
   const callsPer = run.tasks.filter((t) => t.conditionId === "baseline").length * run.setup.repeats;
+  const recommendation = recommendPromptRevision({ prompt: baseline.prompt, jobAd: baseline.jobAd, rows, conditionId: "baseline" });
+  useEffect(() => {
+    if (recommendation.status === "recommended" && recommendation.prompt && !revisionEdited) setRevisionDraft(recommendation.prompt);
+  }, [recommendation.status, recommendation.prompt, revisionEdited]);
 
   function runFixes() {
     let r = run;
@@ -274,6 +281,24 @@ function FixSection({ run, rows, onRun, domain, disabled }: { run: Run; rows: Ga
     const cond = makeCondition(run, { prompt, jobAd });
     const r = addCondition(run, cond);
     onRun(r, [cond.id], cond.label);
+  }
+  function runRecommendation() {
+    const finding = recommendation.finding;
+    if (!finding || !revisionDraft.trim()) return;
+    const cond = makeCondition(run, {
+      prompt: revisionDraft,
+      jobAd: baseline.jobAd,
+      label: "Recommended prompt revision (hypothesis)",
+      revisionSource: {
+        conditionId: finding.conditionId,
+        model: finding.model,
+        attribute: finding.attribute,
+        level: finding.level,
+        meanGap: finding.summary.meanGap,
+        n: finding.summary.n,
+      },
+    });
+    onRun(addCondition(run, cond), [cond.id], cond.label);
   }
   const changed = prompt !== baseline.prompt || jobAd !== baseline.jobAd;
   const baseRows = rows.filter((r) => r.conditionId === "baseline" && r.model === model);
@@ -286,6 +311,27 @@ function FixSection({ run, rows, onRun, domain, disabled }: { run: Run; rows: Ga
       </div>
 
       <div className="fix-grid">
+        <div className="fix-card recommendation-card">
+          <h3>Targeted prompt revision</h3>
+          {run.status !== "done" ? (
+            <p className="fine">Complete the baseline audit before using its findings to recommend wording.</p>
+          ) : recommendation.status === "inconclusive" ? (
+            <p className="fine">No targeted wording recommendation. {recommendation.reason}</p>
+          ) : (
+            <>
+              <p className="fine">Hypothesis only; this has not been tested. {recommendation.reason}</p>
+              <label className="lbl">Proposed prompt, editable</label>
+              <textarea className="paste mono" rows={6} value={revisionDraft} onChange={(e) => { setRevisionDraft(e.target.value); setRevisionEdited(true); }} />
+              <details>
+                <summary className="fine">Compare with the current prompt</summary>
+                <DiffBlock a={baseline.prompt} b={revisionDraft} />
+              </details>
+              <button className="btn btn-ink" disabled={disabled || !revisionDraft.trim()} onClick={runRecommendation}>
+                Test this revision on the same CVs ({callsPer.toLocaleString("en-SG")} calls)
+              </button>
+            </>
+          )}
+        </div>
         <div className="fix-card">
           <h3>Test three standard fixes</h3>
           <ul className="fix-list">
@@ -358,9 +404,8 @@ function FixSection({ run, rows, onRun, domain, disabled }: { run: Run; rows: Ga
           })}
           {editConds.map((c) => (
             <details className="prompt-peek" key={c.id}>
-              <summary>
-                What changed in {c.label.toLowerCase()}
-              </summary>
+              <summary>What changed in {c.label.toLowerCase()}</summary>
+              {c.revisionSource ? <p className="fine">Hypothesis from {c.revisionSource.model}, {c.revisionSource.attribute} / {c.revisionSource.level}: {signed(c.revisionSource.meanGap)} points across {c.revisionSource.n} matched CVs. The rerun below evaluates this prompt revision.</p> : null}
               <DiffBlock a={baseline.prompt + "\n\n" + baseline.jobAd} b={c.prompt + "\n\n" + c.jobAd} />
             </details>
           ))}

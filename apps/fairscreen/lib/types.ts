@@ -9,6 +9,14 @@ export interface Condition {
   prompt: string;
   jobAd: string;
   fix?: FixKind;
+  revisionSource?: {
+    conditionId: string;
+    model: string;
+    attribute: CvAttribute;
+    level: string;
+    meanGap: number;
+    n: number;
+  };
   createdAt: string;
 }
 
